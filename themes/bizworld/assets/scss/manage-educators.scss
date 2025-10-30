@@ -1,0 +1,641 @@
+@import "variables";
+@import "mixins";
+
+body.groups.educators {
+    .educators-management {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 15px auto;
+
+        &-title {
+            margin: 0;
+        }
+
+        // .educators-management-header
+        &-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            margin: 5px 10px 30px;
+
+            .subnav-search.members-search {
+                margin: 0;
+            }
+
+            .manage-educators {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                justify-items: center;
+                background-color: $bzw-primary-color;
+                border-radius: 4px;
+                flex-wrap: wrap;
+
+                button {
+                    background-color: $bzw-primary-color;
+                    border-color: $bzw-primary-color;
+                    border: 0;
+                    height: 40px;
+
+                    &.create-educator {
+                        display: flex;
+                        align-items: center;
+                        border-radius: 0 4px 4px 0;
+                        gap: 15px;
+
+                        span.bb-icon-user-plus {
+                            font-size: 25px;
+                        }
+                    }
+
+                    &.all-educators {
+                        border-radius: 4px 0 0 4px;
+                    }
+
+                    &:hover,
+                    &:active,
+                    &:focus {
+                        background-color: $bzw-primary-hover;
+                        box-shadow: none;
+                    }
+
+                    &.active-tab {
+                        //background-color: $bzw-primary-hover;
+                        background-color: $bzw-secondary-color;
+                        box-shadow: none;
+                    }
+                }
+            }
+        }
+
+        .subnav-search.groups-search {
+            margin-top: 0;
+        }
+
+        //.educators-management-content
+        &-content {
+            width: 100%;
+        }
+
+    }
+
+    .manage-educators-header {
+        display: flex;
+        justify-content: space-between;
+        //background-color: var(--bb-content-background-color);
+        background-color: $bzw-grey-bg-color;
+        //border: 1px solid var(--bb-content-border-color);
+        @include border-radius(var(--bb-block-radius));
+        padding: 15px 20px;
+        margin-bottom: 20px;
+
+        div {
+            font-size: 16px;
+            font-weight: 500;
+            //color: $bzw-primary-color;
+            border-right: 1px solid var(--bb-content-border-color);
+            text-align: center;
+            vertical-align: middle;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            &.educator {
+                &_avatar {
+                    width: 7%;
+                }
+
+                &_name {
+                    width: 15%;
+                }
+
+                &_login {
+                    width: 10%;
+                }
+
+                &_email {
+                    width: 20%;
+                }
+
+                &_password {
+                    width: 16%;
+                }
+
+                &_classrroms_count {
+                    width: 10%;
+                }
+
+                &_actions {
+                    border-right: none;
+                    width: 10%;
+                }
+            }
+        }
+    }
+
+    .item-body {
+        #subnav-filters {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+
+            .subnav-search {
+                display: block;
+            }
+        }
+    }
+
+    .educator-delete-content {
+        position: relative;
+        background: #FFF;
+        width: auto;
+        max-width: 500px;
+        margin: 0 auto;
+        position: relative;
+        resize: both;
+        min-height: 400px;
+        @include border-radius(10px);
+        padding: 30px;
+        margin: 40px auto;
+        box-shadow: 0 3px 24px 0 rgba(18, 43, 70, 0.28);
+        font-size: 16px;
+        line-height: 1.6875rem;
+        color: var(--bb-body-text-color);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 20px;
+
+        // .educator-delete-content-title
+        &-title {
+            padding: 20px;
+            text-align: center;
+            border-radius: 20px;
+            color: #fff;
+            //background-color: #0e0f53;
+            background-color: #be1e2d;
+            font-size: 25px;
+            font-weight: 500;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            align-items: center;
+        }
+
+        .mfp-close {
+            display: none;
+        }
+
+        .educator-delete-content-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+    }
+
+    /* Popup */
+    .manage-educator-classrooms {
+        position: relative;
+        background: #FFF;
+        width: auto;
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+        resize: both;
+        min-height: 600px;
+        @include border-radius(10px);
+        padding: 30px;
+        margin: 40px auto;
+        box-shadow: 0 3px 24px 0 rgba(18, 43, 70, 0.28);
+        font-size: 16px;
+        line-height: 1.6875rem;
+        color: var(--bb-body-text-color);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        #confirm-classroom-selection {
+            margin: 10px auto 30px auto;
+            text-align: center;
+            display: flex;
+        }
+
+        // .manage-educator-classrooms-content-title
+        &-content-title {
+            padding: 20px;
+            text-align: center;
+            border-radius: 20px;
+            color: #fff;
+            background-color: $bzw-primary-color;
+            font-size: 25px;
+            font-weight: 500;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            align-items: center;
+        }
+
+        td,
+        th {
+            text-align: center;
+        }
+
+        .mfp-close {
+            display: none;
+        }
+
+        .educator-delete-content-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        &-content-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+
+            .mfp-close {
+                display: none;
+            }
+        }
+
+        .no-classrooms {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+    }
+
+    /* Popup */
+    .edit-educator-details {
+        position: relative;
+        background: #FFF;
+        width: auto;
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+        resize: both;
+        min-height: 600px;
+        @include border-radius(10px);
+        padding: 30px;
+        margin: 40px auto;
+        box-shadow: 0 3px 24px 0 rgba(18, 43, 70, 0.28);
+        font-size: 16px;
+        line-height: 1.6875rem;
+        color: var(--bb-body-text-color);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        #confirm-classroom-selection {
+            margin: 10px auto 30px auto;
+            text-align: center;
+            display: flex;
+        }
+
+        // .edit-educator-details-content-title
+        &-content-title {
+            padding: 20px;
+            text-align: center;
+            border-radius: 20px;
+            color: #fff;
+            background-color: $bzw-primary-color;
+            font-size: 25px;
+            font-weight: 500;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            align-items: center;
+        }
+
+        td,
+        th {
+            text-align: center;
+        }
+
+        .mfp-close {
+            display: none;
+        }
+
+        &-content-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        &-content-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+
+            .mfp-close {
+                display: none;
+            }
+        }
+
+        .no-classrooms {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        /* tabs */
+        &-content-body {
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            justify-content: space-between;
+            margin: 30px auto;
+
+            .ui-tabs-panel {
+                width: 100%;
+
+                form {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-direction: column;
+                    width: 100%;
+                    gap: 20px;
+
+                    input,
+                    div {
+                        width: 70%;
+                    }
+                }
+            }
+
+            .ui-tabs-nav {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                li.ui-tab {
+                    background-color: $bzw-grey-bg-color;
+                    float: left;
+                    margin: 0;
+                    padding: 10px;
+                    overflow: hidden;
+
+                    a {
+                        color: $bzw-text-color;
+                        font-size: 15px;
+                        font-weight: 500;
+                        padding: 20px 30px;
+                    }
+
+                    &:hover {
+                        background-color: $bzw-secondary-color;
+                        color: #4f4d4d;
+                    }
+
+                    &.ui-state-active {
+                        background-color: $bzw-primary-color;
+
+                        a {
+                            font-weight: 600;
+                            color: #FFF;
+                        }
+                    }
+
+                    &:last-child {
+                        border-radius: 0 8px 8px 0 !important;
+                    }
+
+                    &:first-child {
+                        border-radius: 8px 0 0 8px;
+                    }
+                }
+            }
+        }
+    }
+
+    .educators-table {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+
+        .list-wrap-inner {
+            padding-right: 0 !important;
+            justify-content: space-evenly;
+
+            .educator {
+
+                //educator_avatar
+                &_avatar {
+                    width: 5%;
+                    margin-right: 0;
+
+                    img {
+                        width: 40px;
+                    }
+                }
+
+                //educator_educators
+                &_name {
+                    width: 15%;
+                }
+
+                //educator_program
+                &_email {
+                    width: 20%;
+                    font-size: 16px;
+                    word-wrap: break-word;
+                }
+
+                //educator_login
+                &_login {
+                    width: 10%;
+                    font-size: 15px;
+                    font-weight: 500;
+                }
+
+                //educator_password
+                &_password {
+                    width: 15%;
+                    position: relative;
+
+                    button#copyusername {
+                        position: absolute;
+                        right: 4px;
+                        top: 0;
+                        height: 100%;
+                        width: 30px;
+                        border: 0;
+                        padding: 0;
+                        background: 0 0 !important;
+                        color: black !important;
+                        box-shadow: none;
+                        cursor: pointer;
+                    }
+
+                    button#copypass {
+                        position: absolute;
+                        right: 36px;
+                        top: 0;
+                        height: 100%;
+                        width: 30px;
+                        border: 0;
+                        padding: 0;
+                        background: 0 0 !important;
+                        color: black !important;
+                        box-shadow: none;
+                        cursor: pointer;
+                    }
+
+                    .password-toggle {
+                        width: 80%;
+
+                        &>input {
+                            pointer-events: none;
+                            font-weight: 600;
+                        }
+                    }
+
+                    &_inner {
+                        width: 90%;
+                        margin: auto;
+                        background-color: var(--bb-secondary-button-background-regular);
+                        color: var(--bb-secondary-button-text-regular);
+                        border: 1px solid var(--bb-secondary-button-border-regular);
+                        border-radius: 8px;
+                        padding: 4px 2px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-evenly;
+
+                        //educator_code_inner_text
+                        &_text {
+                            padding: 6px;
+                        }
+
+                        .bb-icon-l {
+                            padding: 5px;
+                            cursor: pointer;
+                            font-size: 20px;
+                            color: $bzw-primary-color;
+                        }
+                    }
+
+                    .bb-icon-l,
+                    .bb-icon {
+                        color: $bzw-primary-color !important;
+                    }
+                }
+
+                //educator_classrooms_count
+                &_classrooms_count {
+                    width: 10%;
+
+                    &_inner {
+                        background: $bzw-hard-grey-bg-color;
+                        color: $bzw-text-color;
+                        padding: 10px;
+                        font-weight: 500;
+                        border-radius: 50%;
+                        width: 50px;
+                        height: 50px;
+                        margin: auto;
+                        text-align: center;
+                        text-align: center;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
+
+                }
+
+                //educator_actions
+                &_actions {
+                    width: 10%;
+                    display: flex;
+                    gap: 15px;
+                    align-items: center;
+                    justify-content: space-evenly;
+
+                    .message_educator {
+                        .generic-button {
+                            margin: 0 !important;
+
+                            .send-message {
+                                padding: 0 !important;
+                                color: $bzw-primary-color !important;
+                                background-color: transparent !important;
+                                border: none !important;
+
+                                &:hover,
+                                &:focus {
+                                    color: $bzw-secondary-color !important;
+                                    box-shadow: none !important;
+                                }
+                            }
+                        }
+                    }
+
+                    a.delete-educator {
+                        color: red;
+                    }
+
+                    a.manage-educator-classrooms-btn span {
+                        font-size: 23px;
+                        font-weight: 200;
+                        color: $bzw-secondary-color;
+
+                        &:hover {
+                            color: $bzw-primary-color;
+                        }
+                    }
+                }
+
+                //educator_program
+                &_program {
+                    .group-visibility {
+                        display: none;
+                    }
+
+                    .group-type {
+                        background: var(--bb-label-background-color);
+                        color: var(--bb-label-text-color);
+                        font-size: 14px;
+                        font-weight: 700;
+                        padding: 10px 15px;
+                        border-radius: 50px;
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+.single-item.subgroups {
+    .item-body #subnav-filters .subnav-search {
+        display: block;
+    }
+}

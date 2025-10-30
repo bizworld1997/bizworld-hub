@@ -1,0 +1,16 @@
+{
+    "name": "bizworld2labgenz/menu-manager",
+    "type": "wordpress-plugin",
+    "autoload": {
+        "psr-4": {
+            "Bizworld2labgenz\\MenuManager\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "labgenz"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}

@@ -1,0 +1,26 @@
+.row-actions span.bzw_rrf_reject a {
+	color: #a00;
+}
+
+textarea#bzw_review_reject_reason {
+	width: 100%;
+}
+
+.row-actions span.bzw_rrf_reject a:hover {
+	color: red;
+	border: none;
+}
+
+#the-list .type-bzw_course_review.status-rejected {
+	background-color: #F9D4D4;
+	border: none;
+}
+
+.widefat td,
+.widefat th {
+	border-bottom: 1px solid #cecece;
+}
+
+.bzw_hide_link {
+	display: none;
+}

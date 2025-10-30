@@ -1,0 +1,20 @@
+{
+    "name": "bizworld/admin-reports",
+    "description": "Admin reporting dashboard for schools and profile types",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "BizWorld\\AdminReports\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Labgenz"
+        }
+    ],
+    "minimum-stability": "stable"
+}

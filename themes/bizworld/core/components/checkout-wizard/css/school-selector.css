@@ -1,0 +1,28 @@
+.bzw-school-selector-container {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.bzw-school-selector-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.bzw-school-selector-container select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.bzw-field-description {
+    color: #666;
+    font-size: 14px;
+    margin-top: 5px;
+}

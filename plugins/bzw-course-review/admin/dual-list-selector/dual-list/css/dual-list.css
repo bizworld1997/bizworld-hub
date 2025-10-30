@@ -1,0 +1,183 @@
+.cpb_dual_list {
+	padding: 10px;
+}
+.cpb_dual_list .dual-flex {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: space-around;
+}
+.cpb_dual_list .dual-flex .left, .cpb_dual_list .dual-flex .right {
+	flex-grow: 1;
+	flex-basis: 0;
+	width: 50%;
+}
+.cpb_dual_list .dual-flex .left {
+	padding-right: 5px;
+}
+.cpb_dual_list .dual-flex .right {
+	padding-left: 5px;
+}
+.cpb_dual_list .dual-flex .left .select, .cpb_dual_list .dual-flex .right .select {
+	overflow-y: auto;
+	width: 100%;
+	border: 1px solid #7e8993;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+    height: 250px;
+    max-height: 250px;
+    margin-top: 0;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+.cpb_dual_list .dual-flex .select li {
+	margin: 0;
+	padding: 8px 10px;
+	border-bottom: 1px solid #ccc;
+	color: #444;
+}
+.cpb_dual_list .dual-flex .select li:hover {
+	background: #f3f5f6;
+    color: #2a7cba;
+}
+.cpb_dual_list .dual-flex .ul-optgroup {
+	font-weight: 700;
+	background: #f3f5f6;
+    color: #2a7cba;
+    cursor: default;
+}
+
+.cpb_dual_list .dual-flex .left .select li {
+	cursor: e-resize;
+}
+.cpb_dual_list .dual-flex .right .select li {
+	cursor: w-resize;
+}
+.ul-optgroup ~ li {
+	padding-left: 20px !important;
+}
+.cpb_dual_list .dual-flex .search, .cpb_dual_list .dual-flex .search {
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+	box-sizing: border-box;
+}
+
+/*.cpb_dual_list .dual-flex .left select, .cpb_dual_list .dual-flex .right select {
+	overflow-y: auto;
+	width: 100%;
+	border-top: none;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+}
+.cpb_dual_list .dual-flex .left {
+	margin-right: 5px;
+}
+.cpb_dual_list .dual-flex .right {
+	margin-left: 5px;
+}
+.cpb_dual_list .dual-flex .left-search, .cpb_dual_list .dual-flex .right-search {
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+}
+.cpb_dual_list .dual-flex option {
+	padding: 5px;
+	border-bottom: 1px solid #ccc;
+	color: #444;
+	position: relative;
+}
+.cpb_dual_list .dual-flex optgroup option {
+	padding-left: 0;
+}
+.cpb_dual_list .dual-flex optgroup {
+	padding-top: 5px;
+	color: #444;
+}
+.cpb_dual_list .dual-flex option:hover {
+	background: #f3f5f6;
+    color: #2a7cba;
+}
+.cpb_dual_list .dual-flex .left option {
+	cursor: e-resize;
+}
+.cpb_dual_list .dual-flex .right option {
+	cursor: w-resize;
+}*/
+/*.cpb_dual_list .dual-flex .left option:after {
+	content: '\1433';
+	position: absolute;
+	right: -20px;
+	font-size: 16px;
+	font-weight: 600;
+	transition: 0.3s;
+}
+.cpb_dual_list .dual-flex .left option:hover:after {
+	cursor: e-resize;
+	padding-left: 20px;
+	padding-right: 40px;
+}
+.cpb_dual_list .dual-flex .right option:after {
+	content: '\274c';
+	position: absolute;
+	right: -20px;
+	font-size: 12px;
+	transition: 0.3s;
+}
+.cpb_dual_list .dual-flex .right option:hover:after {
+	cursor: w-resize;
+	padding-left: 20px;
+	padding-right: 40px;
+}*/
+/*.cpb_dual_list .dual-flex option:focus,
+.cpb_dual_list .dual-flex option:active,
+.cpb_dual_list .dual-flex option:checked {
+  	background: #f3f5f6;
+    color: red;
+}*/
+.cpb_dual_list .dual-flex .search, .cpb_dual_list .dual-flex .search {
+	width: 100%;
+	background: #fbfbfb;
+}
+.cpb_dual_list .dual-flex .select {
+	background-repeat: no-repeat;
+    background-position: center;
+}
+.cpb_dual_list .dual-flex .left-pagination {
+	max-width: 100%;
+}
+.cpb_dual_list .dual-flex .pagination {
+	display: flex;
+	flex-wrap: wrap;
+}
+.cpb_dual_list .dual-flex .pagination li {
+	display: inline;
+	margin-bottom: 10px;
+}
+.cpb_dual_list .dual-flex .pagination li a {
+	padding: 9px 14px;
+}
+.cpb_dual_list .dual-flex .pagination li a.active {
+	color: #72777c;
+	text-decoration: none;
+	cursor: default;
+}
+
+@media screen and (max-width: 768px) {
+	.cpb_dual_list .dual-flex {
+		flex-wrap: wrap;
+	}
+	.cpb_dual_list .dual-flex .left, .cpb_dual_list .dual-flex .right {
+		width: 100%;
+		flex-basis: initial;
+	}
+	.cpb_dual_list .dual-flex .left {
+		padding-right: 0;
+	}
+	.cpb_dual_list .dual-flex .right {
+		padding-left: 0;
+	}
+	.cpb_dual_list .dual-flex .left .select li {
+		cursor: s-resize;
+	}
+	.cpb_dual_list .dual-flex .right .select li {
+		cursor: n-resize;
+	}
+}

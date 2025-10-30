@@ -1,0 +1,34 @@
+.bb-learndash-content-wrap .bzw-course-review-buttons-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.bzw-course-completion-message {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.bb-learndash-content-wrap .bzw-course-review button {
+    background-color: #FF9911;
+}
+
+.bb-learndash-content-wrap .bzw-course-review button:hover,
+.bb-learndash-content-wrap .bzw-course-review button:focus,
+.bb-learndash-content-wrap .bzw-course-review button:active {
+    background-color: #0E0F53;
+}
+
+.bzw-course-review .completion-message-title {
+    color: #0E0F53;
+    text-align: center;
+    line-height: 2pc;
+}
+
+span.completion-message-text {
+    text-align: center;
+}

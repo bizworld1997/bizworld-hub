@@ -1,0 +1,1062 @@
+.branding {
+  float: left;
+  margin-bottom: 40px;
+  margin-top: 10px;
+  background-color: #fefefe;
+  border-radius: 4px;
+  border-bottom: 3px solid #46b450;
+  padding: 10px;
+  width: 98%;
+  font-size: 15px;
+}
+.branding-logo {
+  float: left;
+  width: 150px;
+  margin-right: 20px;
+  margin-top: 20px;
+}
+.branding-text {
+  float: left;
+  width: 70%;
+}
+.wmca-settings-wrapper {
+  max-width: 95%;
+}
+.input-row {
+  margin-bottom: 15px;
+}
+.wmca-settings-wrapper table tr td {
+  padding-bottom: 15px;
+  padding-right: 15px;
+  vertical-align: top;
+}
+#wpProQuiz_user_content .wpProQuiz_questionList img {
+  width: 100%;
+  height: 100%;
+}
+.label-textarea {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+.label {
+  font-size: 15px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+.wmca-settings-wrapper input,
+.wmca-settings-wrapper textarea,
+.wmca-settings-wrapper button {
+  vertical-align: bottom;
+  padding: 10px 12px;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+}
+.wmca-settings-wrapper .hint {
+  display: block;
+  margin: 5px 0;
+  color: #000;
+  opacity: 0.5;
+}
+.submit-button {
+  margin: 20px 0;
+  text-align: right;
+}
+#setting_tabs {
+  padding: 0;
+}
+#setting_tabs p.submit {
+  padding: 1em 1.4em;
+}
+.hidden {
+  display: none;
+}
+#wmca_license_options,
+#wmca_redeeming_options,
+#wmca_badges_options,
+#wmca_general_options {
+  padding: 20px 0;
+}
+.rTable {
+  display: block;
+  width: 100%;
+  border: 1px solid #d5d3d3;
+  background: #fff;
+}
+.ld_advanced_dnd_tablebody .rTableRow,
+.ld_advanced_tablebody .rTableRow {
+  border-top: 1px solid #d5d3d3;
+  border-bottom: 1px solid #d5d3d3;
+}
+.rTableHeading,
+.rTableBody,
+.rTableFoot,
+.rTableRow {
+  clear: both;
+  float: left;
+  width: 100%;
+}
+.rTableHead {
+  font-weight: bold;
+  background: #074b79;
+  color: #fff;
+}
+.rTableFoot {
+  font-weight: bold;
+}
+.rTableCell,
+.rTableHead {
+  float: left;
+  height: auto;
+  overflow: hidden;
+  padding: 3px 0px;
+  min-height: 25px;
+}
+.rTableCell input[type="number"],
+.wpProQuiz_answerPoints input[type="number"] {
+  margin: 0px 0px 0 8px;
+  border: 1px solid #adadad;
+  box-shadow: none !important;
+  width: 43px;
+  font-weight: 500;
+  padding: 0px 0 0 5px;
+  min-height: 25px;
+  height: 25px;
+  border-radius: 0px;
+}
+.rTableCell input[type="number"]::-webkit-inner-spin-button,
+.rTableCell input[type="number"]::-webkit-outer-spin-button,
+.wpProQuiz_answerPoints input[type="number"]::-webkit-inner-spin-button,
+.wpProQuiz_answerPoints input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1 !important;
+}
+.rTableCell input.ld_advanced_jumbled_question_dropdown {
+  border: 1px solid #adadad;
+  box-shadow: none !important;
+  outline: none !important;
+}
+.rTableCell input[type="text"] {
+  width: 97%;
+  box-sizing: border-box;
+  margin: 0px 3% 0 0;
+  min-height: 25px;
+  height: 25px;
+  border: 1px solid #adadad;
+  border-radius: 0px;
+  box-shadow: none !important;
+}
+.rTableCell .wpProQuiz_answerPoints {
+  margin: 10px 0;
+}
+.rTableHead {
+  text-align: center;
+  min-height: 25px;
+  float: left;
+  box-sizing: border-box;
+}
+.rTable:after {
+  visibility: hidden;
+  display: block;
+  font-size: 0;
+  content: " ";
+  clear: both;
+  height: 0;
+}
+/* .rTableRow .rTableCell:last-child {
+    border-right: 1px solid #999999;
+} */
+
+/* .rTableRow .rTableHead:last-child {
+    border-right: 1px solid #999999;
+} */
+.laq_jumble_dnd_sentence,
+.laq_jumbled_sentence,
+.laq_calculated_formula,
+.laq_swipe_questions {
+  border: 1px dotted #ccc;
+  padding-bottom: 5px;
+  background-color: whiteSmoke;
+}
+.laq_swipe_questions textarea,
+.laq_jumbled_sentence textarea,
+.laq_jumble_dnd_sentence textarea,
+.laq_calculated_formula textarea {
+  width: 100% !important;
+  border-radius: 0px;
+}
+.rTableRow {
+  display: inline-block;
+  float: none;
+  margin: 0 0 5px 0;
+  width: 100%;
+  background: #f5f5f5;
+  padding: 5px 10px;
+  box-sizing: border-box;
+}
+a.ld_adv_calc_btn_delete,
+a.ld_adv_btn_delete {
+  display: block;
+  line-height: 25px;
+  margin: 0 0 0 auto;
+  text-align: center;
+}
+a.ld_adv_calc_btn_delete i,
+a.ld_adv_btn_delete i {
+  color: #4c4c4c;
+  font-size: 18px;
+  transition: 0.3s;
+}
+a.ld_adv_calc_btn_delete:focus,
+a.ld_adv_btn_delete:focus {
+  box-shadow: none !important;
+}
+
+a.ld_adv_calc_btn_delete i:hover,
+a.ld_adv_btn_delete i:hover {
+  color: #11a0d2;
+}
+
+.wpProQuiz_answerIncorrect {
+  padding: 10px;
+}
+
+.wpProQuiz_answerCorrect {
+  padding: 10px;
+}
+
+.LD-Advance-quiz-nav {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 0px 10px;
+  width: 100%;
+  margin: 30px 0px 30px -20px;
+  border: none;
+  box-shadow: 0px 0px 23px 0px #eee;
+  box-sizing: content-box;
+  overflow-x: auto;
+}
+.LD-Advance-quiz-nav a {
+  font-size: 16px;
+  color: #41454f;
+  background: none;
+  border: none;
+  padding: 25px 20px;
+  border-bottom: 2px solid transparent;
+  margin: 0px;
+  transition: 0.3s;
+  font-weight: 500;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+.LD-Advance-quiz-nav a:hover {
+  background: #fbfbfb;
+}
+.LD-Advance-quiz-nav a.nav-tab-active,
+.LD-Advance-quiz-nav a.nav-tab-active:focus {
+  color: #007cba;
+  background: #fbfbfb;
+  border-bottom: 2px solid #007cba;
+}
+.LD-Advance-quiz-nav a i {
+  display: none;
+}
+
+.ld-advanced-quiz-title {
+  color: #23282d;
+  font-weight: 600;
+  font-size: 2em;
+  margin: 40px 0 30px;
+  line-height: 28px;
+}
+
+.ld-advance-gen-tab, 
+.wn_wrap.ldcepdf-systems-information-panel, 
+.wn_wrap.ldadvq-imp-panel {
+  margin: 20px 20px 0 0;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+}
+.ld-advance-gen-tab h2 {
+  margin: 0px 0px 25px 0px;
+  color: #074b79;
+  font-size: 28px;
+  line-height: 32px;
+  font-weight: 600;
+  position: relative;
+}
+
+.ld-advance-gen-tab tr td:first-child {
+  font-size: 13px;
+  font-weight: 700;
+  color: #5f5f5f;
+  margin: 0px 10px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 315px !important;
+}
+
+.ld-advance-gen-tab tr td:first-child i {
+  margin: 0 15px 0 10px;
+  width: 20px;
+  min-width: 20px;
+  height: 20px;
+  color: #6c7781;
+  border: 2px solid #6c7781;
+  border-radius: 100%;
+  padding: 2px;
+  box-sizing: border-box !important;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  font-size: 11px;
+}
+
+.ld-advance-gen-tab input[type="checkbox"] {
+  border: 2px solid #8c8f94;
+  border-radius: 15px;
+  background: #fff !important;
+  color: #50575e;
+  cursor: pointer;
+  position: relative;
+  width: 40px;
+  height: 20px;
+  box-shadow: none !important;
+}
+.ld-advance-gen-tab input[type="checkbox"]:after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  position: absolute;
+  top: 3px;
+  left: initial;
+  right: 3px !important;
+  background: #fff !important;
+  transition: 0.1s;
+  border-radius: 100%;
+  border: 2px solid #8c8f94;
+  display: inline-block;
+}
+.ld-advance-gen-tab input[type="checkbox"]:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  position: absolute;
+  top: 3px;
+  left: 3px !important;
+  background: #8c8f94 !important;
+  transition: 0.1s;
+  display: inline-block;
+}
+.ld-advance-gen-tab input[type="checkbox"]:checked {
+  background: #11a0d2 !important;
+  border: none;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.ld-advance-gen-tab input[type="checkbox"]:checked:after {
+  width: 8px;
+  height: 8px;
+  top: 4px;
+  left: initial;
+  right: 5px !important;
+  border-color: #fff;
+}
+.ld-advance-gen-tab input[type="checkbox"]:checked:before {
+  width: 3px;
+  height: 7px;
+  border-radius: 0px;
+  top: 9px;
+  left: 11px !important;
+  background: #fff !important;
+  transition: 0.1s;
+  display: inline-block;
+}
+
+.ld-advance-gen-tab p.description {
+  font-size: 13px;
+  font-style: italic !important;
+  margin: 10px 0 5px !important;
+  color: #646970;
+  display: none;
+}
+.ld-advance-gen-tab p.submit {
+  margin: 20px 0 0;
+  padding: 0px;
+}
+.ld-advance-gen-tab p.submit input {
+  background: #074b79 !important;
+  border: 1px solid #eee !important;
+  color: #fff;
+  text-decoration: none;
+  text-shadow: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  border-radius: 5px;
+  padding: 7px 20px;
+  transition: 0.3s;
+  box-shadow: none !important;
+  margin: 0px 0 0;
+}
+.ld-advance-gen-tab p.submit input:hover {
+  opacity: 0.9;
+}
+
+#wlaq_license_options {
+  margin: 20px 20px 0 0;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+}
+#wlaq_license_options h2 {
+  margin: 0px 0px 15px 0px;
+  color: #074b79;
+  font-size: 28px;
+  line-height: 32px;
+  font-weight: 600;
+  position: relative;
+}
+
+#wlaq_license_options h3 {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 22px;
+  margin: 2px 0 20px 0px;
+  width: 100%;
+}
+#wlaq_license_options .form-table tr {
+  display: grid;
+}
+#wlaq_license_options .form-table tr th,
+#wlaq_license_options .form-table tr td {
+  padding: 0px;
+}
+#wlaq_license_options .form-table tr td input {
+  padding: 5px 10px;
+  border: 1px solid #eee;
+  margin-top: 10px;
+}
+#wlaq_license_options .form-table tr td input:focus {
+  border-color: #074b79;
+}
+#wlaq_license_options .form-table tr th label {
+  color: #5f5f5f;
+  font-size: 13px;
+  font-weight: 700;
+}
+#wlaq_license_options p.submit {
+  margin: 10px 0 0;
+  padding: 0px;
+}
+#wlaq_license_options p.submit input {
+  background: #074b79;
+  border: 1px solid #eee;
+  color: #fff;
+  text-decoration: none;
+  text-shadow: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  border-radius: 5px;
+  padding: 7px 20px;
+  transition: 0.3s;
+  box-shadow: none !important;
+  margin: 0px 0 0;
+}
+#wlaq_license_options p.submit input:hover {
+  opacity: 0.9;
+}
+.ld-advance-gen-tab tr td:nth-child(2) label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #464646;
+}
+.ld-advance-gen-tab .setting-table-wrapper tr td {
+  padding-bottom: 30px;
+  width: 100%;
+}
+
+.ld_advanced_tablebody .rTableRow .rTableCell:first-child {
+  display: grid;
+}
+
+.rTableCell input[type="button"] {
+  background: #11a0d2;
+  border: 1px solid #11a0d2;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  border-radius: 5px;
+  padding: 3px 10px;
+  transition: 0.3s;
+  margin: 0px 0 0 10px;
+  cursor: pointer;
+  border-radius: 0px;
+}
+.rTableCell input[type="button"]:hover {
+  opacity: 0.9;
+}
+
+.rTableCell label {
+  font-size: 13px;
+  color: #5f5f5f;
+  display: block;
+  font-weight: 700;
+}
+
+.rTableCell input[type="checkbox"] {
+  margin: 0px 5px 0 0;
+  box-shadow: none !important;
+}
+
+.wpProQuiz_do_not_award_points_for_each_usage label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+  font-weight: 400;
+}
+
+.rTableCell input[type="checkbox"] {
+  border-radius: 0px;
+}
+
+.rTableCell textarea {
+  box-shadow: none !important;
+  resize: none;
+  height: 60px;
+  overflow-y: auto;
+  border-radius: 0px;
+}
+
+.rTableCell textarea::-webkit-scrollbar {
+  width: 5px;
+}
+.rTableCell textarea::-webkit-scrollbar-thumb {
+  background: #888;
+}
+.wpProQuiz_do_not_award_points_for_each_usage label {
+  font-weight: 400;
+}
+.rTableCell select {
+  padding: 0px;
+  width: 100%;
+  margin: 5px 0px 10px;
+  box-shadow: none;
+  border-radius: 0px;
+  overflow-y: auto;
+}
+
+.rTableCell select::-webkit-scrollbar {
+  width: 5px;
+}
+.rTableCell select::-webkit-scrollbar-thumb {
+  background: #888;
+}
+.rTableCell select.ld_advanced_jumbled_correct_answer {
+  height: 60px;
+  box-shadow: none !important;
+}
+.laq_swipe_questions {
+  border: none !important;
+  padding: 0px !important;
+  background: none !important;
+}
+.laq_swipe_questions ul.answerList {
+  margin-top: 0px;
+}
+.laq_swipe_questions ul.answerList li#TEST {
+  background-color: whitesmoke;
+  padding-bottom: 15px;
+  border: 1px solid #d5d3d3;
+}
+
+.laq_swipe_questions .cs-tble-swipe thead {
+  background: #074b79;
+  color: #fff;
+}
+.laq_swipe_questions .cs-tble-swipe label {
+  font-size: 13px;
+  color: #5f5f5f;
+  display: block;
+  font-weight: 700;
+}
+.laq_swipe_questions .cs-tble-swipe label select {
+  display: block;
+  width: 100%;
+  border: 1px solid #eee;
+  margin: 5px 0 0 0;
+  font-weight: 400;
+}
+.laq_swipe_questions .laq_swipe_deleteAnswer {
+  height: fit-content;
+  width: fit-content;
+  background: #11a0d2;
+  border: 1px solid #11a0d2;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  padding: 3px 10px;
+  transition: 0.3s;
+  cursor: pointer;
+  border-radius: 0px;
+  margin: 0 0 10px 10px;
+}
+.laq_swipe_questions .laq_swipe_deleteAnswer:hover {
+  opacity: 0.9;
+  background: #11a0d2;
+  border: 1px solid #11a0d2;
+}
+.laq_swipe_questions .ld_adv_btn_addSwipeAnswer {
+  margin: 0px !important;
+}
+.laq_swipe_questions .wpProQuiz_answerPoints label {
+  margin: 10px 0 5px 0;
+}
+
+.swpe-mn-flex {
+  display: flex;
+  flex-flow: column;
+  height: 100%;
+  min-height: 220px;
+  justify-content: space-between;
+}
+
+.swpe-mn-flex .wpProQuiz_answerPoints input[type="number"] {
+  margin-left: 0px;
+}
+.laq_calculated_formula {
+  border: none;
+  background: none;
+}
+.laq_calculated_formula_li label {
+  font-size: 13px;
+  color: #5f5f5f;
+  font-weight: 700;
+  margin-bottom: 5px;
+  display: block;
+}
+.laq_calculated_formula_li input[type="checkbox"] {
+  border-radius: 0px;
+}
+.laq_calculated_formula_li .laq_calcu_formula_delete {
+  background: #11a0d2;
+  border: 1px solid #11a0d2;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  border-radius: 5px;
+  padding: 3px 10px;
+  transition: 0.3s;
+  margin: 0px 0 0 10px;
+  cursor: pointer;
+  border-radius: 0px;
+}
+.laq_calculated_formula_li .laq_calcu_formula_delete:hover {
+  background: #11a0d2;
+  border: 1px solid #11a0d2;
+  opacity: 0.9;
+}
+.laq_calculated_formula .laq_calculated_formula_li {
+  background-color: whitesmoke;
+  padding-bottom: 15px;
+  border: 1px solid #d5d3d3;
+}
+.laq_calculated_formula .rTableRow {
+  padding: 5px 0px;
+}
+.laq_calculated_formula .rTableRow .ld_adv_btn_add_calc_variable {
+  margin: 5px 0 5px 10px;
+}
+.laq_calculated_formula .ld_advanced_tablebody .rTableCell {
+  text-align: center;
+}
+.laq_calculated_formula .ld_advanced_tablebody .rTableRow {
+  padding: 5px;
+}
+#learndash_question_answers .inside.answer_felder {
+  padding: 0px;
+}
+.cs-btn-audio-qs label {
+  font-size: 13px;
+  color: #5f5f5f;
+  font-weight: 700;
+  margin-bottom: 0px;
+  display: inline-block;
+}
+
+.cs-btn-audio-qs input[type="checkbox"] {
+  border: 2px solid #8c8f94;
+  border-radius: 15px;
+  background: #fff !important;
+  color: #50575e;
+  cursor: pointer;
+  position: relative;
+  width: 40px;
+  height: 20px;
+  box-shadow: none !important;
+}
+.cs-btn-audio-qs input[type="checkbox"]:after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  position: absolute;
+  top: 3px;
+  left: initial;
+  right: 3px !important;
+  background: #fff !important;
+  transition: 0.1s;
+  border-radius: 100%;
+  border: 2px solid #8c8f94;
+  display: inline-block;
+}
+.cs-btn-audio-qs input[type="checkbox"]:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  position: absolute;
+  top: 3px;
+  left: 3px !important;
+  background: #8c8f94 !important;
+  transition: 0.1s;
+  display: inline-block;
+}
+.cs-btn-audio-qs input[type="checkbox"]:checked {
+  background: #11a0d2 !important;
+  border: none;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.cs-btn-audio-qs input[type="checkbox"]:checked:after {
+  width: 8px;
+  height: 8px;
+  top: 4px;
+  left: initial;
+  right: 5px !important;
+  border-color: #fff;
+}
+.cs-btn-audio-qs input[type="checkbox"]:checked:before {
+  width: 3px;
+  height: 7px;
+  border-radius: 0px;
+  top: 9px;
+  left: 11px !important;
+  background: #fff !important;
+  transition: 0.1s;
+  display: inline-block;
+}
+.cs-btn-audio-qs tbody td:first-child {
+  vertical-align: top;
+}
+.cs-btn-audio-qs #ld_advanced_audio_recorder_duration {
+  padding: 0 0 0 5px;
+  width: 45px;
+  text-align: center;
+}
+.cs-btn-audio-qs
+  #ld_advanced_audio_recorder_duration::-webkit-inner-spin-button,
+.cs-btn-audio-qs
+  #ld_advanced_audio_recorder_duration::-webkit-outer-spin-button {
+  opacity: 1;
+}
+.inpt-indenticl {
+  padding: 10px 10px 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#ldadvq_wp_log-filter thead, 
+#ldadvq_wp_log-filter tfoot{
+    background: #dbdbdb;
+}
+#ldadvq_wp_log-filter #doaction, 
+#ldadvq_wp_log-filter #doaction2{
+    background: #074b79;
+    color: #fff;
+    border-color: #074b79;
+    font-size: 13px !important;
+    line-height: 2.15384615 !important;
+    padding: 0 10px !important;
+    min-height: 30px !important;
+}
+#ldadvq_wp_log-filter select#bulk-action-selector-top, 
+#ldadvq_wp_log-filter select#bulk-action-selector-bottom{
+        font-size: 14px !important;
+    line-height: 2 !important;
+        padding: 0 24px 0 8px !important;
+    min-height: 30px !important;
+}
+#ldadvq_wp_log-filter thead th, 
+#ldadvq_wp_log-filter tfoot th, 
+#ldadvq_wp_log-filter thead th a, 
+#ldadvq_wp_log-filter tfoot th a{
+    font-size: 15px;
+    color: #000;
+    font-weight: 500;
+}
+#ldadvq_wp_log-filter .tablenav{
+    height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#ldadvq_wp_log-filter .tablenav.top{
+    margin-bottom: 10px;
+}
+#ldadvq_wp_log-filter .tablenav .bulkactions{
+    display: inline-block !important;
+}
+#ldadvq_wp_log-filter .tablenav-pages.no-pages{
+    display: none;
+}
+#ldadvq_wp_log-filter .tablenav-pages, 
+#ldadvq_wp_log-filter span.pagination-links{
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 0px;
+    height: inherit !important;
+        margin-left: auto;
+    width: fit-content;
+    margin-top: 0px;
+}
+#ldadvq_wp_log-filter .tablenav-pages{
+    display: flex;
+}
+#ldadvq_wp_log-filter span.pagination-links{
+    display: flex !important;
+}
+#ldadvq_wp_log-filter .tablenav-pages .displaying-num{
+    display: inline-block !important;
+    position: inherit;
+}
+
+#ldadvq_wp_log-filter span.pagination-links .button{
+    width: 30px !important;
+    min-width: 30px !important;
+    padding: 0 4px !important;
+    font-size: 16px !important;
+    line-height: 1.625 !important;
+}
+#ldadvq_wp_log-filter span.pagination-links .current-page{
+    font-size: 13px !important;
+    padding: 0 8px !important;
+    line-height: 2 !important;
+    min-height: 30px !important;
+}
+.ldcepdf-systems-information-panel table{
+    margin-bottom: 0px;
+}
+.ldcepdf-systems-information-panel tbody tr td:nth-child(2){
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*RESPONSIVE*/
+
+@media(max-width: 990px){
+   
+    #ldadvq_wp_log-filter td:before{
+        display: none !important;
+    } 
+    #ldadvq_wp_log-filter .tutorlms-course{
+        display: block;
+        overflow-x: auto;
+    }
+    #ldadvq_wp_log-filter thead th a, 
+    #ldadvq_wp_log-filter thead td a, 
+    #ldadvq_wp_log-filter tfoot th a, 
+    #ldadvq_wp_log-filter tfoot td a{
+        padding: 0px !important;
+    }
+    #ldadvq_wp_log-filter th input[type="checkbox"], 
+    #ldadvq_wp_log-filter td input[type="checkbox"]{
+        margin: 0px !important;
+        width: 16px !important;
+        height: 16px !important;
+    }
+    #ldadvq_wp_log-filter .tablenav.top{
+        margin-top: 0px !important;
+    }
+    #ldadvq_wp_log-filter .bottom .tablenav-pages{
+        margin-top: 0px !important;
+    }
+    }
+
+    @media (max-width: 782px){
+        #ldadvq_wp_log-filter table{
+             overflow-x: auto;
+             display: block;
+        }
+        #ldadvq_wp_log-filter th, 
+        #ldadvq_wp_log-filter td{
+            width: 260px;
+            min-width: 260px;
+            padding: 10px !important;
+            box-sizing: border-box;
+            display: table-cell !important;
+        }   
+    }
+
+@media (max-width: 767px) {
+  .ld-advance-gen-tab .setting-table-wrapper tr td {
+    width: 100% !important;
+    display: block;
+    padding-bottom: 10px;
+  }
+  #general_settings table {
+    width: 100% !important;
+  }
+  .ld-advance-gen-tab tr td:first-child {
+    display: flex;
+  }
+  .laq_jumble_dnd_sentence td,
+  .laq_jumbled_sentence td,
+  .laq_calculated_formula_li tbody tr > td {
+    width: 100% !important;
+    display: block;
+  }
+  .rTableCell input.ld_advanced_jumbled_question_dropdown {
+    width: 99%;
+  }
+  .cs-tble-swipe thead th:first-child {
+    display: none;
+  }
+  .cs-tble-swipe tbody > tr {
+    display: grid;
+  }
+  .cs-tble-swipe tbody tr > td {
+    width: 100% !important;
+    display: block;
+  }
+  .cs-tble-swipe tbody tr > td:first-child {
+    order: 2;
+  }
+  .swpe-mn-flex {
+    min-height: 120px;
+  }
+  .ld-advance-gen-tab {
+    padding: 30px 20px;
+    margin-right: 10px;
+  }
+  #wlaq_license_options {
+    padding: 30px 20px;
+    margin-right: 10px;
+  }
+  .ld-advance-gen-tab tr td:first-child i {
+    margin: 0 0 0 auto;
+  }
+  .ld-advance-gen-tab p.submit input {
+    font-size: 14px;
+    padding: 5px 15px;
+  }
+  #wlaq_license_options .form-table tr td input {
+    width: 90%;
+    display: inline-block;
+  }
+  #wlaq_license_options p.submit input {
+    font-size: 14px;
+    padding: 5px 15px;
+    margin-top: 10px;
+  }
+  .ldcepdf-systems-information-panel table{
+    overflow-x: auto;
+    display: block;
+  }
+  .ld-advance-gen-tab, 
+  .wn_wrap.ldcepdf-systems-information-panel, 
+  .wn_wrap.ldadvq-imp-panel{
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  .ld-advance-gen-tab h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .ld-advanced-quiz-title {
+    line-height: 32px;
+  }
+
+  #wlaq_license_options h3 {
+    margin-top: 13px;
+  }
+  #wlaq_license_options h2,
+  .ld-advance-gen-tab h2 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  .ld-advance-gen-tab .setting-table-wrapper tr td {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .laq_audio_questions.cs-btn-audio-qs td {
+    display: block;
+    width: 100%;
+  }
+  .laq_jumble_dnd_sentence td,
+  .laq_jumbled_sentence td,
+  .laq_calculated_formula_li tbody tr > td,
+  .cs-tble-swipe tbody tr > td {
+    padding: 10px !important;
+    box-sizing: border-box;
+  }
+  .laq_calculated_formula_li .laq_calcu_formula_delete {
+    display: block;
+    width: fit-content;
+    margin-bottom: 15px;
+  }
+  .laq_calculated_formula_li input[type="checkbox"] {
+    margin-left: 10px;
+  }
+  #ldadvq_wp_log-filter th, 
+        #ldadvq_wp_log-filter td{
+            width: 200px;
+            min-width: 200px;
+        }
+}

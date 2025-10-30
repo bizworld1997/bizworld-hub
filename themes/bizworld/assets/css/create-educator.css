@@ -1,0 +1,423 @@
+body .select2-container .select2-dropdown {
+    max-width: 100vw !important;
+  }
+  
+  #multistepsform {
+    width: 40%;
+    margin: 50px auto;
+    text-align: center;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    font-family: montserrat, arial, verdana;
+  }
+  @media screen and (max-width: 767px) {
+    #multistepsform {
+      width: 90%;
+      margin: auto;
+    }
+  }
+  #multistepsform .select2-container--default .select2-selection--single {
+    border: 1px solid var(--bb-content-border-color);
+    height: fit-content;
+  }
+  #multistepsform
+    .select2-container--default
+    .select2-selection--single
+    .select2-selection__rendered {
+    line-height: 32px;
+    font-size: 15px;
+  }
+  #multistepsform input.invalid,
+  #multistepsform select.invalid {
+    border-color: red;
+  }
+  #multistepsform input:disabled,
+  #multistepsform select:disabled {
+    background-color: rgba(0, 0, 0, 0.05);
+    opacity: 1;
+    cursor: not-allowed;
+  }
+  #multistepsform span.bb-icon-l {
+    margin-left: 5px;
+  }
+  #multistepsform fieldset {
+    background: white;
+    border: 0 none;
+    border-radius: 8px;
+    box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.4);
+    padding: 0px 10px;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative;
+  }
+  @media screen and (max-width: 767px) {
+    #multistepsform fieldset {
+      margin: 0;
+    }
+  }
+  #multistepsform fieldset label {
+    font-size: 14px;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.5);
+  }
+  #multistepsform fieldset .fieldset-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  #multistepsform fieldset .fieldset-body-component {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 0px 50px;
+  }
+  #multistepsform fieldset .fieldset-body-component:nth-of-type(1) {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0px;
+  }
+  #multistepsform fieldset .fieldset-body-component .holder {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+  }
+  #multistepsform fieldset .fieldset-body-component .holder .button {
+    width: fit-content;
+    border-radius: 12px;
+  }
+  #multistepsform fieldset .fieldset-body-component #password_strength {
+    font-size: 15px;
+  }
+  #multistepsform fieldset .fieldset-body .bzw-preloader #bizworld-preloader {
+    position: relative !important;
+    background: none !important;
+    min-height: 400px !important;
+    height: 100% !important;
+    margin-top: -60px !important;
+  }
+  #multistepsform fieldset .fieldset-body .notice {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+  }
+  #multistepsform fieldset .fieldset-footer .next.action-button {
+    width: 70%;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  #multistepsform fieldset #educator_school {
+    color: #0e0f53;
+    margin: 30px 0px 0px 15px;
+    font-weight: 900;
+    font-size: 2rem;
+  }
+  #multistepsform fieldset .close-btn {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    color: #ff9911;
+    cursor: pointer;
+    padding-top: 0.5rem;
+  }
+  #multistepsform fieldset .close-btn:hover {
+    color: #0e0f53;
+  }
+  #multistepsform fieldset:not(:first-of-type) {
+    display: none;
+  }
+  #multistepsform input,
+  #multistepsform textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: montserrat;
+    color: #2c3e50;
+    font-size: 12px;
+    text-align: left;
+    background-color: #e0dede;
+  }
+  #multistepsform input:focus,
+  #multistepsform textarea:focus {
+    border-color: #0e0f53;
+    outline: none;
+    color: #637373;
+  }
+  #multistepsform input.create-educator,
+  #multistepsform textarea.create-educator {
+    width: fit-content;
+  }
+  #multistepsform .action-button {
+    width: 80%;
+    text-align: center;
+    background: #ff9911;
+    font-weight: bold;
+    color: #fff;
+    transition: 150ms;
+    border: 0 none;
+    border-radius: 1px;
+    cursor: pointer;
+    padding: 10px 5px;
+    margin: 10px 5px;
+    width: fit-content;
+  }
+  #multistepsform .action-button:hover,
+  #multistepsform .action-button:focus {
+    box-shadow: 0 0 0 2px #3e3f75, 0 0 0 3px #0e0f53;
+    color: #fff;
+  }
+  #multistepsform .fieldset-header {
+    margin-bottom: 50px;
+  }
+  #multistepsform .fieldset-header .fs-title {
+    font-size: 15px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 10px;
+    background: #0e0f53;
+    position: absolute;
+    width: 100%;
+    margin-left: -30px;
+    height: 35px;
+    line-height: 35px;
+    margin-top: -20px;
+    border-radius: 5px 5px 0 0;
+  }
+  #multistepsform .fieldset-header .fs-title.error {
+    background: #be1e2d;
+    border-bottom: 1px solid;
+  }
+  #multistepsform .fieldset-header .fs-subtitle {
+    font-weight: normal;
+    font-size: 13px;
+    color: #ffffff;
+    margin-bottom: 10px;
+    background: #ff9911;
+    position: absolute;
+    width: 100%;
+    margin-left: -30px;
+    margin-top: 15px;
+    height: 30px;
+    line-height: 30px;
+  }
+  #multistepsform .fieldset-header .fs-subtitle.error {
+    background: #be1e2d;
+  }
+  #multistepsform fieldset#classrooms_setup .fieldset-header {
+    margin-bottom: 40px;
+  }
+  #multistepsform #progressbar {
+    margin: 0;
+    overflow: hidden;
+    counter-reset: step;
+    width: 100%;
+    z-index: 100;
+    position: relative;
+  }
+  @media screen and (max-width: 767px) {
+    #multistepsform #progressbar {
+      margin: auto 0 30px 0;
+    }
+  }
+  #multistepsform #progressbar li {
+    list-style-type: none;
+    color: #0e0f53;
+    text-transform: uppercase;
+    font-size: 12px;
+    width: 33.33%;
+    float: left;
+    position: relative;
+  }
+  #multistepsform #progressbar li:before {
+    content: counter(step);
+    counter-increment: step;
+    width: 20px;
+    line-height: 20px;
+    display: block;
+    font-size: 10px;
+    color: #fff;
+    background: #0e0f53;
+    border-radius: 3px;
+    margin: 0 auto 5px auto;
+  }
+  #multistepsform #progressbar li:after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background: #0e0f53;
+    position: absolute;
+    left: -50%;
+    top: 9px;
+    z-index: -1;
+  }
+  #multistepsform #progressbar li:first-child:after {
+    content: none;
+  }
+  #multistepsform #progressbar li.active {
+    color: #ff9911;
+  }
+  #multistepsform #progressbar li.active:before,
+  #multistepsform #progressbar li.active:after {
+    background: #ff9911;
+    color: white;
+  }
+  
+  #create-educator {
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid #e7e9ec;
+    margin-bottom: 0;
+    display: flex;
+    position: absolute;
+    z-index: 10;
+    opacity: 1;
+  }
+  #create-educator #classrooms_setup td,
+  #create-educator #classrooms_setup th {
+    vertical-align: middle;
+  }
+  
+  .classrooms-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+    overflow-y: scroll;
+    overflow-x: clip;
+  }
+  .classrooms-list table.school-classroom-table {
+    border: none;
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .classrooms-list table.school-classroom-table td {
+    padding: 0;
+  }
+  .classrooms-list table.school-classroom-table td,
+  .classrooms-list table.school-classroom-table th {
+    vertical-align: middle;
+  }
+  .classrooms-list table.school-classroom-table th {
+    text-align: center;
+    border-bottom: 1px solid var(--bb-content-border-color) !important;
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 1;
+  }
+  .classrooms-list
+    table.school-classroom-table
+    th.classroom_action
+    > .toggle-btn {
+    margin-left: -24px;
+  }
+  .classrooms-list table.school-classroom-table tbody {
+    display: block;
+    max-height: 300px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  .classrooms-list table.school-classroom-table tbody tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+  }
+  .classrooms-list table.school-classroom-table thead,
+  .classrooms-list table.school-classroom-table tbody tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+  }
+  .classrooms-list .classroom {
+    flex: 0 1 calc(33% - 15px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+  }
+  
+  #submit-create-educator {
+    margin-bottom: 20px;
+    width: 60%;
+  }
+  
+  /* Success and Error Message Styles */
+.notice {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.notice.success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.notice.error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.notice.processing {
+    background-color: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}
+
+.success-message p,
+.error-message p,
+.processing-message {
+    margin: 0 0 10px 0;
+    font-weight: 500;
+}
+
+.educator-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 10px;
+    background-color: #0e0f53;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.educator-link:hover {
+    background-color: #0a0b42;
+    color: white;
+}
+
+/* Title states */
+h2.bb-bp-group-title.success {
+    color: #28a745 !important;
+}
+
+h2.bb-bp-group-title.error {
+    color: #dc3545 !important;
+}
+
+/*# sourceMappingURL=create-educator.css.map */

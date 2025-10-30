@@ -1,0 +1,104 @@
+.program-learn-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+.all-courses-wrapper {
+    flex: 2 1 60%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.learning-objectives {
+    flex: 1 1 35%;
+    .learning-objectives-block{
+    background: hsl(0, 8%, 87%);
+    border-radius: 12px;
+    padding: 2px 20px;
+    }
+}
+    /*good*/
+.course-block {
+    margin-bottom: 50px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 0px 20px;
+}
+    /*good*/
+.course-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #222;
+}
+    /*good*/
+.ld-section-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 15px 0 10px;
+    color : #f91;
+}
+    /*good*/
+.ld-lesson-grid-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.all-courses-wrapper .course-block .ld-lesson-grid-row .ld-item-list-item {
+        border: 1px solid rgba(0, 0, 0, 21%);
+        background-color: hsl(0, 8%, 87%);
+        flex: 1 1 calc(50% - 10px);
+        padding: 18px;
+        border-radius: 10px;
+        text-align: center;
+        transition: all 0.2s ease;
+        .ld-item-name {
+            font-weight: 500;
+            font-size: 16px;
+            color: #333;
+            text-decoration: none;
+            display: block;
+        }
+}
+
+.all-courses-wrapper .course-block .ld-lesson-grid-row .ld-item-list-item.completed {
+    border : 1px solid #f91;
+}
+
+.all-courses-wrapper .course-block .ld-lesson-grid-row .ld-item-list-item:hover {
+    background-color: #d6d1d1; 
+    background-color: hsl(0, 8%, 67%);
+    transform: translateY(-4px); 
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* soft shadow */
+    .ld-item-name {
+        color : #0e0f53;
+    }
+}
+
+.custom-lesson-icon {
+    margin-top : 18px;
+}
+
+.custom-lesson-icon .lesson-status-custom {
+    font-size: 18px;
+    display: inline-block;
+    padding: 4px 6px;
+    border-radius: 50%;
+    color: #fff;
+}
+
+.lesson-status-custom#done {
+    background-color: transparent;
+    color : white !important;
+    background-color: #f91;
+}
+
+.lesson-status-custom#pending {
+    height: 40px;
+    width: 40px;
+    background-color: white;
+}

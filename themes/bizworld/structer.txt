@@ -1,0 +1,73 @@
+Component Structure
+Apply to handlers.php
+Main Components:
+A. cohorts-table.php (Main View)
+Primary template file that renders the cohorts interface
+Contains:
+Create Cohort button
+Table structure with columns (Name, Country, No. Students, Mentors, Actions)
+Modal form for creating new cohorts
+WordPress nonce field for security
+Uses WordPress template functions and escaping for security
+B. handlers.php (AJAX Handlers)
+Contains all server-side logic
+Key functions:
+bzw_handle_create_cohort()
+Handles cohort creation
+Validates input data
+Creates BuddyPress group
+Assigns mentors
+Sets group metadata
+bzw_handle_get_mentors_list()
+Retrieves available mentors
+Returns formatted mentor data
+bzw_handle_delete_cohort()
+Handles cohort deletion
+Verifies permissions
+Removes group data
+C. cohorts-table.css (Styling)
+Organized sections for:
+Table layout and grid structure
+Modal styling
+Form elements
+Button styles
+Responsive design rules
+Interactive elements (hover states, transitions)
+D. cohorts-table.js (Client-side Logic)
+Handles:
+Modal interactions (open/close)
+Form submission via AJAX
+Mentor loading and display
+Delete functionality
+Uses WordPress AJAX system
+Includes error handling
+Manages UI states (loading, success, error)
+Key Integration Points:
+A. WordPress Integration
+Uses WordPress AJAX (wp_ajax actions)
+Implements nonce security
+Follows WordPress coding standards
+Utilizes WordPress functions for data handling
+B. BuddyPress Integration
+Creates and manages groups
+Handles group metadata
+Manages member roles (admins/mentors)
+Uses BuddyPress group functions
+Security Measures:
+Nonce verification for all AJAX requests
+Input sanitization
+Permission checks
+Proper escaping of output
+Secure handling of user roles
+Data Flow:
+User Interface → AJAX Request
+Handler Validation → Data Processing
+Database Operation → Response
+Client-side Update
+To create a similar tab in the future, you would need to:
+Follow the same directory structure
+Implement similar security measures
+Create corresponding handlers for your functionality
+Follow the same pattern for AJAX interactions
+Maintain consistent styling approach
+Use the same integration patterns with WordPress/BuddyPress

@@ -1,0 +1,249 @@
+/* Cohort Management Styles */
+
+/* Business Group Content */
+.business-group-content {
+    padding: 20px;
+}
+
+.business-info {
+    margin-bottom: 30px;
+}
+
+.business-info h3 {
+    margin: 0 0 10px;
+    color: #333;
+}
+
+.business-members {
+    margin-bottom: 30px;
+}
+
+.business-members h4 {
+    margin: 0 0 15px;
+    color: #333;
+}
+
+.member-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.member-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.member-item:last-child {
+    border-bottom: none;
+}
+
+.member-item a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.member-item a:hover {
+    text-decoration: underline;
+}
+
+.member-roles {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.business-actions {
+    margin-top: 20px;
+}
+
+/* Member Selection Modal */
+.member-selection-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.modal-content .close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+}
+
+.member-search {
+    margin-bottom: 20px;
+}
+
+.member-search-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.modal-actions {
+    margin-top: 20px;
+    text-align: right;
+}
+
+/* Notices */
+.notice {
+    margin: 0 0 20px;
+    padding: 10px 15px;
+    border-left: 4px solid #fff;
+}
+
+.notice-success {
+    background: #f0f8f0;
+    border-left-color: #46b450;
+}
+
+.notice-error {
+    background: #fef7f7;
+    border-left-color: #dc3232;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .business-group-content {
+        padding: 15px;
+    }
+    
+    .member-item {
+        padding: 8px 0;
+    }
+    
+    .modal-content {
+        width: 95%;
+        margin: 10px;
+    }
+}
+
+/* Create Cohort Form */
+.create-cohort-form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.create-cohort-form h2 {
+    margin: 0 0 20px;
+    color: #333;
+}
+
+.form-field {
+    margin-bottom: 20px;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-field input[type="text"],
+.form-field textarea,
+.form-field select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-actions {
+    margin-top: 30px;
+    text-align: right;
+}
+
+/* Yes! Program Checkout Fields */
+.woocommerce-checkout #yes_program {
+    background: #f8f9fa;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+    border: 1px solid #e9ecef;
+}
+
+.woocommerce-checkout #yes_program h3 {
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e9ecef;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.woocommerce-checkout #yes_program .form-row {
+    margin-bottom: 15px;
+}
+
+.woocommerce-checkout #yes_program label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #495057;
+}
+
+.woocommerce-checkout #yes_program input[type="text"],
+.woocommerce-checkout #yes_program select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: border-color 0.15s ease-in-out;
+}
+
+.woocommerce-checkout #yes_program input[type="text"]:focus,
+.woocommerce-checkout #yes_program select:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.woocommerce-checkout #yes_program .woocommerce-error {
+    margin: 0 0 20px;
+    padding: 10px;
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    color: #721c24;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .woocommerce-checkout #yes_program {
+        padding: 15px;
+    }
+    
+    .woocommerce-checkout #yes_program h3 {
+        font-size: 1.1em;
+    }
+} 

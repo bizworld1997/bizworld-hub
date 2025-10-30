@@ -1,0 +1,1582 @@
+body.groups.students .students-management-header .print_students_credentials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 8px;
+}
+body.groups.students
+  .students-management-header
+  .print_students_credentials_text {
+  font-size: 16px;
+}
+body.groups.students
+  .students-management-header
+  .print_students_credentials
+  button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e2e2e2;
+  color: #333;
+  border: 1px solid #e2e2e2;
+}
+body.groups.students
+  .students-management-header
+  .print_students_credentials
+  button:is(:hover, :active, :focus) {
+  background-color: #d3d3d3;
+  border-color: #d3d3d3;
+  color: #333;
+}
+body.groups.students
+  .students-management-header
+  .print_students_credentials
+  button
+  .print_students_inner,
+body.groups.students
+  .students-management-header
+  .print_students_credentials
+  button
+  .print_students_excel_inner {
+  border-right: 1px solid;
+  padding-right: 10px;
+}
+body.groups.students
+  .students-management-header
+  .print_students_credentials
+  button
+  span.bb-icon-download {
+  padding-left: 10px;
+}
+body.groups.students .account-stats-container {
+  display: flex;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  width: 100%;
+}
+body.groups.students .account-stats-container .account-stat-box {
+  flex: 1;
+  margin: 30px 20px;
+  border-right: 1px solid #d6d6d6;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body.groups.students .account-stats-container .account-stat-box:last-child {
+  border-right: none;
+}
+body.groups.students .account-stats-container .account-stat-box h2 {
+  margin: 0;
+  font-size: 2em;
+  color: #333;
+  font-weight: 800;
+}
+body.groups.students .account-stats-container .account-stat-box p {
+  margin: -13px 0 0;
+  color: #000;
+}
+body.groups.students .manage_students_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+body.groups.students
+  .manage_students_header
+  .search-form-has-reset
+  input[type="search"],
+body.groups.students
+  .manage_students_header
+  #buddypress
+  .search-form-has-reset {
+  border: none;
+  box-shadow: none;
+}
+body.groups.students
+  .manage_students_header
+  .search-form-has-reset
+  input[type="search"]
+  #bbp_search,
+body.groups.students
+  .manage_students_header
+  #buddypress
+  .search-form-has-reset
+  #bbp_search {
+  padding-right: 30px;
+  padding-top: 0;
+  padding-bottom: 0;
+  height: 38px;
+  background: #f5f5f5;
+}
+body.groups.students .manage_students_header .subnav-search.members-search {
+  margin-top: 0;
+  width: 150px;
+}
+body.groups.students .manage_students_header .bulk-actions .select-wrap {
+  width: 140px;
+}
+body.groups.students
+  .manage_students_header
+  .bulk-actions
+  .select-wrap
+  #select2-bulk-action-selector-container {
+  font-size: 14px;
+}
+body.groups.students .manage_students_header .bulk-assign,
+body.groups.students .manage_students_header .bulk-actions,
+body.groups.students .manage_students_header .students-search-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+body.groups.students .manage_students_header .bulk-assign button,
+body.groups.students .manage_students_header .bulk-actions button,
+body.groups.students .manage_students_header .students-search-form button {
+  background-color: #e2e2e2;
+  color: #333;
+  border: 1px solid #e2e2e2;
+}
+body.groups.students
+  .manage_students_header
+  .bulk-assign
+  button:is(:hover, :active, :focus),
+body.groups.students
+  .manage_students_header
+  .bulk-actions
+  button:is(:hover, :active, :focus),
+body.groups.students
+  .manage_students_header
+  .students-search-form
+  button:is(:hover, :active, :focus) {
+  background-color: #d3d3d3;
+  border-color: #d3d3d3;
+  color: #333;
+}
+body.groups.students .manage_students_header .bulk-assign .select-wrap,
+body.groups.students .manage_students_header .bulk-actions .select-wrap,
+body.groups.students
+  .manage_students_header
+  .students-search-form
+  .select-wrap {
+  font-size: 16px;
+}
+body.groups.students .manage_students_header .bulk-assign .dropdown-container,
+body.groups.students .manage_students_header .bulk-actions .dropdown-container,
+body.groups.students
+  .manage_students_header
+  .students-search-form
+  .dropdown-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+body.groups.students .manage_students_header .bulk-assign .dropdown-toggle,
+body.groups.students .manage_students_header .bulk-actions .dropdown-toggle,
+body.groups.students
+  .manage_students_header
+  .students-search-form
+  .dropdown-toggle {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  padding: 5px 10px;
+  margin-right: 10px;
+}
+.select2-dropdown.bulk-action-select {
+  padding: 0 !important;
+}
+body.groups.students .students-management {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 15px auto;
+}
+body.groups.students .students-management-title {
+  margin: 0;
+}
+body.groups.students .students-management-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 5px 10px 30px;
+}
+body.groups.students .students-management-header .subnav-search.members-search {
+  margin: 0;
+}
+body.groups.students .students-management-header .manage-students {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+  /* background-color: #0e0f53; */
+  border-radius: 4px;
+  flex-wrap: wrap;
+}
+body.groups.students .students-management-header .manage-students button {
+  background-color: #0e0f53;
+  border-color: #0e0f53;
+  border: 0;
+  height: 40px;
+}
+body.groups.students
+  .students-management-header
+  .manage-students
+  button.create-student {
+  display: flex;
+  align-items: center;
+  border-radius: 0;
+  gap: 15px;
+  border-right: 1px solid;
+}
+body.groups.students
+  .students-management-header
+  .manage-students
+  button.create-student
+  span.bb-icon-user-plus {
+  font-size: 25px;
+}
+body.groups.students
+  .students-management-header
+  .manage-students
+  button.bulk-create-student {
+  border-radius: 0 4px 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+body.groups.students
+  .students-management-header
+  .manage-students
+  button.bulk-create-student
+  span.bb-icon-l.bb-icon-upload {
+  font-size: 25px;
+}
+body.groups.students
+  .students-management-header
+  .manage-students
+  button.all-students {
+  border-radius: 4px 0 0 4px;
+  border-right: 1px solid;
+}
+body.groups.students .students-management-header .manage-students button:hover,
+body.groups.students .students-management-header .manage-students button:active,
+body.groups.students .students-management-header .manage-students button:focus {
+  background-color: #3e3f75;
+  box-shadow: none;
+}
+body.groups.students
+  .students-management-header
+  .manage-students
+  button.active-tab {
+  background-color: #f91;
+  box-shadow: none;
+}
+body.groups.students .students-management .subnav-search.groups-search {
+  margin-top: 0;
+}
+body.groups.students .students-management-content {
+  width: 100%;
+}
+body.groups.students .manage-students-header {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #f5f5f5;
+  border-radius: var(--bb-block-radius);
+  padding: 15px 0;
+  margin-bottom: 20px;
+}
+body.groups.students .manage-students-header div {
+  font-size: 16px;
+  font-weight: 500;
+  border-right: 1px solid var(--bb-content-border-color);
+  text-align: center;
+  vertical-align: middle;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 26px;
+}
+body.groups.students .manage-students-header div.student_avatar {
+  width: 6%;
+  padding-right: 0;
+}
+body.groups.students .manage-students-header div.student_avatar.school {
+  padding-left: 26px;
+}
+body.groups.students .manage-students-header div.student_avatar div {
+  border-right: none !important;
+}
+body.groups.students .manage-students-header div.student_name {
+  width: 15%;
+}
+body.groups.students .manage-students-header div.student_login {
+  width: 14%;
+}
+body.groups.students .manage-students-header div.student_password {
+  width: 16%;
+}
+body.groups.students .manage-students-header div.student_classroom {
+  width: 15%;
+  flex-direction: column;
+}
+body.groups.students .manage-students-header div.student_classroom div {
+  border: none;
+}
+body.groups.students
+  .manage-students-header
+  div.student_classroom
+  .sub-cell-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body.groups.students
+  .manage-students-header
+  div.student_classroom
+  .sub-cell-container
+  .sub-cell {
+  padding: 10px;
+  border-top: 1px solid #d6d6d6;
+}
+body.groups.students
+  .manage-students-header
+  div.student_classroom
+  .sub-cell-container
+  .sub-cell.previous-year {
+  border-right: 1px solid var(--bb-content-border-color);
+}
+body.groups.students .manage-students-header div.student_actions {
+  border-right: none;
+  width: 10%;
+}
+body.groups.students .item-body #subnav-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+body.groups.students .item-body #subnav-filters .subnav-search {
+  display: block;
+}
+body.groups.students .student-delete-content {
+  position: relative;
+  background: #fff;
+  width: auto;
+  max-width: 500px;
+  margin: 0 auto;
+  position: relative;
+  resize: both;
+  min-height: 400px;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 40px auto;
+  box-shadow: 0 3px 24px 0 rgba(18, 43, 70, 0.28);
+  font-size: 16px;
+  line-height: 1.6875rem;
+  color: var(--bb-body-text-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+body.groups.students .student-delete-content-title {
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  color: #fff;
+  background-color: #be1e2d;
+  font-size: 25px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+body.groups.students
+  .student-delete-content
+  .student-delete-content-body
+  .bzw-preloader
+  #bizworld-preloader {
+  position: relative !important;
+  background: none !important;
+  min-height: 400px !important;
+  height: 100% !important;
+  margin-top: -60px !important;
+}
+body.groups.students .student-delete-content .mfp-close {
+  display: none;
+}
+body.groups.students .student-delete-content .student-delete-content-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+body.groups.students .manage-student-classrooms {
+  position: relative;
+  background: #fff;
+  width: auto;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  resize: both;
+  min-height: 600px;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 40px auto;
+  box-shadow: 0 3px 24px 0 rgba(18, 43, 70, 0.28);
+  font-size: 16px;
+  line-height: 1.6875rem;
+  color: var(--bb-body-text-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+body.groups.students
+  .manage-student-classrooms
+  .classrooms-list
+  .bzw-preloader
+  #bizworld-preloader {
+  position: relative !important;
+  background: none !important;
+  min-height: 400px !important;
+  height: 100% !important;
+}
+body.groups.students .manage-student-classrooms #confirm-classroom-selection {
+  margin: 10px auto 30px auto;
+  text-align: center;
+  display: flex;
+}
+body.groups.students .manage-student-classrooms-content-title {
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  color: #fff;
+  background-color: #0e0f53;
+  font-size: 25px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+body.groups.students .manage-student-classrooms td,
+body.groups.students .manage-student-classrooms th {
+  text-align: center;
+}
+body.groups.students .manage-student-classrooms .mfp-close {
+  display: none;
+}
+body.groups.students .manage-student-classrooms .student-delete-content-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+body.groups.students .manage-student-classrooms-content-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+body.groups.students .manage-student-classrooms-content-footer .mfp-close {
+  display: none;
+}
+body.groups.students .manage-student-classrooms .no-classrooms {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+body.groups.students .edit-student-details {
+  position: relative;
+  background: #fff;
+  width: auto;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  resize: both;
+  min-height: 600px;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 40px auto;
+  box-shadow: 0 3px 24px 0 rgba(18, 43, 70, 0.28);
+  font-size: 16px;
+  line-height: 1.6875rem;
+  color: var(--bb-body-text-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+body.groups.students .edit-student-details #confirm-classroom-selection {
+  margin: 10px auto 30px auto;
+  text-align: center;
+  display: flex;
+}
+body.groups.students .edit-student-details-content-title {
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  color: #fff;
+  background-color: #0e0f53;
+  font-size: 25px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+body.groups.students .edit-student-details td,
+body.groups.students .edit-student-details th {
+  text-align: center;
+}
+body.groups.students .edit-student-details .mfp-close {
+  display: none;
+}
+body.groups.students .edit-student-details-content-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+body.groups.students .edit-student-details-content-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+body.groups.students .edit-student-details-content-footer .mfp-close {
+  display: none;
+}
+body.groups.students .edit-student-details .no-classrooms {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+body.groups.students .edit-student-details-content-body {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  justify-content: space-between;
+  margin: 30px auto;
+}
+body.groups.students .edit-student-details-content-body .ui-tabs-panel {
+  width: 100%;
+}
+body.groups.students .edit-student-details-content-body .ui-tabs-panel form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  gap: 20px;
+}
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-panel
+  form
+  input,
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-panel
+  form
+  div {
+  width: 70%;
+}
+body.groups.students .edit-student-details-content-body .ui-tabs-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body.groups.students .edit-student-details-content-body .ui-tabs-nav li.ui-tab {
+  background-color: #f5f5f5;
+  float: left;
+  margin: 0;
+  padding: 10px;
+  overflow: hidden;
+}
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-nav
+  li.ui-tab
+  a {
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 20px 30px;
+}
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-nav
+  li.ui-tab:hover {
+  background-color: #f91;
+  color: #4f4d4d;
+}
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-nav
+  li.ui-tab.ui-state-active {
+  background-color: #0e0f53;
+}
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-nav
+  li.ui-tab.ui-state-active
+  a {
+  font-weight: 600;
+  color: #fff;
+}
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-nav
+  li.ui-tab:last-child {
+  border-radius: 0 8px 8px 0 !important;
+}
+body.groups.students
+  .edit-student-details-content-body
+  .ui-tabs-nav
+  li.ui-tab:first-child {
+  border-radius: 8px 0 0 8px;
+}
+body.groups.students .students-table {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+body.groups.students .students-table .list-wrap-inner {
+  padding-right: 0 !important;
+  justify-content: space-evenly;
+}
+body.groups.students .students-table .list-wrap-inner .student_avatar {
+  margin-right: 20px;
+}
+body.groups.students .students-table .list-wrap-inner .student_avatar.school {
+  padding-left: 20px;
+}
+body.groups.students .students-table .list-wrap-inner .student_name {
+  width: 15%;
+}
+body.groups.students .students-table .list-wrap-inner .student_login {
+  width: 12%;
+  font-size: 15px;
+  font-weight: 500;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_login
+  button#copyusername {
+  right: 4px;
+  top: 0;
+  height: 100%;
+  width: 30px;
+  border: 0;
+  padding: 0;
+  background: 0 0 !important;
+  color: #0e0f53 !important;
+  box-shadow: none;
+  cursor: pointer;
+}
+body.groups.students .students-table .list-wrap-inner .student_password {
+  width: 15%;
+  position: relative;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password
+  button#copypass {
+  position: absolute;
+  right: 36px;
+  top: 0;
+  height: 100%;
+  width: 30px;
+  border: 0;
+  padding: 0;
+  background: 0 0 !important;
+  color: #000 !important;
+  box-shadow: none;
+  cursor: pointer;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password
+  .password-toggle {
+  width: 80%;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password
+  .password-toggle
+  > .picture-password {
+  max-height: 72px !important;
+  border-radius: 10px;
+  max-width: 100px;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password
+  .password-toggle
+  > input {
+  pointer-events: none;
+  font-weight: 600;
+}
+body.groups.students .students-table .list-wrap-inner .student_password_inner {
+  width: 90%;
+  margin: auto;
+  background-color: var(--bb-secondary-button-background-regular);
+  color: var(--bb-secondary-button-text-regular);
+  border: 1px solid var(--bb-secondary-button-border-regular);
+  border-radius: 8px;
+  padding: 4px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password_inner_text {
+  padding: 6px;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password_inner
+  .bb-icon-l {
+  padding: 5px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #0e0f53;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password
+  .bb-icon-l,
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_password
+  .bb-icon {
+  color: #0e0f53 !important;
+}
+body.groups.students .students-table .list-wrap-inner .student_classroom {
+  width: 15%;
+  text-align: center;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_classroom
+  .sub-cell-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_classroom
+  .sub-cell-container
+  .sub-cell {
+  padding: 20px 10px;
+  flex: 1;
+  text-align: center;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_classroom
+  .sub-cell-container
+  .sub-cell.previous-year {
+  border-right: 1px solid var(--bb-content-border-color);
+}
+body.groups.students .students-table .list-wrap-inner .student_account_status {
+  width: 20%;
+  text-align: center;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-active
+  .activated {
+  display: table;
+  background: #13c40e;
+  box-shadow: 0 4px 20px rgba(19, 196, 14, 0.15);
+  line-height: 20px;
+  padding: 12px;
+  border-radius: 22px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease, box-shadow 0.3s ease;
+  margin: auto;
+  pointer-events: none;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-active
+  .activated
+  span {
+  display: inline-block;
+  vertical-align: top;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 50%;
+  margin: 0 4px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-active
+  .activated
+  span:before {
+  content: "";
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: #13c40e;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-active
+  .activated
+  span
+  svg {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: 50%;
+  top: 50%;
+  margin: -6px 0 0 -6px;
+  z-index: 1;
+  fill: #13c40e;
+  opacity: 1;
+  transform: scale(1);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-active
+  .activated
+  ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  height: 20px;
+  width: 70px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-active
+  .activated
+  ul
+  li {
+  --rotateX: 0deg;
+  backface-visibility: hidden;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw {
+  display: flex;
+  margin: 0;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.2509803922);
+  border-radius: 44px;
+  margin: auto;
+  position: relative;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  i.bb-icon-paste {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  cursor: pointer;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  .icon-container {
+  display: none;
+  position: absolute;
+  right: 16px;
+  top: calc(50% - 10px);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  input.licenseinpt {
+  width: 100%;
+  border-radius: 100px 0 0 100px;
+  border: none;
+  background-color: #e2e2e2 !important;
+  color: #333;
+  margin: 0;
+  font-family: "Montserrat", Sans-serif;
+  text-align: center;
+  font-size: 13px;
+  padding: 0 27px;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  input.licenseinpt::-moz-placeholder {
+  color: rgba(51, 51, 51, 0.8);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  input.licenseinpt::placeholder {
+  color: rgba(51, 51, 51, 0.8);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  input.licensebtn {
+  margin-top: 5px;
+  color: #fff;
+  border: none;
+  background-color: #0e0f53 !important;
+  border-color: #0e0f53 !important;
+  margin-left: -10% !important;
+  width: 80px;
+  padding: 0 12px !important;
+  margin-top: 0;
+  font-size: 14px !important;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  input.licensebtn:is(:hover, :focus, :active) {
+  background-color: #f91 !important;
+  border-color: #f91 !important;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  input.licensebtn.loading {
+  width: 51px !important;
+  cursor: default !important;
+  background-color: #0e0f53 !important;
+  border-color: #0e0f53 !important;
+  color: rgba(0, 0, 0, 0) !important;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .formwrapbzw
+  input.licensebtn.loading
+  + .icon-container {
+  display: block;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate {
+  display: table;
+  background: #f91;
+  box-shadow: 0 4px 20px rgba(255, 153, 17, 0.15);
+  line-height: 20px;
+  padding: 12px;
+  border-radius: 22px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease, box-shadow 0.3s ease;
+  margin: auto;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate[disabled] {
+  pointer-events: none;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  span {
+  display: inline-block;
+  vertical-align: top;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 50%;
+  margin: 0 4px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  span:before {
+  content: "";
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: #f91;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  span
+  svg {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: 50%;
+  top: 50%;
+  margin: -6px 0 0 -6px;
+  z-index: 1;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  span
+  svg:nth-child(1) {
+  width: 20px;
+  height: 20px;
+  top: 0;
+  left: 0;
+  fill: none;
+  margin: 0;
+  stroke: #fff;
+  stroke-width: 1px;
+  stroke-dashoffset: 94.248;
+  stroke-dasharray: 47.124;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  span
+  svg:nth-child(2) {
+  fill: #f91;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  span
+  svg:nth-child(3) {
+  fill: #f91;
+  transform: translateY(20px);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    opacity 0.3s ease;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate:hover {
+  box-shadow: 0 8px 24px rgba(255, 153, 17, 0.15);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate:hover
+  span
+  svg:nth-child(2) {
+  transform: translateY(-20px);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate:hover
+  span
+  svg:nth-child(3) {
+  transform: translateY(0);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate:active {
+  transform: scale(0.94);
+  box-shadow: 0 4px 16px rgba(19, 196, 14, 0.18);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading
+  span {
+  background: none;
+  transition: background 0.1s ease 0.3s;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading
+  span:before {
+  transform: scale(1);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading
+  span
+  svg:nth-child(1) {
+  animation: turn 1.6s linear infinite forwards,
+    path 1.6s linear infinite forwards;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading
+  span
+  svg:nth-child(2) {
+  transform: translateY(-20px);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading
+  span
+  svg:nth-child(3) {
+  opacity: 0;
+  transform: translateY(0) scale(0.6);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading
+  ul {
+  transform: rotateX(90deg);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading.done {
+  background: #13c40e;
+  box-shadow: 0 4px 20px rgba(19, 196, 14, 0.15);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading.done
+  span {
+  background: #fff;
+  transition: background 0.1s ease 0s;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading.done
+  span:before {
+  background: #13c40e;
+  transform: scale(0);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading.done
+  span
+  svg:nth-child(1) {
+  animation: none;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading.done
+  span
+  svg:nth-child(3) {
+  fill: #13c40e;
+  opacity: 1;
+  transform: scale(1);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.3s,
+    opacity 0.4s ease 0.25s;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate.loading.done
+  ul {
+  transform: rotateX(180deg);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  height: 20px;
+  width: 70px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  ul
+  li {
+  --rotateX: 0deg;
+  backface-visibility: hidden;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  transform-origin: 50% 50%;
+  transform: rotateX(var(--rotateX)) translateZ(10px);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  ul
+  li:nth-child(2) {
+  --rotateX: -90deg;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .activate
+  ul
+  li:nth-child(3) {
+  --rotateX: -180deg;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .inactivated {
+  display: table;
+  background: #ff0018;
+  box-shadow: 0 4px 20px rgba(255, 0, 24, 0.15);
+  line-height: 20px;
+  padding: 12px;
+  border-radius: 22px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease, box-shadow 0.3s ease;
+  margin: auto;
+  pointer-events: none;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .inactivated
+  span {
+  display: inline-block;
+  vertical-align: top;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 50%;
+  margin: 0 4px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .inactivated
+  span:before {
+  content: "";
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: #ff0018;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .inactivated
+  span
+  svg {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: 50%;
+  top: 50%;
+  margin: -6px 0 0 -6px;
+  z-index: 1;
+  fill: #ff0018;
+  opacity: 1;
+  transform: scale(1);
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .inactivated
+  ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  height: 20px;
+  width: 70px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_account_status
+  .column-bzw-student-status-bzw-inactive
+  .inactivated
+  ul
+  li {
+  --rotateX: 0deg;
+  backface-visibility: hidden;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+}
+@keyframes turn {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes path {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+body.groups.students .students-table .list-wrap-inner .student_actions {
+  width: 10%;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: space-evenly;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_actions
+  .bb_more_options.member-dropdown {
+  position: absolute !important;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_actions
+  .bb_more_options.member-dropdown
+  .bb_more_options_list {
+  top: -75px !important;
+  right: -80px !important;
+}
+body.groups.students
+  .students-table
+  .list-wrap-inner
+  .student_actions
+  .bb_more_options.member-dropdown
+  .bb_more_options_list.is_visible {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 15px;
+  width: -moz-fit-content !important;
+  width: fit-content !important;
+  flex-direction: column;
+}
+.single-item.subgroups .item-body #subnav-filters .subnav-search {
+  display: block;
+}
+.loader {
+  position: relative;
+  height: 20px;
+  width: 20px;
+  display: inline-block;
+  animation: around 5.4s infinite;
+}
+@keyframes around {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.loader::after,
+.loader::before {
+  content: "";
+  position: absolute;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  border-width: 2px;
+  border-color: #fff #fff rgba(0, 0, 0, 0) rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-radius: 20px;
+  box-sizing: border-box;
+  top: 0;
+  left: 0;
+  animation: around 0.7s ease-in-out infinite;
+}
+.loader::after {
+  animation: around 0.7s ease-in-out 0.1s infinite;
+  background: rgba(0, 0, 0, 0);
+}

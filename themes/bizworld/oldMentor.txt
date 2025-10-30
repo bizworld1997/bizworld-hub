@@ -1,0 +1,1739 @@
+
+// Add new group tab for Mentors
+function add_mentors_group_tab() {
+    // Check if we're in a group and it's the specific group we want
+    if ( bp_is_group() && (int)bp_get_current_group_id() === 745 ) {
+        bp_core_new_subnav_item(
+            array(
+                'name'            => __('Mentors', 'bzw-theme'),
+                'slug'            => 'mentors',
+                'parent_url'      => bp_get_group_permalink( groups_get_current_group() ),
+                'parent_slug'     => bp_get_current_group_slug(),
+                'screen_function' => 'display_mentors_tab_content',
+                'position'        => 51,
+                'item_css_id'     => 'mentors'
+            )
+        );
+    }
+}
+add_action( 'bp_setup_nav', 'add_mentors_group_tab', 100 );
+
+// Display content for the mentors tab
+function display_mentors_tab_content() {
+    add_action( 'bp_template_title', 'mentors_tab_title' );
+    add_action( 'bp_template_content', 'mentors_tab_content' );
+    bp_core_load_template( apply_filters( 'bp_core_template_plugin', 'members/single/plugins' ) );
+}
+
+function mentors_tab_title() {
+    echo '<div class="manage-mentors-title">';
+    echo __('Manage Mentors', 'bzw-theme');
+    echo '</div>';
+}
+
+// Add this function to enqueue Magnific Popup scripts and styles
+function enqueue_magnific_popup() {
+    if (bp_is_group() && (int)bp_get_current_group_id() === 745) {
+        wp_enqueue_style('magnific-popup', 'https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css');
+        wp_enqueue_script('magnific-popup', 'https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js', array('jquery'), null, true);
+    }
+}
+add_action('wp_enqueue_scripts', 'enqueue_magnific_popup');
+
+// Update the get_mentors_list() function to include proper popup links
+function get_mentors_list() {
+    // Get current page
+    $paged = isset($_GET['paged']) ? max(1, intval($_GET['paged'])) : 1;
+    $per_page = 10;
+    $offset = ($paged - 1) * $per_page;
+
+    // Get total number of mentors
+    $total_mentors = groups_get_group_members(array(
+        'group_id' => bp_get_current_group_id(),
+        'group_role' => array('admin', 'mod'),
+        'per_page' => -1
+    ));
+
+    // Get paginated mentors
+    $mentors = groups_get_group_members(array(
+        'group_id' => bp_get_current_group_id(),
+        'group_role' => array('admin', 'mod'),
+        'per_page' => $per_page,
+        'page' => $paged
+    ));
+
+    if (empty($mentors['members'])) {
+        return false;
+    }
+
+    $output = '<div class="mentors-list-wrapper">';
+    
+    // Mentors list
+    foreach ($mentors['members'] as $mentor) {
+        // Get cohorts this mentor is assigned to
+        $mentor_cohorts = get_user_meta($mentor->ID, 'assigned_cohorts', true);
+        $cohort_names = array();
+        if (!empty($mentor_cohorts)) {
+            foreach ($mentor_cohorts as $cohort_id) {
+                $cohort = groups_get_group($cohort_id);
+                if ($cohort) {
+                    $cohort_names[] = $cohort->name;
+                }
+            }
+        }
+
+        $output .= sprintf(
+            '<div class="mentor-row">
+                <div class="mentor_name">%s</div>
+                <div class="mentor_email">%s</div>
+                <div class="mentor_cohorts">%s</div>
+                <div class="mentor_actions">
+                    <a href="#view-mentor-%d" class="action-icon popup-with-form" title="View Profile">
+                        <span class="dashicons dashicons-admin-users"></span>
+                    </a>
+                    <a href="#edit-mentor-%d" class="action-icon popup-with-form" title="Edit">
+                        <span class="dashicons dashicons-edit"></span>
+                    </a>
+                    <a href="#delete-mentor-%d" class="action-icon popup-with-zoom-anim" title="Delete">
+                        <span class="dashicons dashicons-trash"></span>
+                    </a>
+                </div>
+            </div>',
+            esc_html(bp_core_get_user_displayname($mentor->ID)),
+            esc_html(bp_core_get_user_email($mentor->ID)),
+            esc_html(implode(', ', $cohort_names)),
+            $mentor->ID,
+            $mentor->ID,
+            $mentor->ID
+        );
+
+        // Add popup forms for this mentor
+        $output .= sprintf(
+            '<div id="view-mentor-%1$d" class="white-popup mfp-hide">
+                <h2>Mentor Profile</h2>
+                <div class="mentor-profile">
+                    <div class="profile-section">
+                        <div class="profile-header">Personal Information</div>
+                        <div class="profile-content">
+                            <div class="profile-field">
+                                <label>First Name:</label>
+                                <span>%2$s</span>
+                            </div>
+                            <div class="profile-field">
+                                <label>Last Name:</label>
+                                <span>%3$s</span>
+                            </div>
+                            <div class="profile-field">
+                                <label>Email:</label>
+                                <span>%4$s</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="popup-buttons">
+                    <button type="button" class="button popup-modal-dismiss">Close</button>
+                </div>
+            </div>
+            <div id="edit-mentor-%1$d" class="white-popup mfp-hide">
+                <h2>Edit Mentor</h2>
+                <form class="edit-mentor-form" data-mentor-id="%1$d">
+                    <div class="profile-section">
+                        <div class="profile-header">Personal Information</div>
+                        <div class="profile-content">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" name="first_name" value="%2$s" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" name="last_name" value="%3$s" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" name="email" value="%4$s" required>
+                            </div>
+                            <div class="form-group">
+                                <label>New Password</label>
+                                <input type="password" name="password" placeholder="Leave blank to keep current password">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="profile-section">
+                        <div class="profile-header">Assigned Cohorts</div>
+                        <div class="profile-content">
+                            <div class="cohorts-list-container">
+                                <div class="loading-state">Loading cohorts...</div>
+                            </div>
+                            <div class="cohorts-actions" style="display: none;">
+                                <button type="button" class="button update-cohorts" data-mentor-id="%1$d">Update Cohorts</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="popup-buttons">
+                        <button type="submit" class="button update-mentor">Update Profile</button>
+                        <button type="button" class="button popup-modal-dismiss">Cancel</button>
+                    </div>
+                </form>
+            </div>
+            <div id="delete-mentor-%1$d" class="white-popup mfp-hide">
+                <h2>Delete Mentor</h2>
+                <p>Are you sure you want to delete %2$s %3$s?</p>
+                <p>This action cannot be undone.</p>
+                <div class="popup-buttons">
+                    <button type="button" class="button delete-mentor-confirm" data-mentor-id="%1$d">Delete</button>
+                    <button type="button" class="button popup-modal-dismiss">Cancel</button>
+                </div>
+            </div>',
+            $mentor->ID,
+            esc_html(get_user_meta($mentor->ID, 'first_name', true)),
+            esc_html(get_user_meta($mentor->ID, 'last_name', true)),
+            esc_html(bp_core_get_user_email($mentor->ID))
+        );
+    }
+
+    // Add pagination if there are more than 10 mentors
+    $total_pages = ceil(count($total_mentors['members']) / $per_page);
+    
+    if ($total_pages > 1) {
+        $output .= '<div class="pagination">';
+        $output .= '<div class="pag-count">';
+        $output .= sprintf(
+            'Viewing %d - %d of %d mentors',
+            ($offset + 1),
+            min(($offset + $per_page), count($total_mentors['members'])),
+            count($total_mentors['members'])
+        );
+        $output .= '</div>';
+        
+        $output .= '<div class="pagination-links">';
+        
+        // Previous page
+        if ($paged > 1) {
+            $output .= sprintf(
+                '<a href="%s" class="page-numbers prev">‹</a>',
+                esc_url(add_query_arg('paged', ($paged - 1)))
+            );
+        }
+
+        // Page numbers
+        for ($i = 1; $i <= $total_pages; $i++) {
+            if ($i == $paged) {
+                $output .= sprintf('<span aria-current="page" class="page-numbers current">%d</span>', $i);
+            } else {
+                $output .= sprintf(
+                    '<a href="%s" class="page-numbers">%d</a>',
+                    esc_url(add_query_arg('paged', $i)),
+                    $i
+                );
+            }
+        }
+
+        // Next page
+        if ($paged < $total_pages) {
+            $output .= sprintf(
+                '<a href="%s" class="page-numbers next">›</a>',
+                esc_url(add_query_arg('paged', ($paged + 1)))
+            );
+        }
+
+        $output .= '</div></div>';
+    }
+
+    $output .= '</div>';
+    return $output;
+}
+
+function mentors_tab_content() {
+    // Get nonces for security
+    $delete_mentor_nonce = wp_create_nonce('delete_mentor_nonce');
+    $update_mentor_nonce = wp_create_nonce('update_mentor_nonce');
+    
+    ?>
+    <div id="mentors-management-content">
+        <!-- Create Mentor Button -->
+        <div class="subnav-filters filters no-ajax">
+            <div class="subnav-search clearfix">
+                <div class="subnav-search-filter">
+                    <button type="button" class="button create-mentor-button">
+                        + <?php _e('Create Mentor', 'bzw-theme'); ?>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Create Mentor Form -->
+        <div id="create-mentor" class="create-mentor-form" style="display: none;">
+            <form id="multistepsform" class="msform">
+                <?php wp_nonce_field('create_mentor_nonce'); ?>
+                <!-- progressbar -->
+                <ul id="progressbar">
+                    <li class="active"><?php _e('Mentor Details', 'bzw-theme'); ?></li>
+                    <li><?php _e('Credentials Setup', 'bzw-theme'); ?></li>
+                    <li><?php _e('Cohort Assignment', 'bzw-theme'); ?></li>
+                </ul>
+
+                <!-- Mentor Details -->
+                <fieldset id="mentor_details">
+                    <h2 class="fs-title"><?php _e('Mentor Details', 'bzw-theme'); ?></h2>
+                    <div class="fieldset-content">
+                        <div class="form-group">
+                            <label for="mentor_first_name"><?php _e('First Name', 'bzw-theme'); ?></label>
+                            <input type="text" name="mentor_first_name" id="mentor_first_name" placeholder="<?php _e('Enter first name', 'bzw-theme'); ?>" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="mentor_last_name"><?php _e('Last Name', 'bzw-theme'); ?></label>
+                            <input type="text" name="mentor_last_name" id="mentor_last_name" placeholder="<?php _e('Enter last name', 'bzw-theme'); ?>" required />
+                        </div>
+                    </div>
+                    <div class="fieldset-footer">
+                        <input type="button" name="next" class="next action-button" value="<?php _e('Next', 'bzw-theme'); ?>" />
+                    </div>
+                </fieldset>
+
+                <!-- Credentials Setup -->
+                <fieldset id="credentials_setup">
+                    <h2 class="fs-title"><?php _e('Credentials Setup', 'bzw-theme'); ?></h2>
+                    <div class="fieldset-content">
+                        <div class="form-group">
+                            <label for="mentor_email"><?php _e('Email', 'bzw-theme'); ?></label>
+                            <input type="email" name="mentor_email" id="mentor_email" placeholder="<?php _e('Enter email address', 'bzw-theme'); ?>" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="mentor_password"><?php _e('Password', 'bzw-theme'); ?></label>
+                            <input type="password" name="mentor_password" id="mentor_password" placeholder="<?php _e('Enter password', 'bzw-theme'); ?>" required />
+                        </div>
+                    </div>
+                    <div class="fieldset-footer">
+                        <input type="button" name="previous" class="previous action-button" value="<?php _e('Previous', 'bzw-theme'); ?>" />
+                        <input type="button" name="next" class="next action-button" value="<?php _e('Next', 'bzw-theme'); ?>" />
+                    </div>
+                </fieldset>
+
+                <!-- Cohort Assignment -->
+                <fieldset id="cohort_assignment">
+                    <h2 class="fs-title"><?php _e('Cohort Assignment', 'bzw-theme'); ?></h2>
+                    <div class="fieldset-content">
+                        <div id="cohorts-list">
+                            <!-- Cohorts will be loaded here via AJAX -->
+                        </div>
+                    </div>
+                    <div class="fieldset-footer" style="display: none;">
+                        <input type="button" name="previous" class="previous action-button" value="<?php _e('Previous', 'bzw-theme'); ?>" />
+                        <input type="button" name="submit" class="submit action-button" value="<?php _e('Create Mentor', 'bzw-theme'); ?>" />
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+
+        <!-- Mentors List -->
+        <div class="manage-mentors-header">
+            <div class="mentor_name">
+                <?php _e('Name', 'bzw-theme') ?>
+            </div>
+            <div class="mentor_email">
+                <?php _e('Email', 'bzw-theme') ?>
+            </div>
+            <div class="mentor_cohorts">
+                <?php _e('Assigned Cohorts', 'bzw-theme') ?>
+            </div>
+            <div class="mentor_actions">
+                <?php _e('Actions', 'bzw-theme') ?>
+            </div>
+        </div>
+
+        <?php
+        $mentors_list = get_mentors_list();
+        if ($mentors_list) {
+            echo '<div class="mentors-list">' . $mentors_list . '</div>';
+        } else {
+            ?>
+            <div class="bp-feedback info">
+                <span class="bp-icon" aria-hidden="true"></span>
+                <p><?php _e('No mentors found. Click the "Create Mentor" button above to create your first mentor.', 'bzw-theme'); ?></p>
+            </div>
+            <?php
+        }
+        ?>
+    </div>
+
+    <style>
+    /* Existing styles */
+    #mentors-management-content {
+        padding: 0;
+    }
+
+    .subnav-filters {
+        margin-bottom: 20px;
+        text-align: right;
+    }
+
+    .create-mentor-button {
+        background: #ff9800;
+        color: #fff;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        font-weight: 500;
+        cursor: pointer;
+    }
+
+    /* Form Styles */
+    .create-mentor-form {
+        background: #fff;
+        border: 1px solid #e7e7e7;
+        border-radius: 4px;
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .msform {
+        position: relative;
+    }
+
+    #progressbar {
+        margin-bottom: 30px;
+        overflow: hidden;
+        counter-reset: step;
+        display: flex;
+        padding: 0;
+    }
+
+    #progressbar li {
+        list-style-type: none;
+        color: #666;
+        text-transform: uppercase;
+        font-size: 12px;
+        flex: 1;
+        position: relative;
+        text-align: center;
+    }
+
+    #progressbar li:before {
+        content: counter(step);
+        counter-increment: step;
+        width: 24px;
+        height: 24px;
+        line-height: 24px;
+        display: block;
+        font-size: 12px;
+        color: #333;
+        background: #e7e7e7;
+        border-radius: 50%;
+        margin: 0 auto 5px auto;
+    }
+
+    #progressbar li.active:before {
+        background: #ff9800;
+        color: white;
+    }
+
+    fieldset {
+        background: white;
+        border: 0 none;
+        border-radius: 3px;
+        padding: 20px;
+        box-sizing: border-box;
+        position: relative;
+        display: none;
+    }
+
+    fieldset:first-of-type {
+        display: block;
+    }
+
+    .fieldset-content {
+        margin-bottom: 20px;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 500;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="password"],
+    .form-group select {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+
+    .fieldset-footer {
+        text-align: right;
+    }
+
+    .action-button {
+        background: #ff9800;
+        color: white;
+        border: 0 none;
+        border-radius: 4px;
+        cursor: pointer;
+        padding: 8px 16px;
+        margin: 0 5px;
+    }
+
+    .action-button.previous {
+        background: #666;
+    }
+
+    .action-button:disabled {
+        background: #ccc !important;
+        cursor: not-allowed;
+        opacity: 0.7;
+    }
+
+    .action-button.previous:disabled {
+        background: #ccc !important;
+    }
+
+    /* Updated Table Styles */
+    .manage-mentors-header,
+    .mentor-row {
+        display: grid;
+        grid-template-columns: 2fr 2fr 3fr 1fr;
+        gap: 20px;
+        align-items: center;
+        padding: 15px 20px;
+        border: 1px solid #e7e7e7;
+        margin: 0;
+    }
+
+    .manage-mentors-header {
+        background: #f7f7f7;
+        font-weight: 500;
+        border-bottom: none;
+    }
+
+    .mentor-row {
+        background: #fff;
+        border-top: none;
+    }
+
+    .mentor-row:last-child {
+        border-bottom-left-radius: 4px;
+        border-bottom-right-radius: 4px;
+    }
+
+    .manage-mentors-header > div,
+    .mentor-row > div {
+        padding: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .mentor_cohorts {
+        white-space: normal !important;
+    }
+
+    .mentor_actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .action-icon {
+        color: #666;
+        text-decoration: none;
+        padding: 5px;
+        border-radius: 4px;
+        transition: all 0.2s ease;
+    }
+
+    .action-icon:hover {
+        background: #f0f0f0;
+        color: #333;
+    }
+
+    .action-icon .dashicons {
+        width: 20px;
+        height: 20px;
+        font-size: 20px;
+    }
+
+    /* Add dashicons font */
+    @import url('https://cdnjs.cloudflare.com/ajax/libs/dashicons/0.9.0/css/dashicons.min.css');
+
+    /* Popup Styles */
+    .white-popup {
+        position: relative;
+        background: #FFF;
+        padding: 25px;
+        width: auto;
+        max-width: 500px;
+        margin: 20px auto;
+        border-radius: 5px;
+    }
+
+    .white-popup h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .white-popup .form-group {
+        margin-bottom: 15px;
+    }
+
+    .white-popup label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 500;
+    }
+
+    .white-popup input {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+
+    .popup-buttons {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .popup-buttons .button {
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .popup-buttons .delete-mentor-confirm {
+        background: #dc3545;
+        color: white;
+        border: none;
+    }
+
+    .popup-buttons .popup-modal-dismiss {
+        background: #6c757d;
+        color: white;
+        border: none;
+    }
+
+    /* Pagination Styles */
+    .pagination {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        background: #fff;
+        border: 1px solid #e7e7e7;
+        margin-top: -1px;
+    }
+
+    .pag-count {
+        color: #666;
+        font-size: 14px;
+    }
+
+    .pagination-links {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .pagination-links .page-numbers {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 30px;
+        height: 30px;
+        padding: 0 5px;
+        background: #f7f7f7;
+        border: 1px solid #e7e7e7;
+        border-radius: 3px;
+        color: #666;
+        text-decoration: none;
+        font-size: 14px;
+        line-height: 1;
+    }
+
+    .pagination-links .page-numbers.current {
+        background: #ff9800;
+        border-color: #ff9800;
+        color: white;
+        font-weight: 500;
+    }
+
+    .pagination-links .page-numbers:hover:not(.current) {
+        background: #eee;
+    }
+
+    .pagination-links .prev,
+    .pagination-links .next {
+        font-size: 18px;
+    }
+
+    .mentors-list-wrapper {
+        margin-bottom: 20px;
+    }
+
+    /* Add these styles */
+    .loading-state {
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .loading-state:after {
+        content: '';
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        border: 4px solid #f3f3f3;
+        border-top: 4px solid #ff9800;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    /* Add these styles */
+    .cohorts-selection {
+        background: #fff;
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    .cohort-item {
+        display: flex;
+        align-items: center;
+        padding: 15px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .cohort-item:last-child {
+        border-bottom: none;
+    }
+
+    .cohort-item img {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        margin-right: 15px;
+        background: #f0f0f0;
+    }
+
+    .cohort-item label {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        margin: 0;
+        cursor: pointer;
+    }
+
+    .cohort-info {
+        display: flex;
+        align-items: center;
+    }
+
+    /* Toggle button styles */
+    .toggle-switch {
+        position: relative;
+        display: inline-block;
+        width: 44px;
+        height: 24px;
+    }
+
+    .toggle-switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+    .toggle-slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #e7e7e7;
+        transition: .4s;
+        border-radius: 24px;
+    }
+
+    .toggle-slider:before {
+        position: absolute;
+        content: "";
+        height: 18px;
+        width: 18px;
+        left: 3px;
+        bottom: 3px;
+        background-color: white;
+        transition: .4s;
+        border-radius: 50%;
+    }
+
+    input:checked + .toggle-slider {
+        background-color: #4CAF50;
+    }
+
+    input:checked + .toggle-slider:before {
+        transform: translateX(20px);
+    }
+
+    /* Add these styles */
+    .success-message,
+    .error-message {
+        color: white;
+        padding: 20px;
+        border-radius: 4px;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-size: 16px;
+        opacity: 0;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+    }
+
+    .success-message.show,
+    .error-message.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .success-message {
+        background-color: #4CAF50;
+    }
+
+    .error-message {
+        background-color: #dc3545;
+    }
+
+    .success-message:before,
+    .error-message:before {
+        display: inline-block;
+        width: 24px;
+        height: 24px;
+        line-height: 24px;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+    }
+
+    .success-message:before {
+        content: '✓';
+    }
+
+    .error-message:before {
+        content: '✕';
+    }
+
+    .mentor-profile {
+        margin: 20px 0;
+    }
+
+    .profile-section {
+        margin-bottom: 20px;
+        border: 1px solid #e7e7e7;
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    .profile-header {
+        background: #f7f7f7;
+        padding: 10px 15px;
+        font-weight: 500;
+        border-bottom: 1px solid #e7e7e7;
+    }
+
+    .profile-content {
+        padding: 15px;
+    }
+
+    .profile-field {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: baseline;
+    }
+
+    .profile-field:last-child {
+        margin-bottom: 0;
+    }
+
+    .profile-field label {
+        width: 120px;
+        font-weight: 500;
+        color: #666;
+    }
+
+    .profile-field span {
+        flex: 1;
+        color: #333;
+    }
+
+    .cohorts-list-container {
+        max-height: 300px;
+        overflow-y: auto;
+        margin-bottom: 15px;
+    }
+
+    .cohort-item {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .cohort-item:last-child {
+        border-bottom: none;
+    }
+
+    .cohort-info {
+        flex: 1;
+    }
+
+    .cohort-name {
+        font-weight: 500;
+    }
+
+    .cohort-program {
+        font-size: 12px;
+        color: #666;
+    }
+
+    .cohorts-actions {
+        margin-top: 15px;
+        text-align: right;
+    }
+
+    .update-cohorts {
+        background: #ff9800;
+        color: white;
+        border: none;
+    }
+
+    .update-cohorts:disabled {
+        background: #ccc;
+        cursor: not-allowed;
+    }
+
+    /* Add these styles */
+    .cohort-label {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        cursor: pointer;
+        padding: 10px;
+    }
+
+    .cohort-label:hover {
+        background-color: #f8f8f8;
+    }
+
+    .toggle-switch {
+        position: relative;
+        display: inline-block;
+        width: 44px;
+        height: 24px;
+        margin-left: 15px;
+    }
+
+    .toggle-switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+    .toggle-slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #e7e7e7;
+        transition: .4s;
+        border-radius: 24px;
+    }
+
+    .toggle-slider:before {
+        position: absolute;
+        content: "";
+        height: 18px;
+        width: 18px;
+        left: 3px;
+        bottom: 3px;
+        background-color: white;
+        transition: .4s;
+        border-radius: 50%;
+    }
+
+    input:checked + .toggle-slider {
+        background-color: #4CAF50;
+    }
+
+    input:checked + .toggle-slider:before {
+        transform: translateX(20px);
+    }
+
+    .success-message,
+    .error-message {
+        padding: 15px;
+        border-radius: 4px;
+        text-align: center;
+        margin: 10px 0;
+        opacity: 0;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+    }
+
+    .success-message {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+    .error-message {
+        background-color: #f44336;
+        color: white;
+    }
+
+    .success-message.show,
+    .error-message.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    </style>
+
+    <script>
+    jQuery(document).ready(function($) {
+        // Initialize Magnific Popup for edit forms
+        $('.popup-with-form').magnificPopup({
+            type: 'inline',
+            preloader: false,
+            callbacks: {
+                open: function() {
+                    var href = this.st.el.attr('href');
+                    if (href.indexOf('edit-mentor-') !== -1) {
+                        var mentorId = href.replace('#edit-mentor-', '');
+                        loadMentorCohorts(mentorId);
+                    }
+                }
+            }
+        });
+
+        // Initialize Magnific Popup for delete confirmation
+        $('.popup-with-zoom-anim').magnificPopup({
+            type: 'inline',
+            preloader: false,
+            focus: '.delete-mentor-confirm',
+            modal: true
+        });
+
+        // Handle form submission for editing mentor
+        $(document).on('submit', '.edit-mentor-form', function(e) {
+            e.preventDefault();
+            var $form = $(this);
+            var $submitBtn = $form.find('button[type="submit"]');
+            var mentorId = $form.data('mentor-id');
+            
+            // Disable submit button and show loading state
+            $submitBtn.prop('disabled', true).text('Updating...');
+            
+            var data = {
+                action: 'update_mentor',
+                security: '<?php echo $update_mentor_nonce; ?>',
+                mentor_id: mentorId,
+                first_name: $form.find('input[name="first_name"]').val(),
+                last_name: $form.find('input[name="last_name"]').val(),
+                email: $form.find('input[name="email"]').val(),
+                password: $form.find('input[name="password"]').val()
+            };
+
+            $.ajax({
+                url: ajaxurl,
+                type: 'POST',
+                data: data,
+                success: function(response) {
+                    if (response.success) {
+                        location.reload();
+                    } else {
+                        alert('Error updating mentor: ' + response.data);
+                        $submitBtn.prop('disabled', false).text('Update');
+                    }
+                },
+                error: function() {
+                    alert('Error updating mentor. Please try again.');
+                    $submitBtn.prop('disabled', false).text('Update');
+                }
+            });
+        });
+
+        // Update the delete button handler
+        $(document).on('click', '.delete-mentor-confirm', function() {
+            var $btn = $(this);
+            var $cancelBtn = $btn.siblings('.popup-modal-dismiss');
+            var mentorId = $btn.data('mentor-id');
+            
+            // Disable both buttons and show loading state
+            $btn.prop('disabled', true).text('Deleting...');
+            $cancelBtn.prop('disabled', true);
+            
+            $.ajax({
+                url: ajaxurl,
+                type: 'POST',
+                data: {
+                    action: 'delete_mentor',
+                    security: '<?php echo $delete_mentor_nonce; ?>',
+                    mentor_id: mentorId
+                },
+                success: function(response) {
+                    if (response.success) {
+                        location.reload();
+                    } else {
+                        alert('Error deleting mentor: ' + response.data);
+                        // Re-enable both buttons
+                        $btn.prop('disabled', false).text('Delete');
+                        $cancelBtn.prop('disabled', false);
+                    }
+                },
+                error: function() {
+                    alert('Error deleting mentor. Please try again.');
+                    // Re-enable both buttons
+                    $btn.prop('disabled', false).text('Delete');
+                    $cancelBtn.prop('disabled', false);
+                }
+            });
+        });
+
+        // Close popup when clicking dismiss button
+        $(document).on('click', '.popup-modal-dismiss', function (e) {
+            e.preventDefault();
+            $.magnificPopup.close();
+        });
+
+        // Show/Hide create form and table
+        $('.create-mentor-button').on('click', function() {
+            var $createForm = $('#create-mentor');
+            var $tableElements = $('.manage-mentors-header, .mentors-list, .bp-feedback');
+            
+            if ($createForm.is(':hidden')) {
+                $tableElements.slideUp();
+                $createForm.slideDown();
+            } else {
+                $createForm.slideUp();
+                $tableElements.slideDown();
+            }
+        });
+
+        // Form navigation
+        $('.next').click(function() {
+            var currentFs = $(this).closest('fieldset');
+            var nextFs = currentFs.next();
+            
+            // Validate current fieldset
+            if (!validateFieldset(currentFs)) {
+                return false;
+            }
+
+            // Show next fieldset
+            currentFs.hide();
+            nextFs.show();
+            
+            // If moving to cohort assignment, show loading state and load cohorts
+            if (nextFs.attr('id') === 'cohort_assignment') {
+                $('#cohorts-list').html('<div class="loading-state"></div>');
+                setTimeout(loadCohorts, 100); // Small delay to ensure loading state is shown
+            }
+            
+            // Update progress bar
+            $('#progressbar li').eq($('fieldset').index(nextFs)).addClass('active');
+        });
+
+        $('.previous').click(function() {
+            var currentFs = $(this).closest('fieldset');
+            var prevFs = currentFs.prev();
+            
+            // Show previous fieldset
+            currentFs.hide();
+            prevFs.show();
+            
+            // Update progress bar
+            $('#progressbar li').eq($('fieldset').index(currentFs)).removeClass('active');
+        });
+
+        // Load cohorts function
+        function loadCohorts() {
+            var cohortsList = $('#cohorts-list');
+            var footerButtons = cohortsList.closest('fieldset').find('.fieldset-footer');
+            
+            // Hide footer buttons and show loading
+            footerButtons.hide();
+            cohortsList.html('<div class="loading-state"></div>');
+
+            $.ajax({
+                url: ajaxurl,
+                type: 'POST',
+                data: {
+                    action: 'get_cohorts_for_assignment'
+                },
+                success: function(response) {
+                    if (response.success) {
+                        if (response.data.length === 0) {
+                            cohortsList.html('<p class="no-cohorts">No cohorts available for assignment.</p>');
+                            footerButtons.show();
+                            return;
+                        }
+
+                        var html = '<div class="cohorts-selection">';
+                        response.data.forEach(function(cohort) {
+                            html += `
+                                <div class="cohort-item">
+                                    <label>
+                                        <div class="cohort-info">
+                                            <!-- Image code commented out for future use
+                                            <img src="${ajaxurl}?action=get_cohort_image&cohort_id=${cohort.id}" 
+                                                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'32\\' height=\\'32\\'%3E%3Crect width=\\'32\\' height=\\'32\\' fill=\\'%23f0f0f0\\'/%3E%3C/svg%3E'">
+                                            -->
+                                            <span class="cohort-name">${cohort.name}</span>
+                                        </div>
+                                        <div class="toggle-switch">
+                                            <input type="checkbox" name="cohort_ids[]" value="${cohort.id}">
+                                            <span class="toggle-slider"></span>
+                                        </div>
+                                    </label>
+                                </div>
+                            `;
+                        });
+                        html += '</div>';
+                        
+                        // Add a small delay before showing the cohorts and buttons
+                        setTimeout(function() {
+                            cohortsList.html(html);
+                            footerButtons.show();
+                        }, 500);
+                    } else {
+                        cohortsList.html('<p class="error">Error loading cohorts: ' + response.data + '</p>');
+                        footerButtons.show();
+                    }
+                },
+                error: function() {
+                    $('#cohorts-list').html('<p class="error">Error loading cohorts. Please try again.</p>');
+                    footerButtons.show();
+                }
+            });
+        }
+
+        // Handle cohort selection confirmation
+        $('#confirm-cohort-selection').on('click', function() {
+            var selectedCohorts = $('input[name="cohort_ids[]"]:checked');
+            if (selectedCohorts.length === 0) {
+                alert('Please select at least one cohort.');
+                return;
+            }
+            
+            // Enable submit button
+            $('.submit').prop('disabled', false);
+        });
+
+        // Form submission
+        $('.submit').off('click').on('click', function() {
+            var form = $('#multistepsform');
+            var $submitBtn = $(this);
+            var $previousBtn = form.find('.previous');
+            var formData = new FormData(form[0]);
+            var $footerButtons = form.find('.fieldset-footer');
+            var $createForm = $('#create-cohort');
+            
+            // Show loading spinner and hide buttons
+            $('#cohorts-list').html('<div class="loading-state"></div>');
+            $footerButtons.hide();
+            
+            // Add action for WordPress AJAX
+            formData.append('action', 'create_cohort');
+            
+            $.ajax({
+                url: ajaxurl,
+                type: 'POST',
+                data: formData,
+                processData: false,
+                contentType: false,
+                success: function(response) {
+                    if (response.success) {
+                        // Show success message with animation
+                        $('#cohorts-list').html('<div class="success-message">Cohort created successfully!</div>');
+                        setTimeout(function() {
+                            $('#cohorts-list .success-message').addClass('show');
+                        }, 100);
+                        
+                        // Hide the entire form
+                        $createForm.slideUp();
+                        
+                        // Reload after delay
+                        setTimeout(function() {
+                            location.reload();
+                        }, 2000);
+                    } else {
+                        // Show error message with animation
+                        $('#cohorts-list').html('<div class="error-message">Error creating cohort: ' + response.data + '</div>');
+                        setTimeout(function() {
+                            $('#cohorts-list .error-message').addClass('show');
+                        }, 100);
+                        $footerButtons.show();
+                    }
+                },
+                error: function() {
+                    // Show error message with animation
+                    $('#cohorts-list').html('<div class="error-message">Error creating cohort. Please try again.</div>');
+                    setTimeout(function() {
+                        $('#cohorts-list .error-message').addClass('show');
+                    }, 100);
+                    $footerButtons.show();
+                }
+            });
+        });
+
+        function validateFieldset(fieldset) {
+            var isValid = true;
+            fieldset.find('input[required], select[required]').each(function() {
+                if (!$(this).val()) {
+                    isValid = false;
+                    $(this).addClass('error');
+                } else {
+                    $(this).removeClass('error');
+                }
+            });
+            return isValid;
+        }
+
+        // Function to load mentor cohorts
+        function loadMentorCohorts(mentorId) {
+            var cohortsContainer = $('#edit-mentor-' + mentorId).find('.cohorts-list-container');
+            var cohortsActions = $('#edit-mentor-' + mentorId).find('.cohorts-actions');
+            
+            // Show loading state
+            cohortsContainer.html('<div class="loading-state">Loading cohorts...</div>');
+            cohortsActions.hide();
+            
+            $.ajax({
+                url: ajaxurl,
+                type: 'POST',
+                data: {
+                    action: 'get_mentor_cohorts',
+                    security: '<?php echo wp_create_nonce("get_mentor_cohorts_nonce"); ?>',
+                    mentor_id: mentorId
+                },
+                success: function(response) {
+                    if (response.success) {
+                        if (response.data.length === 0) {
+                            cohortsContainer.html('<p>No cohorts available.</p>');
+                            return;
+                        }
+
+                        var html = '<div class="cohorts-selection">';
+                        response.data.forEach(function(cohort) {
+                            html += `
+                                <div class="cohort-item">
+                                    <label class="cohort-label">
+                                        <div class="cohort-info">
+                                            <div class="cohort-name">${cohort.name}</div>
+                                            <div class="cohort-program">${cohort.program}</div>
+                                        </div>
+                                        <div class="toggle-switch">
+                                            <input type="checkbox" name="cohort_ids[]" value="${cohort.id}" ${cohort.assigned ? 'checked' : ''}>
+                                            <span class="toggle-slider"></span>
+                                        </div>
+                                    </label>
+                                </div>
+                            `;
+                        });
+                        html += '</div>';
+                        
+                        cohortsContainer.html(html);
+                        cohortsActions.show();
+
+                        // Make checkboxes clickable
+                        cohortsContainer.find('input[type="checkbox"]').on('change', function() {
+                            // Enable update button when any checkbox changes
+                            cohortsActions.find('.update-cohorts').prop('disabled', false);
+                        });
+                    } else {
+                        cohortsContainer.html('<p class="error">Error loading cohorts: ' + response.data + '</p>');
+                    }
+                },
+                error: function(xhr, status, error) {
+                    console.error('AJAX Error:', status, error);
+                    cohortsContainer.html('<p class="error">Error loading cohorts. Please try again.</p>');
+                }
+            });
+        }
+
+        // Handle cohort update button click
+        $(document).on('click', '.update-cohorts', function() {
+            var $btn = $(this);
+            var mentorId = $btn.data('mentor-id');
+            var $cohortsContainer = $('#view-mentor-' + mentorId).find('.cohorts-list-container');
+            var $cohortsActions = $('#view-mentor-' + mentorId).find('.cohorts-actions');
+            
+            // Get selected cohort IDs
+            var cohortIds = [];
+            $('#view-mentor-' + mentorId).find('input[name="cohort_ids[]"]:checked').each(function() {
+                cohortIds.push($(this).val());
+            });
+            
+            // Hide the actions container (which contains the button)
+            $cohortsActions.hide();
+            
+            // Show loading spinner in the cohorts container
+            $cohortsContainer.html('<div class="loading-state">Updating cohorts...</div>');
+            
+            $.ajax({
+                url: ajaxurl,
+                type: 'POST',
+                data: {
+                    action: 'update_mentor_cohorts',
+                    security: '<?php echo wp_create_nonce("update_mentor_cohorts_nonce"); ?>',
+                    mentor_id: mentorId,
+                    cohort_ids: cohortIds
+                },
+                success: function(response) {
+                    if (response.success) {
+                        // Show success message with animation
+                        $cohortsContainer.html('<div class="success-message">Cohorts updated successfully!</div>');
+                        setTimeout(function() {
+                            $cohortsContainer.find('.success-message').addClass('show');
+                        }, 100);
+                        
+                        // Keep the actions container hidden
+                        $cohortsActions.hide();
+                        
+                        // Reload after delay
+                        setTimeout(function() {
+                            location.reload();
+                        }, 1500);
+                    } else {
+                        // Show error message with animation
+                        $cohortsContainer.html('<div class="error-message">Error updating cohorts: ' + response.data + '</div>');
+                        setTimeout(function() {
+                            $cohortsContainer.find('.error-message').addClass('show');
+                        }, 100);
+                        // Show the actions container again on error
+                        $cohortsActions.show();
+                        $btn.prop('disabled', false).text('Update Cohorts');
+                    }
+                },
+                error: function() {
+                    // Show error message with animation
+                    $cohortsContainer.html('<div class="error-message">Error updating cohorts. Please try again.</div>');
+                    setTimeout(function() {
+                        $cohortsContainer.find('.error-message').addClass('show');
+                    }, 100);
+                    // Show the actions container again on error
+                    $cohortsActions.show();
+                    $btn.prop('disabled', false).text('Update Cohorts');
+                }
+            });
+        });
+    });
+    </script>
+    <?php
+}
+
+// Add AJAX handlers for mentor creation
+add_action('wp_ajax_create_mentor', 'handle_create_mentor');
+
+function handle_create_mentor() {
+    // Check nonce for security
+    check_ajax_referer('create_mentor_nonce', 'nonce');
+
+    // Check if user has permission
+    if (!current_user_can('edit_posts')) {
+        wp_send_json_error('You do not have permission to create mentors.');
+        return;
+    }
+
+    // Get form data
+    $mentor_first_name = sanitize_text_field($_POST['mentor_first_name']);
+    $mentor_last_name = sanitize_text_field($_POST['mentor_last_name']);
+    $mentor_email = sanitize_email($_POST['mentor_email']);
+    $mentor_password = $_POST['mentor_password'];
+    $cohort_ids = isset($_POST['cohort_ids']) ? array_map('intval', $_POST['cohort_ids']) : array();
+
+    // Validate required fields
+    if (empty($mentor_first_name) || empty($mentor_last_name) || empty($mentor_email) || empty($mentor_password)) {
+        wp_send_json_error('Please fill in all required fields.');
+        return;
+    }
+
+    // Create user
+    $user_data = array(
+        'user_login' => $mentor_email, // Using email as username
+        'user_email' => $mentor_email,
+        'user_pass' => $mentor_password,
+        'first_name' => $mentor_first_name,
+        'last_name' => $mentor_last_name,
+        'role' => 'subscriber'
+    );
+
+    $user_id = wp_insert_user($user_data);
+
+    if (is_wp_error($user_id)) {
+        wp_send_json_error('Failed to create mentor user: ' . $user_id->get_error_message());
+        return;
+    }
+
+    // Add user to the group as admin
+    $group_id = bp_get_current_group_id();
+    groups_join_group($group_id, $user_id);
+    groups_promote_member($user_id, $group_id, 'admin');
+
+    // Store assigned cohorts
+    if (!empty($cohort_ids)) {
+        update_user_meta($user_id, 'assigned_cohorts', $cohort_ids);
+    }
+
+    wp_send_json_success(array(
+        'message' => 'Mentor created successfully!',
+        'user_id' => $user_id
+    ));
+}
+
+// Add AJAX handler to get cohorts list
+add_action('wp_ajax_get_cohorts_for_assignment', 'get_cohorts_for_assignment');
+
+function get_cohorts_for_assignment() {
+    // Get all groups that are cohorts
+    $groups = groups_get_groups(array(
+        'meta_query' => array(
+            array(
+                'key' => 'group_type',
+                'value' => 'cohort',
+                'compare' => '='
+            )
+        ),
+        'per_page' => -1
+    ));
+
+    if (empty($groups['groups'])) {
+        wp_send_json_error('No cohorts found.');
+        return;
+    }
+
+    $cohorts = array();
+    foreach ($groups['groups'] as $group) {
+        $program = groups_get_groupmeta($group->id, 'cohort_program', true);
+        $cohorts[] = array(
+            'id' => $group->id,
+            'name' => $group->name,
+            'program' => $program
+        );
+    }
+
+    wp_send_json_success($cohorts);
+}
+
+// Add AJAX handler for deleting mentor
+add_action('wp_ajax_delete_mentor', 'handle_delete_mentor');
+
+function handle_delete_mentor() {
+    // Check nonce for security
+    check_ajax_referer('delete_mentor_nonce', 'security');
+
+    // Check if user has permission
+    if (!current_user_can('edit_posts')) {
+        wp_send_json_error('You do not have permission to delete mentors.');
+        return;
+    }
+
+    $mentor_id = intval($_POST['mentor_id']);
+    
+    // Remove user from all assigned cohorts
+    $assigned_cohorts = get_user_meta($mentor_id, 'assigned_cohorts', true);
+    if (!empty($assigned_cohorts)) {
+        foreach ($assigned_cohorts as $cohort_id) {
+            groups_remove_member($mentor_id, $cohort_id);
+        }
+    }
+
+    // Remove user from current group
+    groups_remove_member($mentor_id, bp_get_current_group_id());
+
+    // Delete user
+    $result = wp_delete_user($mentor_id);
+
+    if ($result) {
+        wp_send_json_success('Mentor deleted successfully.');
+    } else {
+        wp_send_json_error('Failed to delete mentor.');
+    }
+}
+
+// Add AJAX handler for updating mentor
+add_action('wp_ajax_update_mentor', 'handle_update_mentor');
+
+function handle_update_mentor() {
+    // Check nonce for security
+    check_ajax_referer('update_mentor_nonce', 'security');
+
+    // Check if user has permission
+    if (!current_user_can('edit_posts')) {
+        wp_send_json_error('You do not have permission to update mentors.');
+        return;
+    }
+
+    $mentor_id = intval($_POST['mentor_id']);
+    $first_name = sanitize_text_field($_POST['first_name']);
+    $last_name = sanitize_text_field($_POST['last_name']);
+    $email = sanitize_email($_POST['email']);
+    $password = !empty($_POST['password']) ? $_POST['password'] : '';
+
+    // Prepare user data for update
+    $user_data = array(
+        'ID' => $mentor_id,
+        'user_email' => $email,
+        'first_name' => $first_name,
+        'last_name' => $last_name
+    );
+
+    // Add password to update data if provided
+    if (!empty($password)) {
+        $user_data['user_pass'] = $password;
+    }
+
+    // Update user
+    $result = wp_update_user($user_data);
+
+    if (is_wp_error($result)) {
+        wp_send_json_error($result->get_error_message());
+        return;
+    }
+
+    wp_send_json_success('Mentor updated successfully.');
+}
+
+// Add AJAX handler for getting mentor cohorts
+add_action('wp_ajax_get_mentor_cohorts', 'handle_get_mentor_cohorts');
+
+function handle_get_mentor_cohorts() {
+    // Check nonce for security
+    check_ajax_referer('get_mentor_cohorts_nonce', 'security');
+
+    // Check if user has permission
+    if (!current_user_can('edit_posts')) {
+        wp_send_json_error('You do not have permission to view mentor cohorts.');
+        return;
+    }
+
+    $mentor_id = intval($_POST['mentor_id']);
+    
+    // Get all cohorts
+    $groups = groups_get_groups(array(
+        'meta_query' => array(
+            array(
+                'key' => 'group_type',
+                'value' => 'cohort',
+                'compare' => '='
+            )
+        ),
+        'per_page' => -1
+    ));
+
+    if (empty($groups['groups'])) {
+        wp_send_json_error('No cohorts found.');
+        return;
+    }
+
+    // Get mentor's assigned cohorts
+    $assigned_cohorts = get_user_meta($mentor_id, 'assigned_cohorts', true);
+    if (!is_array($assigned_cohorts)) {
+        $assigned_cohorts = array();
+    }
+
+    $cohorts = array();
+    foreach ($groups['groups'] as $group) {
+        $program = groups_get_groupmeta($group->id, 'cohort_program', true);
+        $cohorts[] = array(
+            'id' => $group->id,
+            'name' => $group->name,
+            'program' => $program,
+            'assigned' => in_array($group->id, $assigned_cohorts)
+        );
+    }
+
+    wp_send_json_success($cohorts);
+}
+
+// Add AJAX handler for updating mentor cohorts
+add_action('wp_ajax_update_mentor_cohorts', 'handle_update_mentor_cohorts');
+
+function handle_update_mentor_cohorts() {
+    // Check nonce for security
+    check_ajax_referer('update_mentor_cohorts_nonce', 'security');
+
+    // Check if user has permission
+    if (!current_user_can('edit_posts')) {
+        wp_send_json_error('You do not have permission to update mentor cohorts.');
+        return;
+    }
+
+    $mentor_id = intval($_POST['mentor_id']);
+    $cohort_ids = isset($_POST['cohort_ids']) ? array_map('intval', $_POST['cohort_ids']) : array();
+
+    // Update mentor's assigned cohorts
+    update_user_meta($mentor_id, 'assigned_cohorts', $cohort_ids);
+
+    wp_send_json_success('Mentor cohorts updated successfully.');
+}
+
+// Add AJAX handler for getting mentors list
+add_action('wp_ajax_get_mentors_list', 'handle_get_mentors_list');
+
+function handle_get_mentors_list() {
+    // Check nonce for security
+    check_ajax_referer('get_mentors_list_nonce', 'security');
+
+    // Check if user has permission
+    if (!current_user_can('edit_posts')) {
+        wp_send_json_error('You do not have permission to view mentors.');
+        return;
+    }
+
+    // Get all users with the role 'subscriber' who are admins of the current group
+    $group_id = bp_get_current_group_id();
+    $group_admins = groups_get_group_admins($group_id);
+    
+    if (empty($group_admins)) {
+        wp_send_json_error('No mentors found.');
+        return;
+    }
+
+    $mentors = array();
+    foreach ($group_admins as $admin) {
+        $user_id = $admin->user_id;
+        $user = get_userdata($user_id);
+        
+        if ($user && $user->has_cap('subscriber')) {
+            $mentors[] = array(
+                'id' => $user_id,
+                'name' => $user->display_name,
+                'email' => $user->user_email
+            );
+        }
+    }
+
+    if (empty($mentors)) {
+        wp_send_json_error('No mentors found.');
+        return;
+    }
+
+    wp_send_json_success($mentors);
+}

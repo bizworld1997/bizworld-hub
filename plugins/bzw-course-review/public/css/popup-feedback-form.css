@@ -1,0 +1,43 @@
+button.bzw_feedback_form_pop {
+	margin: 10px 0;
+}
+
+span.bzw_crr_error_msg {
+	font-size: 16px;
+	display: block;
+	text-align: right;
+	color: #f44336;
+}
+
+.bzw_rrf_remaining_characters {
+	font-size: x-small;
+	text-align: right;
+	clear: both;
+}
+
+p.bzw_rrf_feedback_notice_msg {
+	font-size: x-small;
+	padding-top: 10px;
+}
+
+.feedback-image-submission {
+	margin: 20px auto;
+}
+
+.bzw_course_feedback_textarea {
+	width: 100%;
+}
+
+.bzw_feedback_form_header {
+	margin: 10px auto;
+}
+
+button.bzw_feedback_submission {
+	background-color: #FF9911;
+}
+
+button.bzw_feedback_submission:hover,
+button.bzw_feedback_submission:focus,
+button.bzw_feedback_submission:active {
+	background-color: #0E0F53;
+}

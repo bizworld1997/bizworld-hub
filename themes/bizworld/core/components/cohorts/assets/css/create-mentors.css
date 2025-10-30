@@ -1,0 +1,102 @@
+#add-mentor-modal{
+    position : absolute;
+    top: 12%;
+    height: 100%;
+    width: 100vw;
+    background-color: rgba(255, 255, 255, 0.7);
+    z-index : 10;
+}
+.modal-content { 
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 446px;
+    overflow-y: visible;
+    min-height: max-content;
+    margin-top: 5%;
+    margin-left: 47%;
+    background-color: white;
+    transform: translate(-8px, 11px);
+    box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.4);
+    form { 
+        margin : 0px;
+        fieldset {
+            margin : 0px; 
+            border : none ; 
+            padding : 0px;
+        }
+        .form-group { 
+            display: flex;
+            flex-direction: column;
+            padding : 0px 50px;
+            label { 
+                font-size: 14px;
+                font-weight: bold;
+                color: rgba(0, 0, 0, 0.5);
+            }
+            .holder {
+                display: flex;
+                gap: 10px;
+                width: 100%;
+                button {
+                    width: fit-content;
+                    border-radius: 12px;
+                    margin-bottom: 10px;
+                }
+            }
+            input { 
+                padding: 15px;
+                border: 1px solid #ccc;
+                border-radius: 12px;
+                margin-bottom: 10px;
+                width: 100%;
+                box-sizing: border-box;
+                font-family: montserrat;
+                color: #2c3e50;
+                font-size: 12px;
+                text-align: left;
+                background-color: #e0dede;
+            }
+        }
+        .form-actions { 
+            margin : 30px 0px 20px 0px;
+            text-align: center;
+            button {
+                width : 70%;
+            }
+        }
+    }
+}
+
+.fieldset-header-component {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    #classroom_school { 
+        color: #0e0f53;
+        margin: 30px 0px 0px 15px;
+        font-weight: 900;
+        font-size: 2rem;
+        text-wrap: wrap;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        width: 50%;
+        text-align: center;
+
+    }
+    .close-btn {
+        background: none;
+        border: none;
+        font-size: 2rem;
+        font-weight: bold;
+        margin: 0;
+        padding: 0;
+        color: #ff9911;
+        cursor: pointer;
+        padding-top: 0.5rem;
+        margin-top: -10px;
+    }
+    .close-btn:hover { 
+        color : #0e0f53; 
+    }
+}

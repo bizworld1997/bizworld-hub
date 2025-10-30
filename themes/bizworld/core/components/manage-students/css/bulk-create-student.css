@@ -1,0 +1,371 @@
+/* Two-step Bulk Form Styling */
+.app-inner-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 40px;
+    background-color: #fff;
+    -webkit-box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.05);
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+/* Step 1: Instructions Section */
+.bulk-notes-section {
+    margin: 30px 0;
+}
+
+.bulk-notes-container {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.bulk-notes-title {
+    color: #2c5aa0;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.bulk-notes-title::before {
+    content: "📋";
+    margin-right: 8px;
+    font-size: 20px;
+}
+
+.bulk-notes-list {
+    margin: 0;
+    padding-left: 20px;
+    list-style: none;
+}
+
+.bulk-note-item {
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+    color: #495057;
+    line-height: 1.5;
+}
+
+.bulk-note-item::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #28a745;
+    font-weight: bold;
+}
+
+.template-download-section {
+    background: #fff;
+    border: 2px dashed #007cba;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+}
+
+.template-download-info p {
+    margin: 8px 0;
+    color: #495057;
+}
+
+.template-download-info p:first-child {
+    color: #007cba;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.download_template {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #007cba;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.download_template:hover {
+    background: #005a87;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 124, 186, 0.3);
+}
+
+.download_template .bb-icon-l {
+    font-size: 16px;
+}
+
+/* Step Navigation Buttons */
+.fieldset-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+.next-step, .previous-step {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.next-step {
+    background: #007cba;
+    color: white;
+    margin-left: auto;
+}
+
+.next-step:hover {
+    background: #005a87;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 124, 186, 0.3);
+}
+
+.previous-step {
+    background: #6c757d;
+    color: white;
+}
+
+.previous-step:hover {
+    background: #5a6268;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+/* Step 2: File Upload Section */
+.file-upload-section {
+    margin: 25px 0;
+}
+
+.file-upload-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #495057;
+}
+
+.file_upload_Container {
+    position: relative;
+}
+
+.custom-file-upload {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.file-input {
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute !important;
+    white-space: nowrap;
+    width: 1px;
+}
+
+.file-upload-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px;
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    background: #f9fafb;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-weight: 500;
+}
+
+.file-upload-btn:hover {
+    border-color: #007cba;
+    background: #f0f9ff;
+    color: #007cba;
+}
+
+.custom-file-upload.file-selected .file-upload-btn {
+    border-color: #10b981;
+    background: #f0fdf4;
+    color: #10b981;
+}
+
+.file-upload-icon {
+    font-size: 24px;
+}
+
+.file-upload-text {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.file-upload-hint {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 4px;
+}
+
+.selected-file-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f0fdf4;
+    border: 1px solid #d1fae5;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 10px;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.remove-file {
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.remove-file:hover {
+    background: #dc2626;
+    transform: scale(1.1);
+}
+
+.selected-file-name {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #666;
+    word-break: break-all;
+}
+
+.selected-file-name:empty {
+    display: none;
+}
+
+/* Step visibility controls */
+.bulk-step-1, .bulk-step-2 {
+    opacity: 1;
+    transform: translateX(0);
+    transition: all 0.3s ease;
+}
+
+.bulk-step-1[style*="display: none"], 
+.bulk-step-2[style*="display: none"] {
+    opacity: 0;
+    transform: translateX(-20px);
+}
+
+/* Enhanced classroom selection for step 2 */
+.classroom-select-container {
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.classroom-select-container label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #495057;
+}
+
+.classroom-select-container select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: white;
+}
+
+.selected_classroom_text {
+    margin-top: 15px;
+    padding: 12px;
+    background: #e3f2fd;
+    border-left: 4px solid #2196f3;
+    border-radius: 4px;
+    font-style: italic;
+}
+
+/* Purchase notice styling */
+.purchase-more-seats-notice {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 6px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.purchase-more-seats-notice p {
+    margin: 8px 0;
+    color: #856404;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .app-inner-container {
+        margin: 10px;
+        padding: 20px;
+    }
+    
+    .bulk-notes-container {
+        padding: 20px;
+    }
+    
+    .template-download-section {
+        padding: 20px;
+    }
+    
+    .fieldset-footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .next-step, .previous-step {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .next-step {
+        margin-left: 0;
+        order: 2;
+    }
+    
+    .previous-step {
+        order: 1;
+    }
+}

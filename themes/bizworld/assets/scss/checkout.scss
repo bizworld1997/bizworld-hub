@@ -1,0 +1,87 @@
+@import "variables";
+@import "mixins";
+
+.woocommerce-checkout form {
+    // teaching-location
+    .teaching-location {
+        input,
+        .textarea,
+        .select {
+            border-color: $bzw-border-color;
+        }
+        span.woocommerce-input-wrapper {
+            input {
+                display: none;
+                &[type="radio"]:checked + label {
+                    background-color: $bzw-border-color;
+                }
+                &[type="radio"]:checked + label::before {
+                    background-color: $bzw-primary-color;
+                }
+            }
+
+            label {
+                cursor: pointer;
+                padding: 20px 30px;
+                border: 1px solid $bzw-border-color;
+                border-radius: 10px;
+                &:hover {
+                    background-color: #f9f9f9;
+                }
+                &::before {
+                    content: "";
+                    display: inline-flex;
+                    width: 20px;
+                    height: 20px;
+                    min-width: 20px;
+                    line-height: 20px;
+                    text-align: center;
+                    margin-right: 15px;
+                    border: 2px solid $bzw-border-color;
+                    border-radius: 100%;
+                }
+            }
+        }
+    }
+    // access-type
+    .access-type {
+        input,
+        .textarea,
+        .select {
+            border-color: $bzw-border-color;
+        }
+        span.woocommerce-input-wrapper {
+            input {
+                display: none;
+                &[type="radio"]:checked + label {
+                    background-color: $bzw-border-color;
+                }
+                &[type="radio"]:checked + label::before {
+                    background-color: $bzw-primary-color;
+                }
+            }
+
+            label {
+                cursor: pointer;
+                padding: 20px 30px;
+                border: 1px solid $bzw-border-color;
+                border-radius: 10px;
+                &:hover {
+                    background-color: #f9f9f9;
+                }
+                &::before {
+                    content: "";
+                    display: inline-flex;
+                    width: 20px;
+                    height: 20px;
+                    min-width: 20px;
+                    line-height: 20px;
+                    text-align: center;
+                    margin-right: 15px;
+                    border: 2px solid $bzw-border-color;
+                    border-radius: 100%;
+                }
+            }
+        }
+    }
+}

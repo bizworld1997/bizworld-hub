@@ -1,0 +1,364 @@
+body .select2-container .select2-dropdown {
+  max-width: 100vw;
+}
+
+#multistepsform-classroom {
+  width: 40%;
+  margin: 0px auto;
+  text-align: center;
+  position: relative;
+  font-family: montserrat, arial, verdana;
+  left: 30%;
+  transform: translate(-10%, 0);
+}
+@media screen and (max-width: 767px) {
+  #multistepsform-classroom {
+    width: 90%;
+    margin: auto;
+  }
+}
+#multistepsform-classroom .select2-container--default .select2-selection--single {
+  border: 1px solid var(--bb-content-border-color);
+  width: 130% !important;
+}
+#multistepsform-classroom .select2-container--default .select2-selection--single .select2-selection__rendered {
+  line-height: 32px;
+  font-size: 12px;
+  background-color: #e0dede;
+  color: rgba(0, 0, 0, 0.5);
+}
+#multistepsform-classroom input.invalid,
+#multistepsform-classroom select.invalid {
+  border-color: red;
+}
+#multistepsform-classroom input:disabled,
+#multistepsform-classroom select:disabled {
+  background-color: rgba(0, 0, 0, 0.05);
+  opacity: 1;
+  cursor: not-allowed;
+}
+#multistepsform-classroom span.bb-icon-l {
+  margin-left: 5px;
+}
+#multistepsform-classroom fieldset {
+  background: white;
+  border: 0 none;
+  border-radius: 8px;
+  box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.4);
+  padding: 20px 30px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin: 0 10%;
+  position: relative;
+}
+@media screen and (max-width: 767px) {
+  #multistepsform-classroom fieldset {
+    margin: 0;
+  }
+}
+#multistepsform-classroom fieldset label {
+  font-size: 14px;
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.5);
+}
+#multistepsform-classroom fieldset .fieldset-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+#multistepsform-classroom fieldset .fieldset-body-component {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+#multistepsform-classroom fieldset .fieldset-body-component:nth-of-type(1) {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+#multistepsform-classroom fieldset .fieldset-body-component:nth-of-type(1) .close-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  color: #ff9911;
+  cursor: pointer;
+  padding-top: 0.5rem;
+  transform: translate(20px, -20px);
+}
+#multistepsform-classroom fieldset .fieldset-body-component:nth-of-type(1) .close-btn:hover {
+  color: #0e0f53;
+}
+#multistepsform-classroom fieldset .fieldset-body-component:nth-of-type(2) {
+  margin-top: -1rem;
+  align-self: start;
+}
+#multistepsform-classroom fieldset .fieldset-body-component:nth-of-type(3) {
+  align-self: start;
+}
+#multistepsform-classroom fieldset .fieldset-body-component:nth-of-type(3) #classroom_program {
+  display: none;
+}
+#multistepsform-classroom fieldset .fieldset-body .bzw-preloader #bizworld-preloader {
+  position: relative !important;
+  background: none !important;
+  min-height: 400px !important;
+  height: 100% !important;
+  margin-top: -60px !important;
+}
+#multistepsform-classroom fieldset .fieldset-body .notice {
+  font-family: "Montserrat", Sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+#multistepsform-classroom fieldset .fieldset-body .educators-notice {
+  font-size: 16px;
+  padding: 0px;
+}
+#multistepsform-classroom fieldset #classroom_school {
+  color: #0e0f53;
+  font-weight: 900;
+  font-size: 2rem;
+}
+#multistepsform-classroom fieldset:not(:first-of-type) {
+  display: none;
+}
+#multistepsform-classroom input,
+#multistepsform-classroom textarea {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  width: 140%;
+  box-sizing: border-box;
+  font-family: montserrat;
+  color: #2c3e50;
+  font-size: 12px;
+  text-align: left;
+  background-color: #e0dede;
+}
+#multistepsform-classroom input::placeholder, #multistepsform-classroom input::placeholder,
+#multistepsform-classroom textarea::placeholder,
+#multistepsform-classroom textarea::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+  opacity: 1;
+}
+#multistepsform-classroom input:focus,
+#multistepsform-classroom textarea:focus {
+  border-color: #0e0f53;
+  outline: none;
+  color: #637373;
+}
+#multistepsform-classroom input.create-classroom,
+#multistepsform-classroom textarea.create-classroom {
+  width: fit-content;
+}
+#multistepsform-classroom .action-button {
+  width: 100px;
+  background: #ff9911;
+  font-weight: bold;
+  color: #fff;
+  transition: 150ms;
+  border: 0 none;
+  border-radius: 1px;
+  cursor: pointer;
+  padding: 10px 5px;
+  margin: 10px 5px;
+  width: fit-content;
+}
+#multistepsform-classroom .action-button:hover,
+#multistepsform-classroom .action-button:focus {
+  box-shadow: 0 0 0 2px #3e3f75, 0 0 0 3px #0E0F53;
+  color: #fff;
+}
+#multistepsform-classroom .fieldset-header {
+  margin-bottom: 50px;
+}
+#multistepsform-classroom .fieldset-header .fs-title {
+  font-size: 15px;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 10px;
+  background: #0e0f53;
+  position: absolute;
+  width: 100%;
+  margin-left: -30px;
+  height: 35px;
+  line-height: 35px;
+  margin-top: -20px;
+  border-radius: 5px 5px 0 0;
+}
+#multistepsform-classroom .fieldset-header .fs-title.error {
+  background: #BE1E2D;
+  border-bottom: 1px solid;
+}
+#multistepsform-classroom .fieldset-header .fs-subtitle {
+  font-weight: normal;
+  font-size: 13px;
+  color: #ffffff;
+  margin-bottom: 10px;
+  background: #ff9911;
+  position: absolute;
+  width: 100%;
+  margin-left: -30px;
+  margin-top: 15px;
+  height: 30px;
+  line-height: 30px;
+}
+#multistepsform-classroom .fieldset-header .fs-subtitle.error {
+  background: #BE1E2D;
+}
+#multistepsform-classroom .fieldset-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -30px;
+}
+#multistepsform-classroom .fieldset-footer .woocommerce form {
+  margin: 0;
+}
+#multistepsform-classroom .fieldset-footer .woocommerce .add_to_cart_form_shortcode .quantity {
+  display: none;
+}
+#multistepsform-classroom .fieldset-footer.first input {
+  width: 96%;
+  text-align: center;
+}
+#multistepsform-classroom #progressbar {
+  margin: auto 10% 30px 10%;
+  overflow: hidden;
+  counter-reset: step;
+  width: 100%;
+  z-index: 100;
+  position: relative;
+}
+@media screen and (max-width: 767px) {
+  #multistepsform-classroom #progressbar {
+    margin: auto 0 30px 0;
+  }
+}
+#multistepsform-classroom #progressbar li {
+  list-style-type: none;
+  color: #0e0f53;
+  text-transform: uppercase;
+  font-size: 12px;
+  width: 33.33%;
+  float: left;
+  position: relative;
+}
+#multistepsform-classroom #progressbar li:before {
+  content: counter(step);
+  counter-increment: step;
+  width: 20px;
+  line-height: 20px;
+  display: block;
+  font-size: 10px;
+  color: #fff;
+  background: #0e0f53;
+  border-radius: 3px;
+  margin: 0 auto 5px auto;
+}
+#multistepsform-classroom #progressbar li:after {
+  content: "";
+  width: 100%;
+  height: 2px;
+  background: #0e0f53;
+  position: absolute;
+  left: -50%;
+  top: 9px;
+  z-index: -1;
+}
+#multistepsform-classroom #progressbar li:first-child:after {
+  content: none;
+}
+#multistepsform-classroom #progressbar li.active {
+  color: #ff9911;
+}
+#multistepsform-classroom #progressbar li.active:before, #multistepsform-classroom #progressbar li.active:after {
+  background: #ff9911;
+  color: white;
+}
+
+#create-classroom {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 4px;
+  margin-bottom: 0;
+  display: flex;
+  position : absolute;
+  top : 14%;
+  z-index: 10;
+  height : 100%;
+  width: 100%;
+}
+#create-classroom #educators_setup .fieldset-body-educator {
+  display: flex;
+  flex-direction: column;
+}
+#create-classroom #educators_setup .fieldset-body-educator .educators-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+}
+#create-classroom #educators_setup .fieldset-body-educator .educators-list li.educator {
+  flex: 0 1 calc(33% - 15px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+#create-classroom #educators_setup .fieldset-body-educator .educators-list li.educator .item-avatar {
+  margin-bottom: 10px;
+}
+#create-classroom #educators_setup .fieldset-body-educator .educators-list li.educator .item-avatar .avatar {
+  max-width: 50px;
+  border-radius: 50%;
+}
+#create-classroom #educators_setup .fieldset-body-educator .educators-list li.educator .educator-name {
+  text-align: center;
+  font-weight: 500;
+  margin: 5px 0;
+}
+#create-classroom #educators_setup .fieldset-body-educator .educators-list li.educator .toggle-classroom-educator {
+  margin-top: 8px;
+}
+#create-classroom #educators_setup .fieldset-body-educator .educators-list li.educator.selected {
+  background-color: #e2e2e2;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+}
+#create-classroom #educators_setup .fieldset-body-educator button#confirm-educator-selection {
+  background-color: #0e0f53;
+  border-color: #0e0f53;
+  width: fit-content;
+  margin: auto;
+}
+#create-classroom #educators_setup .fieldset-body-educator button#confirm-educator-selection:is(:hover, :active, :focus) {
+  background-color: #ff9911;
+  border-color: #ff9911;
+}
+
+.disabled {
+  position: relative !important;
+  opacity: 0.5 !important;
+  color: #b2b2ac !important;
+  border-color: #bdd2cb !important;
+  background-color: #f5f5f5;
+  pointer-events: none;
+}
+
+/*# sourceMappingURL=create-classroom.css.map */

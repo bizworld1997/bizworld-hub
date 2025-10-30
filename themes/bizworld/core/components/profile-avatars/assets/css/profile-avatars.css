@@ -1,0 +1,305 @@
+/* Avatar Modal Trigger Button */
+.bb-avatar-modal-trigger {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+}
+
+.bb-avatar-change-btn {
+    background: rgba(0, 124, 186, 0.9);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.bb-avatar-change-btn:hover {
+    background: rgba(0, 124, 186, 1);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.bb-avatar-change-icon {
+    font-size: 14px;
+}
+
+/* Avatar Modal Styles */
+.bb-avatar-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bb-avatar-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(2px);
+}
+
+.bb-avatar-modal-content {
+    position: relative;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    overflow: hidden;
+    z-index: 1000000;
+}
+
+.bb-avatar-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #eee;
+    background: #f8f9fa;
+}
+
+.bb-avatar-modal-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.bb-avatar-modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.bb-avatar-modal-close:hover {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.bb-avatar-modal-body {
+    padding: 24px;
+    max-height: 50vh;
+    overflow-y: auto;
+}
+
+.bb-avatar-modal-footer {
+    padding: 20px 24px;
+    border-top: 1px solid #eee;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.bb-avatar-modal-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.button.primary {
+    background: #007cba;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.button.primary:hover {
+    background: #005a87;
+    transform: translateY(-1px);
+}
+
+.button.secondary {
+    background: #f1f1f1;
+    color: #666;
+    border: 1px solid #ddd;
+    padding: 10px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.button.secondary:hover {
+    background: #e0e0e0;
+    color: #555;
+}
+
+.bb-avatar-selector-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 16px;
+    width: 100%;
+    margin: 0;
+}
+
+.bb-avatar-option {
+    width: 100%;
+    aspect-ratio: 1;
+    min-width: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: #f9f9f9;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    box-sizing: border-box;
+    padding: 8px;
+    text-align: center;
+}
+
+.bb-avatar-option.selected,
+.bb-avatar-option:hover {
+    border-color: #007cba;
+    background: #e6f4fa;
+}
+
+.bb-avatar-preview {
+    width: calc(100% - 16px);
+    max-width: 60px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ddd;
+    transition: all 0.2s ease;
+    background: #fff;
+    margin-bottom: 4px;
+}
+
+.bb-avatar-option.selected .bb-avatar-preview {
+    border: 3px solid #007cba;
+    box-shadow: 0 0 8px rgba(0,124,186,0.18);
+}
+
+.bb-avatar-name {
+    font-size: 11px;
+    color: #666;
+    font-weight: 500;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+    word-break: break-word;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.bb-save-btn {
+    background: #007cba;
+    color: #fff;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    min-width: 140px;
+}
+
+.bb-save-btn:hover {
+    background: #005a87;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 124, 186, 0.3);
+}
+
+.bb-save-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.bb-avatar-message {
+    margin: 0;
+    padding: 10px 16px;
+    border-radius: 6px;
+    display: none;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    min-width: 200px;
+}
+
+.bb-avatar-message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.bb-avatar-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+@media (max-width: 600px) {
+    .bb-avatar-modal-content {
+        width: 95%;
+        max-height: 85vh;
+    }
+    
+    .bb-avatar-modal-header,
+    .bb-avatar-modal-body,
+    .bb-avatar-modal-footer {
+        padding: 16px;
+    }
+    
+    .bb-avatar-selector-container {
+        grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+        gap: 12px;
+    }
+    
+    .bb-avatar-option {
+        min-width: 70px;
+        padding: 6px;
+    }
+    
+    .bb-avatar-preview {
+        max-width: 50px;
+    }
+    
+    .bb-avatar-name {
+        font-size: 10px;
+    }
+}

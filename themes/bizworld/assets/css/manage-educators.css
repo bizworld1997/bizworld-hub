@@ -1,0 +1,515 @@
+body.groups.educators {
+    overflow-x: hidden;
+}
+body.groups.educators .educators-management {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 15px auto;
+}
+body.groups.educators .educators-management-title {
+    margin: 0;
+}
+body.groups.educators .educators-management-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 5px 10px 30px;
+}
+body.groups.educators .educators-management-header .subnav-search.members-search {
+    margin: 0;
+}
+body.groups.educators .educators-management-header .manage-educators {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    background-color: #0e0f53;
+    border-radius: 4px;
+    flex-wrap: wrap;
+}
+body.groups.educators .educators-management-header .manage-educators button {
+    background-color: #0e0f53;
+    border-color: #0e0f53;
+    border: 0;
+    height: 40px;
+}
+body.groups.educators .educators-management-header .manage-educators button.create-educator {
+    display: flex;
+    align-items: center;
+    border-radius: 0 4px 4px 0;
+    gap: 15px;
+}
+body.groups.educators .educators-management-header .manage-educators button.create-educator span.bb-icon-user-plus {
+    font-size: 25px;
+}
+body.groups.educators .educators-management-header .manage-educators button.all-educators {
+    border-radius: 4px 0 0 4px;
+}
+body.groups.educators .educators-management-header .manage-educators button:hover,
+body.groups.educators .educators-management-header .manage-educators button:active,
+body.groups.educators .educators-management-header .manage-educators button:focus {
+    background-color: #3e3f75;
+    box-shadow: none;
+}
+body.groups.educators .educators-management-header .manage-educators button.active-tab {
+    background-color: #f91;
+    box-shadow: none;
+}
+body.groups.educators .educators-management .subnav-search.groups-search {
+    margin-top: 0;
+}
+body.groups.educators .educators-management-content {
+    width: 100%;
+}
+body.groups.educators .manage-educators-header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f5f5f5;
+    border-radius: var(--bb-block-radius);
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+body.groups.educators .manage-educators-header div {
+    font-size: 16px;
+    font-weight: 500;
+    border-right: 1px solid var(--bb-content-border-color);
+    text-align: center;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body.groups.educators .manage-educators-header div.educator_avatar {
+    width: 7%;
+}
+body.groups.educators .manage-educators-header div.educator_name {
+    width: 15%;
+}
+body.groups.educators .manage-educators-header div.educator_login {
+    width: 10%;
+}
+body.groups.educators .manage-educators-header div.educator_email {
+    width: 20%;
+}
+body.groups.educators .manage-educators-header div.educator_password {
+    width: 16%;
+}
+body.groups.educators .manage-educators-header div.educator_classrroms_count {
+    width: 10%;
+}
+body.groups.educators .manage-educators-header div.educator_actions {
+    border-right: none;
+    width: 10%;
+}
+body.groups.educators .item-body #subnav-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+body.groups.educators .item-body #subnav-filters .subnav-search {
+    display: block;
+}
+body.groups.educators .educator-delete-content {
+    position: relative;
+    background: #fff;
+    width: auto;
+    max-width: 500px;
+    margin: 0 auto;
+    position: relative;
+    resize: both;
+    min-height: 400px;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 40px auto;
+    box-shadow: 0 3px 24px 0 rgba(18,43,70,.28);
+    font-size: 16px;
+    line-height: 1.6875rem;
+    color: var(--bb-body-text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+body.groups.educators .educator-delete-content-title {
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    color: #fff;
+    background-color: #be1e2d;
+    font-size: 25px;
+    font-weight: 500;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+body.groups.educators .educator-delete-content .mfp-close {
+    display: none;
+}
+body.groups.educators .educator-delete-content .educator-delete-content-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+body.groups.educators .manage-educator-classrooms {
+    position: relative;
+    background: #fff;
+    width: auto;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    resize: both;
+    min-height: 600px;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 40px auto;
+    box-shadow: 0 3px 24px 0 rgba(18,43,70,.28);
+    font-size: 16px;
+    line-height: 1.6875rem;
+    color: var(--bb-body-text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+body.groups.educators .manage-educator-classrooms #confirm-classroom-selection {
+    margin: 10px auto 30px auto;
+    text-align: center;
+    display: flex;
+}
+body.groups.educators .manage-educator-classrooms-content-title {
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    color: #fff;
+    background-color: #0e0f53;
+    font-size: 25px;
+    font-weight: 500;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+body.groups.educators .manage-educator-classrooms td,
+body.groups.educators .manage-educator-classrooms th {
+    text-align: center;
+}
+body.groups.educators .manage-educator-classrooms .mfp-close {
+    display: none;
+}
+body.groups.educators .manage-educator-classrooms .educator-delete-content-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+body.groups.educators .manage-educator-classrooms-content-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+body.groups.educators .manage-educator-classrooms-content-footer .mfp-close {
+    display: none;
+}
+body.groups.educators .manage-educator-classrooms .no-classrooms {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+body.groups.educators .edit-educator-details {
+    position: relative;
+    background: #fff;
+    width: auto;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    resize: both;
+    min-height: 600px;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 40px auto;
+    box-shadow: 0 3px 24px 0 rgba(18,43,70,.28);
+    font-size: 16px;
+    line-height: 1.6875rem;
+    color: var(--bb-body-text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+body.groups.educators .edit-educator-details #confirm-classroom-selection {
+    margin: 10px auto 30px auto;
+    text-align: center;
+    display: flex;
+}
+body.groups.educators .edit-educator-details-content-title {
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    color: #fff;
+    background-color: #0e0f53;
+    font-size: 25px;
+    font-weight: 500;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+body.groups.educators .edit-educator-details td,
+body.groups.educators .edit-educator-details th {
+    text-align: center;
+}
+body.groups.educators .edit-educator-details .mfp-close {
+    display: none;
+}
+body.groups.educators .edit-educator-details-content-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+body.groups.educators .edit-educator-details-content-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+body.groups.educators .edit-educator-details-content-footer .mfp-close {
+    display: none;
+}
+body.groups.educators .edit-educator-details .no-classrooms {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+body.groups.educators .edit-educator-details-content-body {
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-between;
+    margin: 30px auto;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-panel {
+    width: 100%;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-panel form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-panel form input,
+body.groups.educators .edit-educator-details-content-body .ui-tabs-panel form div {
+    width: 70%;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav li.ui-tab {
+    background-color: #f5f5f5;
+    float: left;
+    margin: 0;
+    padding: 10px;
+    overflow: hidden;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav li.ui-tab a {
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 20px 30px;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav li.ui-tab:hover {
+    background-color: #f91;
+    color: #4f4d4d;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav li.ui-tab.ui-state-active {
+    background-color: #0e0f53;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav li.ui-tab.ui-state-active a {
+    font-weight: 600;
+    color: #fff;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav li.ui-tab:last-child {
+    border-radius: 0 8px 8px 0 !important;
+}
+body.groups.educators .edit-educator-details-content-body .ui-tabs-nav li.ui-tab:first-child {
+    border-radius: 8px 0 0 8px;
+}
+body.groups.educators .educators-table {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+body.groups.educators .educators-table .list-wrap-inner {
+    padding-right: 0 !important;
+    justify-content: space-evenly;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_avatar {
+    width: 5%;
+    margin-right: 0;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_avatar img {
+    width: 40px;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_name {
+    width: 15%;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_email {
+    width: 20%;
+    font-size: 16px;
+    word-wrap: break-word;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_login {
+    width: 10%;
+    font-size: 15px;
+    font-weight: 500;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password {
+    width: 15%;
+    position: relative;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password button#copyusername {
+    position: absolute;
+    right: 4px;
+    top: 0;
+    height: 100%;
+    width: 30px;
+    border: 0;
+    padding: 0;
+    background: 0 0 !important;
+    color: #000 !important;
+    box-shadow: none;
+    cursor: pointer;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password button#copypass {
+    position: absolute;
+    right: 36px;
+    top: 0;
+    height: 100%;
+    width: 30px;
+    border: 0;
+    padding: 0;
+    background: 0 0 !important;
+    color: #000 !important;
+    box-shadow: none;
+    cursor: pointer;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password .password-toggle {
+    width: 80%;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password .password-toggle>input {
+    pointer-events: none;
+    font-weight: 600;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password_inner {
+    width: 90%;
+    margin: auto;
+    background-color: var(--bb-secondary-button-background-regular);
+    color: var(--bb-secondary-button-text-regular);
+    border: 1px solid var(--bb-secondary-button-border-regular);
+    border-radius: 8px;
+    padding: 4px 2px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password_inner_text {
+    padding: 6px;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password_inner .bb-icon-l {
+    padding: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    color: #0e0f53;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_password .bb-icon-l,
+body.groups.educators .educators-table .list-wrap-inner .educator_password .bb-icon {
+    color: #0e0f53 !important;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_classrooms_count {
+    width: 10%;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_classrooms_count_inner {
+    background: #e2e2e2;
+    color: #333;
+    padding: 10px;
+    font-weight: 500;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_actions {
+    width: 10%;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_actions .message_educator .generic-button {
+    margin: 0 !important;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_actions .message_educator .generic-button .send-message {
+    padding: 0 !important;
+    color: #0e0f53 !important;
+    background-color: rgba(0,0,0,0) !important;
+    border: none !important;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_actions .message_educator .generic-button .send-message:hover,
+body.groups.educators .educators-table .list-wrap-inner .educator_actions .message_educator .generic-button .send-message:focus {
+    color: #f91 !important;
+    box-shadow: none !important;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_actions a.delete-educator {
+    color: red;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_actions a.manage-educator-classrooms-btn span {
+    font-size: 23px;
+    font-weight: 200;
+    color: #f91;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_actions a.manage-educator-classrooms-btn span:hover {
+    color: #0e0f53;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_program .group-visibility {
+    display: none;
+}
+body.groups.educators .educators-table .list-wrap-inner .educator_program .group-type {
+    background: var(--bb-label-background-color);
+    color: var(--bb-label-text-color);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border-radius: 50px;
+}
+.single-item.subgroups .item-body #subnav-filters .subnav-search {
+    display: block;
+}

@@ -1,0 +1,1010 @@
+.credentials-info {
+  background-color: #f1f7ff;
+  border-left: 4px solid #4a86e8;
+  border-radius: 5px;
+  padding: 20px;
+  margin: 25px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.credentials-info p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  font-size: 15px;
+  color: #333;
+}
+
+.credentials-info ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  padding-left: 0;
+}
+
+.credentials-info li {
+  margin-bottom: 5px;
+}
+
+.credentials-info .note {
+  font-style: italic;
+  color: #6c757d;
+  font-size: 0.9em;
+}
+
+/* Improve fieldset styling */
+#student_credentials .fieldset-header, 
+#student_details .fieldset-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+#student_credentials .fs-title,
+#student_details .fs-title {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+#student_credentials .fs-subtitle,
+#student_details .fs-subtitle {
+  font-size: 15px;
+  color: #666;
+}
+
+/* Improve form inputs */
+.fieldset-body-component input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 15px;
+  margin-bottom: 20px;
+  transition: border-color 0.3s;
+}
+
+.fieldset-body-component input[type="text"]:focus {
+  border-color: #4a86e8;
+  box-shadow: 0 0 0 2px rgba(74, 134, 232, 0.2);
+  outline: none;
+}
+
+.fieldset-body-component label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Button styling */
+.action-button {
+  padding: 12px 24px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.previous.action-button {
+  background-color: #f0f0f0;
+  color: #555;
+}
+
+.previous.action-button:hover {
+  background-color: #e0e0e0;
+}
+
+.submit-btn.action-button {
+  background-color: #4a86e8;
+  color: white;
+}
+
+.submit-btn.action-button:hover {
+  background-color: #3a76d8;
+}
+
+/* Progress bar */
+#progressbar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  counter-reset: step;
+}
+
+#progressbar li {
+  position: relative;
+  width: 50%;
+  text-align: center;
+  color: #666;
+  font-size: 15px;
+}
+
+#progressbar li:before {
+  content: counter(step);
+  counter-increment: step;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  display: block;
+  font-size: 14px;
+  color: #fff;
+  background: #ccc;
+  border-radius: 50%;
+  margin: 0 auto 5px auto;
+}
+
+#progressbar li.active:before,
+#progressbar li.active:after {
+  background: #4a86e8;
+  color: white;
+}
+
+/* Hide Select2 components that might still be rendered */
+.select2-container {
+  display: none !important;
+}
+
+/* Ensure hidden fields stay hidden */
+input[type="hidden"] {
+  display: none !important;
+}
+
+.no-select2 .select2,
+.no-select2 .select2-container,
+.no-select2 .select2-selection,
+.no-select2 .select2-dropdown {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  width: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  opacity: 0 !important;
+  position: absolute !important;
+  z-index: -9999 !important;
+}
+
+/* File upload styling */
+.file_upload_Container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.file-upload-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  background-color: #192469;
+  color: white !important;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  min-width: 200px;
+  text-align: center;
+}
+
+.file-upload-btn:hover {
+  background-color: #0f174d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.upload-icon {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+.selected-file-name {
+  display: block;
+  margin-top: 12px;
+  font-style: italic;
+  color: #4a86e8;
+  font-weight: 500;
+  padding: 8px 12px;
+  background-color: #f1f7ff;
+  border-radius: 4px;
+  border-left: 3px solid #4a86e8;
+  max-width: 100%;
+  word-break: break-all;
+  text-align: center;
+}
+
+.template-file-text {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.template-file-text p {
+  margin-bottom: 10px;
+}
+
+.template-file-text ul {
+  margin-left: 20px;
+  list-style-type: disc;
+}
+
+.template-file-text li {
+  margin-bottom: 5px;
+}
+
+/* Improving student form styling to match educator form */
+body .select2-container .select2-dropdown {
+  max-width: 100vw !important;
+}
+
+#multistepsform {
+  width: 40%;
+  margin: 50px auto;
+  text-align: center;
+  position: relative;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  font-family: montserrat, arial, verdana;
+}
+@media screen and (max-width: 767px) {
+  #multistepsform {
+    width: 90%;
+    margin: auto;
+  }
+}
+#multistepsform .select2-container--default .select2-selection--single {
+  border: 1px solid var(--bb-content-border-color);
+  height: fit-content;
+}
+#multistepsform
+  .select2-container--default
+  .select2-selection--single
+  .select2-selection__rendered {
+  line-height: 32px;
+  font-size: 15px;
+}
+#multistepsform input.invalid,
+#multistepsform select.invalid {
+  border-color: red;
+}
+#multistepsform input:disabled,
+#multistepsform select:disabled {
+  background-color: rgba(0, 0, 0, 0.05);
+  opacity: 1;
+  cursor: not-allowed;
+}
+#multistepsform span.bb-icon-l {
+  margin-left: 5px;
+}
+#multistepsform fieldset {
+  background: white;
+  border: 0 none;
+  border-radius: 8px;
+  box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.4);
+  padding: 0px 10px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  position: relative;
+}
+@media screen and (max-width: 767px) {
+  #multistepsform fieldset {
+    margin: 0;
+  }
+}
+#multistepsform fieldset label {
+  font-size: 14px;
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.5);
+}
+#multistepsform fieldset .fieldset-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#multistepsform fieldset .fieldset-body-component {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 0px 50px;
+}
+#multistepsform fieldset .fieldset-body-component.fieldset-header-component {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0px;
+}
+#multistepsform fieldset .fieldset-body-component .holder {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+#multistepsform fieldset .fieldset-body-component .holder .button {
+  width: fit-content;
+  border-radius: 12px;
+}
+#multistepsform fieldset .fieldset-body-component #password_strength {
+  font-size: 15px;
+}
+#multistepsform fieldset .fieldset-body .bzw-preloader #bizworld-preloader {
+  position: relative !important;
+  background: none !important;
+  min-height: 400px !important;
+  height: 100% !important;
+  margin-top: -60px !important;
+}
+#multistepsform fieldset .fieldset-body .notice {
+  font-family: "Montserrat", Sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+#multistepsform fieldset .fieldset-footer .next.action-button {
+  width: 70%;
+  text-align: center;
+  margin-bottom: 30px;
+}
+#multistepsform fieldset #student_groups_details {
+  color: #0e0f53;
+  margin: 30px 0px 0px 15px;
+  font-weight: 900;
+  font-size: 2rem;
+}
+#multistepsform fieldset .close-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  color: #ff9911;
+  cursor: pointer;
+  padding-top: 0.5rem;
+}
+#multistepsform fieldset .close-btn:hover {
+  color: #0e0f53;
+}
+#multistepsform fieldset:not(:first-of-type) {
+  display: none;
+}
+#multistepsform input,
+#multistepsform textarea {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: montserrat;
+  color: #2c3e50;
+  font-size: 12px;
+  text-align: left;
+  background-color: #e0dede;
+}
+
+/* Picture password styling */
+.text-password {
+  width: 100%;
+  position: relative;
+}
+
+.text-password #generate_student_password {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 48px;
+  border-radius: 0 12px 12px 0;
+}
+
+.picture-password {
+  width: 100%;
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.picture-container {
+  position: relative;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.picture-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.9);
+  transition: all 0.3s ease;
+}
+
+.picture-container.selected img {
+  filter: brightness(1.2) saturate(1.5) drop-shadow(2px 4px 6px black);
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid #fff;
+}
+
+.picture-container .bb-icon-thumbtack-star {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  color: #ff9911;
+  font-size: 16px;
+  display: none;
+}
+
+.picture-container.selected .bb-icon-thumbtack-star {
+  display: flex;
+}
+
+#confirm-picture-password {
+  margin-top: 15px;
+  width: 100%;
+  background-color: #ff9911;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 500;
+}
+
+/* Added to improve the overall form appearance */
+.empty {
+  flex: 1;
+}
+
+.close-btn {
+  margin-right: 15px;
+}
+
+/* Styling for clickable rows */
+.classroom {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.classroom.hover {
+  background-color: rgba(74, 134, 232, 0.05);
+}
+
+.classroom.selected {
+  background-color: rgba(74, 134, 232, 0.1);
+}
+
+.classroom.selected:hover {
+  background-color: rgba(74, 134, 232, 0.15);
+}
+
+/* Improve the layout for classrooms list */
+.classrooms-list {
+  margin: 20px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.classroom {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.classroom:last-child {
+  border-bottom: none;
+}
+
+.classroom_name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.classroom_name a {
+  color: #333;
+  text-decoration: none;
+}
+
+.classroom_name a:hover {
+  color: #4a86e8;
+}
+
+.classroom_program {
+  width: 150px;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.classroom_action {
+  width: 80px;
+  text-align: right;
+}
+
+/* =============================================================================
+   TWO-STEP BULK CREATE FORM STYLES
+   ========================================================================== */
+
+/* Bulk Form Steps Container */
+#bulk-create-student .students-management-content {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Step Indicators */
+.bulk-step-1,
+.bulk-step-2 {
+  position: relative;
+  opacity: 1;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.bulk-step-1:not(:last-child)::after,
+.bulk-step-2:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -20px;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, #e9ecef, #dee2e6);
+}
+
+/* Step 1: Instructions and Notes */
+.bulk-notes-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  border-radius: 12px;
+  padding: 30px;
+  margin: 20px 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+}
+
+.bulk-notes-container {
+  margin-bottom: 30px;
+}
+
+.bulk-notes-title {
+  color: #2c3e50;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bulk-notes-title::before {
+  content: "📋";
+  font-size: 24px;
+}
+
+.bulk-notes-content {
+  background: white;
+  border-radius: 8px;
+  padding: 25px;
+  border-left: 4px solid #4a86e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.bulk-notes-list {
+  margin: 0;
+  padding-left: 20px;
+  list-style: none;
+  counter-reset: step-counter;
+}
+
+.bulk-note-item {
+  counter-increment: step-counter;
+  margin-bottom: 15px;
+  padding-left: 15px;
+  position: relative;
+  line-height: 1.6;
+  color: #495057;
+  font-size: 15px;
+}
+
+.bulk-note-item::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: -30px;
+  top: 0;
+  background: #4a86e8;
+  color: white;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.bulk-note-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Template Download Section */
+.template-download-section {
+  background: #fff7e6;
+  border: 2px dashed #ffa726;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.template-download-info p {
+  margin-bottom: 12px;
+  color: #e65100;
+}
+
+.template-download-info p:first-child {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.download_template {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+  color: white !important;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 12px rgba(255, 152, 0, 0.3);
+}
+
+.download_template:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(255, 152, 0, 0.4);
+  background: linear-gradient(135deg, #f57c00 0%, #e65100 100%);
+}
+
+.download_template .bb-icon-l {
+  font-size: 16px;
+}
+
+/* Step 2: Input Fields */
+.file-upload-section {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 20px 0;
+  border: 2px dashed #dee2e6;
+  transition: all 0.3s ease;
+}
+
+.file-upload-section:hover {
+  border-color: #4a86e8;
+  background: #f0f7ff;
+}
+
+.file-upload-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-size: 16px;
+}
+
+.custom-file-upload {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.custom-file-upload input[type=file] {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+}
+
+.file-upload-btn {
+  display: block;
+  background: linear-gradient(135deg, #6c5ce7 0%, #5a4fcf 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 3px 15px rgba(108, 92, 231, 0.2);
+}
+
+.file-upload-btn:hover {
+  background: linear-gradient(135deg, #5a4fcf 0%, #4834d4 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 25px rgba(108, 92, 231, 0.3);
+}
+
+.custom-file-upload.file-selected .file-upload-btn {
+  background: linear-gradient(135deg, #00b894 0%, #00a085 100%);
+  border-color: #00b894;
+}
+
+.file-upload-icon {
+  font-size: 24px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.file-upload-text {
+  display: block;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.file-upload-hint {
+  display: block;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Selected File Display */
+.selected-file-display {
+  background: #e8f5e8;
+  border: 1px solid #4caf50;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.remove-file {
+  background: #f44336;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.remove-file:hover {
+  background: #d32f2f;
+  transform: scale(1.1);
+}
+
+/* Step Navigation Buttons */
+.fieldset-footer {
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  border-top: 1px solid #e9ecef;
+  margin-top: 30px;
+}
+
+.next-step,
+.previous-step {
+  background: linear-gradient(135deg, #4a86e8 0%, #3d71c7 100%);
+  color: white !important;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  box-shadow: 0 3px 12px rgba(74, 134, 232, 0.2);
+}
+
+.next-step:hover,
+.previous-step:hover {
+  background: linear-gradient(135deg, #3d71c7 0%, #2c5aa0 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(74, 134, 232, 0.3);
+}
+
+.previous-step {
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);
+  box-shadow: 0 3px 12px rgba(108, 117, 125, 0.2);
+}
+
+.previous-step:hover {
+  background: linear-gradient(135deg, #5a6268 0%, #495057 100%);
+  box-shadow: 0 5px 20px rgba(108, 117, 125, 0.3);
+}
+
+/* Classroom Selection Enhancement */
+.classroom-select-container {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid #e9ecef;
+}
+
+.selected_classroom_text {
+  background: #e3f2fd;
+  border-left: 4px solid #2196f3;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+}
+
+/* Bulk Purchase Seats Section */
+.bulk-purchase-seats-section {
+  margin: 20px 0;
+  padding: 0;
+}
+
+.bulk-purchase-notice {
+  background: linear-gradient(135deg, #fff3cd 0%, #fef7e0 100%);
+  border: 1px solid #ffc107;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(255, 193, 7, 0.15);
+}
+
+.bulk-purchase-message {
+  color: #856404;
+  font-size: 15px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.bulk-purchase-button-container {
+  margin-top: 15px;
+}
+
+/* WooCommerce form styling in bulk purchase section */
+.bulk-purchase-button-container .woocommerce {
+  margin: 0;
+}
+
+.bulk-purchase-button-container .woocommerce div.product {
+  margin: 0;
+  padding: 0;
+}
+
+.bulk-purchase-button-container .woocommerce form.cart {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.bulk-purchase-button-container .woocommerce .quantity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.bulk-purchase-button-container .woocommerce .quantity label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #856404;
+  margin: 0;
+}
+
+.bulk-purchase-button-container .woocommerce .quantity .qty {
+  width: 80px !important;
+  height: 40px !important;
+  text-align: center !important;
+  border: 2px solid #ffc107 !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  background: white !important;
+  color: #856404 !important;
+}
+
+.bulk-purchase-button-container .woocommerce .quantity .qty:focus {
+  border-color: #ff8c42 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(255, 140, 66, 0.2) !important;
+}
+
+.bulk-purchase-button-container .woocommerce button.single_add_to_cart_button {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%) !important;
+  color: white !important;
+  border: none !important;
+  padding: 12px 24px !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  box-shadow: 0 3px 12px rgba(255, 107, 53, 0.3) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.bulk-purchase-button-container .woocommerce button.single_add_to_cart_button:hover {
+  background: linear-gradient(135deg, #ff5722 0%, #ff6b35 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 5px 20px rgba(255, 107, 53, 0.4) !important;
+}
+
+.bulk-purchase-button-container .woocommerce button.single_add_to_cart_button:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.2) !important;
+}
+
+/* Responsive adjustments for bulk purchase section */
+@media (max-width: 768px) {
+  .bulk-purchase-notice {
+    padding: 15px;
+  }
+  
+  .bulk-purchase-message {
+    font-size: 14px;
+  }
+  
+  .purchase-seats-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+  
+  .bulk-purchase-button-container .woocommerce form.cart {
+    gap: 10px;
+  }
+  
+  .bulk-purchase-button-container .woocommerce .quantity {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .bulk-purchase-button-container .woocommerce .quantity .qty {
+    width: 100px !important;
+    height: 35px !important;
+  }
+  
+  .bulk-purchase-button-container .woocommerce button.single_add_to_cart_button {
+    padding: 10px 20px !important;
+    font-size: 13px !important;
+  }
+}

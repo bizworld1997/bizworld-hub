@@ -1,0 +1,156 @@
+.mentors-management-header
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    .manage-mentor {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        justify-items: center;
+        background-color: var(--bb-primary-color, #0e0f53);
+        flex-wrap: wrap;
+        #add-mentor-btn {
+            display: flex;
+            align-items: center;
+            background-color: var(--bb-primary-color, #0e0f53);
+            border-radius: 0 var(--bb-button-radius, 4px) var(--bb-button-radius, 4px) 0;
+            border: 0px;
+            gap: 15px;
+            font-family: var(--bb-font-family-base, "Montserrat", sans-serif);
+            padding: 5px 20px;
+            span { 
+                font-size: var(--bb-font-size-large, 25px);
+            }
+        }
+        #add-mentor-btn:hover {
+            background-color: var(--bb-primary-color-hover, #3e3f75);
+        }
+    }
+    .manage-mentor:hover { 
+        background-color: var(--bb-primary-color-hover, #3e3f75);
+    }
+
+}
+.manage-mentors-header {
+    display: flex;
+    gap: 50px;
+    background-color: var(--bb-primary-color, #0E0F53);
+    color: var(--bb-headings-color, white);
+    align-items: center;
+    margin: 30px 0px 0px;
+    .mentors_avatar {
+        width: 5%;
+    }
+    .mentor_name {
+        width: 15%;
+    }
+    .mentor_email {
+        width: 20%;
+    }
+    .mentor_login { 
+        width: 10%;
+    }
+    .mentor_password { 
+        width: 16%;
+    }
+    .mentor_classrroms_count{
+        width: 10%;
+    }
+    .educator_actions {
+        width: 10%;
+    }
+}
+.bzw-mentor-list {
+    margin: var(--bb-spacing-md, 20px) 0;
+    padding: var(--bb-spacing-md, 20px);
+    background: var(--bb-content-background-color, #fff);
+    border-radius: var(--bb-block-radius, 8px);
+    box-shadow: var(--bb-content-shadow, 0 1px 3px rgba(0, 0, 0, 0.1));
+    .manage-mentors-table {
+        tbody {
+            .business-list {
+                text-align: center;
+                span { 
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    background: var(--bb-content-alternate-background-color, #f5f5f5);
+                    font-size: var(--bb-font-size-medium, 1.1em);
+                }
+            }
+        }
+    }
+    /* .bzw-mentor-card { 
+        display : flex ; 
+        align-items : center ; 
+        padding : 20px; 
+        div.avatar { 
+            width: 10%;
+            margin : 0px 20px;
+        }
+        .mentor-name { 
+            width: 30%;
+        }
+        .mentor-email { 
+            width: 40%;
+        }
+        .mentor-login { 
+            width: 20%;
+        }
+        .password-toggle#password-tgl{ 
+            width: 32%;
+            display : flex;
+            .educator-password {
+                border: none;
+                background-color: transparent;
+                color: var(--bb-body-text-color, #555);
+                position: absolute;
+                transform: translate(50%, 0);
+                left: 50%;
+                i:hover {
+                    color: var(--bb-primary-color, #f91);
+                }
+            }
+        }
+        .business-list { 
+            display: flex;
+            justify-content: center;
+            align-items : center;
+            background-color: var(--bb-content-alternate-background-color, #bbb);
+            width: 100px;
+            height: 60px;
+            margin: 0 40px;
+            border-radius: 50%;
+        }
+        .mentor-actions { 
+            width: 20%;
+            display : flex;
+            justify-content : end;
+            .educator-actions-icons { 
+                display : flex; 
+                gap : 15px;
+                a span:hover {
+                    color: var(--bb-primary-color, #f91);
+                }
+            }
+        }
+    } */
+}
+
+
+.bzw-mentor-list table.manage-mentors-table {
+    thead th{
+        background-color: var(--bb-content-alternate-background-color, #f5f5f5);
+    }
+    .educator_actions {
+        text-align: center;
+    }
+}
+.bb-icon:hover {
+    color: var(--bb-primary-color, #f91) !important;
+}

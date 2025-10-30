@@ -1,0 +1,245 @@
+.my-3 {
+    margin: 15px 0;
+}
+
+.d-flex {
+    display: flex;
+    justify-content: center !important;
+}
+
+.stat-cards {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f4f6f8;
+}
+
+.stat-cards div {
+    flex: 1;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.stat-cards h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 1000 !important;
+    color: #000000 !important;
+}
+
+.stat-cards p {
+    margin: 5px 0 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+.stat-cards h1 small {
+    font-size: 1.5rem;
+    vertical-align: inherit;
+}
+
+.custom-popup {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.custom-popup-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 600px;
+}
+
+.custom-popup-close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.custom-popup-close:hover,
+.custom-popup-close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select {
+    padding: 5px;
+}
+
+button[type="submit"] {
+    padding: 10px;
+    background-color: #17a2b8;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+button#popupButton,
+button#createLibraryButton {
+    font-size: 18px;
+    border-radius: 10px;
+    background-color: #17a2b8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button#popupButton:hover,
+button#createLibraryButton:hover {
+    background-color: #138496;
+}
+
+form#filterForm {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: auto;
+    align-items: center;
+}
+
+#lib-seller-school-data-spinner {
+    margin: 0 auto;
+    justify-content: center;
+}
+
+#coupon-product-success,
+#coupon-product-error {
+    display: none;
+}
+
+.coupon-product-success h3 {
+    color: firebrick;
+}
+
+#coupon-product-success {
+    border: 1px dashed #cc4527;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.library-coupon-checkbox {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: baseline;
+}
+
+.mb-0 {
+    margin-bottom: 0;
+}
+
+.dt-search {
+    text-align: left;
+}
+
+#dt-search-0 {
+    width: 300px;
+    border-radius: 15px;
+}
+
+.dt-search label {
+    display: none;
+}
+
+/* Table Styles */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 0;
+    margin-left: 2px;
+    display: inline-block;
+    min-width: 24px;
+    text-align: center;
+    text-decoration: none !important;
+    cursor: pointer;
+    color: #333 !important;
+    border: 1px solid transparent;
+    border-radius: 2px;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background-color: #17a2b8;
+    color: white !important;
+    border: 1px solid #17a2b8;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background-color: #138496;
+    color: white !important;
+    border: 1px solid #138496;
+}
+
+.dataTables_wrapper .dataTables_length select {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 4px;
+    background: #fff;
+    margin: 0 10px;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 4px;
+    background: #fff;
+    margin: 0 10px;
+}
+
+/* Library Manager Styles */
+.library-manager-content {
+    padding: 20px;
+    background-color: #f4f6f8;
+    border-radius: 10px;
+
+}
+
+#library-manage-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#library-manage-table th,
+#library-manage-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+#library-manage-table th {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.testclass {
+    width: 100%;
+    overflow: auto;
+}

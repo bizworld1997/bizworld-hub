@@ -1,0 +1,180 @@
+/**
+ * BizWorld Admin Reports - Export Styles
+ * 
+ * Styles for the export functionality.
+ * 
+ * @package    BizWorld_Admin_Reports
+ * @subpackage BizWorld_Admin_Reports/public/css
+ */
+
+/* Export Buttons Container */
+.bizworld-export-buttons {
+    display: flex;
+    margin-left: 10px;
+}
+
+/* Export Button Styles */
+.bizworld-export-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    margin-left: 5px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #333;
+    transition: all 0.2s ease;
+}
+
+.bizworld-export-btn:hover {
+    background-color: #e9ecef;
+    border-color: #bbb;
+}
+
+.bizworld-export-btn:active {
+    background-color: #dee2e6;
+}
+
+/* PDF Export Button */
+.bizworld-export-pdf {
+    background-color: #d9edf7;
+    color: #31708f;
+    border-color: #bce8f1;
+}
+
+.bizworld-export-pdf:hover {
+    background-color: #c4e3f3;
+    border-color: #9acfea;
+}
+
+/* Button Icons */
+.bizworld-export-btn .dashicons {
+    margin-right: 5px;
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+/* Export Options Dialog */
+.bizworld-export-options-dialog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bizworld-export-options-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
+}
+
+.bizworld-export-options-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.bizworld-export-options-header h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.bizworld-export-options-close {
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.bizworld-export-options-body {
+    margin-bottom: 20px;
+}
+
+.bizworld-export-option {
+    margin-bottom: 15px;
+}
+
+.bizworld-export-option label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.bizworld-export-option input[type="text"],
+.bizworld-export-option select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.bizworld-export-option-checkbox {
+    display: flex;
+    align-items: center;
+}
+
+.bizworld-export-option-checkbox input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.bizworld-export-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.bizworld-export-footer button {
+    padding: 8px 15px;
+    background-color: #0073aa;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.bizworld-export-footer button:hover {
+    background-color: #005f8b;
+}
+
+.bizworld-export-footer .bizworld-export-cancel {
+    background-color: #f7f7f7;
+    color: #555;
+    margin-right: 10px;
+}
+
+.bizworld-export-footer .bizworld-export-cancel:hover {
+    background-color: #eaeaea;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 782px) {
+    .bizworld-export-buttons {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    
+    .bizworld-export-btn .action-text {
+        display: none;
+    }
+    
+    .bizworld-export-btn {
+        padding: 5px;
+    }
+    
+    .bizworld-export-btn .dashicons {
+        margin-right: 0;
+    }
+}

@@ -1,0 +1,662 @@
+/* Modern Checkout Design */
+
+.woocommerce-checkout form .teaching-location input[type="radio"] {
+    display: none !important;
+}
+
+.woocommerce-checkout form .teaching-location .woocommerce-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.woocommerce-checkout form .teaching-location .woocommerce-input-wrapper label {
+    cursor: pointer;
+    padding: 16px 24px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff !important;
+    font-weight: 500;
+    text-align: left;
+    position: relative;
+    transition: all 0.3s ease;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.woocommerce-checkout form .teaching-location .woocommerce-input-wrapper label::before {
+    content: "";
+    display: inline-flex;
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+    margin-right: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.woocommerce-checkout form .teaching-location .woocommerce-input-wrapper label:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: #fff;
+}
+
+.woocommerce-checkout form .teaching-location .woocommerce-input-wrapper input[type=radio]:checked + label {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: #fff;
+    color: #fff !important;
+}
+
+.woocommerce-checkout form .teaching-location .woocommerce-input-wrapper input[type=radio]:checked + label::before {
+    background-color: #fff;
+    border-color: #fff;
+    box-shadow: inset 0 0 0 3px #022e70;
+}
+
+/* Access Type Radio Buttons */
+.woocommerce-checkout form .access-type input[type="radio"] {
+    display: none !important;
+}
+
+.woocommerce-checkout form .access-type .woocommerce-input-wrapper {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.woocommerce-checkout form .access-type .woocommerce-input-wrapper label {
+    flex: 1;
+    min-width: 150px;
+    margin: 0;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 26px;
+    background: transparent;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.woocommerce-checkout form .access-type .woocommerce-input-wrapper label:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.woocommerce-checkout form .access-type .woocommerce-input-wrapper input[type="radio"]:checked + label {
+    background: #fff;
+    color: #007cba !important; /* Changed to blue color */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Ensure blue color for checked access type buttons - more specific selector */
+.woocommerce-checkout #customer_details .bizworld-custom-fields .access-type .woocommerce-input-wrapper input[type="radio"]:checked + label,
+.woocommerce-checkout #customer_details .access-type .woocommerce-input-wrapper input[type="radio"]:checked + label {
+    background: #fff !important;
+    color: #007cba !important; /* Blue color for selected button text */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+/*  My modifications  */ 
+.woocommerce-checkout #customer_details {
+    background: #022e70 !important;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.woocommerce-checkout #customer_details input,
+.woocommerce-checkout #customer_details label,
+.woocommerce-checkout #customer_details .form-row,
+.woocommerce-checkout #customer_details .woocommerce-billing-fields,
+.woocommerce-checkout #customer_details .woocommerce-shipping-fields {
+    color: #fff !important;
+}
+
+.woocommerce-checkout #customer_details input,
+.woocommerce-checkout #customer_details textarea,
+.woocommerce-checkout #customer_details select {
+    background: #011d44 !important;
+    color: #fff !important;
+    border-color: #fff !important;
+}
+
+.woocommerce-checkout #customer_details .woocommerce-billing-fields > h3 {
+    color: #fff !important;
+}
+
+.woocommerce-checkout #customer_details .woocommerce-billing-fields input,
+.woocommerce-checkout #customer_details .woocommerce-billing-fields textarea,
+.woocommerce-checkout #customer_details .woocommerce-billing-fields select {
+    background: #fff !important;
+    color: #022e70 !important;
+    border-color: #fff !important;
+}
+
+.access-type-toggle {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    background: #fff;
+    border-radius: 32px;
+    overflow: hidden;
+    margin-bottom: 23px;
+    box-sizing: border-box;
+    padding: 4px;
+    border: 2px solid #e0e0e0;
+}
+
+.access-type-toggle input[type="radio"] {
+    display: none;
+}
+
+.access-type-toggle label {
+    flex: 1 1 0;
+    margin: 0;
+    cursor: pointer;
+    font-size: 1em;           
+    font-weight: bold;
+    text-align: center;
+    color: #022e70;
+    background: transparent;
+    border: none;
+    transition: all 0.3s ease;
+    padding: 12px 20px;
+    border-radius: 28px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+}
+
+.access-type-toggle input[type="radio"]:checked + label {
+    background: #022e70; 
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(2, 46, 112, 0.3); 
+}
+
+.access-type-toggle label:hover:not(.checked) {
+    background: rgba(2, 46, 112, 0.1);
+}
+
+.shipping-fields-window {
+    background: #022e70 !important;
+    border-radius: 24px;
+    padding: 24px 20px 20px 20px;
+    margin-bottom: 24px;
+    box-sizing: border-box;
+}
+
+.shipping-fields-window label,
+.shipping-fields-window {
+    color: #fff !important;
+}
+
+.shipping-fields-window input,
+.shipping-fields-window select,
+.shipping-fields-window textarea {
+    border: none;
+    border-radius: 8px;
+    background: #03238b !important;
+    color: #fcfcfd !important;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    width: 100%;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.woocommerce-shipping-fields > h3 {
+    color: #fff !important;
+}
+
+.shipping-fields-window label {
+    color: #fff !important;
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.98em;
+}
+
+.shipping-fields-window .form-row-first,
+.shipping-fields-window .form-row-last {
+    width: 48%;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 2%;
+}
+
+.shipping-fields-window .form-row-last {
+    margin-right: 0;
+}
+
+.shipping-fields-window .form-row-wide:last-child {
+    margin-bottom: 0;
+}
+
+.access-fields-row {
+    display: flex!important;
+    gap: 16px!important;
+    margin-bottom: 16px!important;
+    flex-wrap: wrap!important;
+}
+
+.access-fields-row .form-row {
+    flex: 1 1 200px!important;
+    min-width: 200px!important;
+}
+
+.woocommerce-billing-fields .form-row,
+.shipping-fields-window .form-row {
+    margin-bottom: 18px!important;
+}
+
+.classroom-fields {
+    margin-bottom: 18px!important;
+}
+
+.classroom-fields:last-child {
+    margin-bottom: 0;
+}
+
+/* Better styling for text inputs and selects */
+.woocommerce-checkout .form-row input[type="text"],
+.woocommerce-checkout .form-row input[type="email"],
+.woocommerce-checkout .form-row input[type="password"],
+.woocommerce-checkout .form-row textarea,
+.woocommerce-checkout .form-row select {
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    padding: 12px 16px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.woocommerce-checkout .form-row input[type="text"]:focus,
+.woocommerce-checkout .form-row input[type="email"]:focus,
+.woocommerce-checkout .form-row input[type="password"]:focus,
+.woocommerce-checkout .form-row textarea:focus,
+.woocommerce-checkout .form-row select:focus {
+    border-color: #022e70;
+    box-shadow: 0 0 0 2px rgba(2, 46, 112, 0.1);
+    outline: none;
+}
+
+/* Hide organization details field by default */
+.woocommerce-checkout .organization-details-field {
+    display: none;
+}
+
+.woocommerce-checkout .organization-details-field.show {
+    display: block;
+}
+
+/* Hide school name field when classroom access is selected */
+.woocommerce-checkout .form-row.hidden {
+    display: none !important;
+}
+
+/* Hide main classroom field when using classroom manager */
+.woocommerce-checkout #billing_classroom_name_field.hidden-for-manager {
+    display: none !important;
+}
+
+/* Improved styling for the billing details section */
+.woocommerce-checkout .bizworld-custom-fields {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.woocommerce-checkout .bizworld-custom-fields .form-row {
+    margin-bottom: 20px;
+}
+
+.woocommerce-checkout .bizworld-custom-fields .form-row:last-child {
+    margin-bottom: 0;
+}
+
+/* Make sure required asterisks are visible */
+.woocommerce-checkout .required {
+    color: #ff4444;
+    font-weight: bold;
+}
+
+/* Better spacing for form rows */
+.woocommerce-checkout .form-row {
+    margin-bottom: 16px;
+}
+
+/* Style improvements for better readability */
+.woocommerce-checkout label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Custom field labels in white theme sections */
+.woocommerce-checkout #customer_details .bizworld-custom-fields label {
+    color: #fff !important;
+}
+
+.woocommerce-checkout #customer_details .bizworld-custom-fields input[type="text"],
+.woocommerce-checkout #customer_details .bizworld-custom-fields textarea,
+.woocommerce-checkout #customer_details .bizworld-custom-fields select {
+    background: #fff !important;
+    color: #022e70 !important;
+    border: 1px solid #e0e0e0 !important;
+}
+
+/* Override for radio buttons in custom fields */
+.woocommerce-checkout #customer_details .bizworld-custom-fields .access-type input[type="radio"],
+.woocommerce-checkout #customer_details .bizworld-custom-fields .teaching-location input[type="radio"] {
+    background: transparent !important;
+}
+
+/* Classroom Management Styles */
+.classroom-manager {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: none; /* Hide by default, show only when classroom access is selected */
+}
+
+.classroom-manager h4 {
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0 0 15px 0;
+    padding: 0;
+}
+
+.classroom-list {
+    margin-bottom: 15px;
+}
+
+.classroom-item {
+    position: relative;
+    margin-bottom: 15px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.classroom-item:last-child {
+    margin-bottom: 0;
+}
+
+.classroom-item:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.classroom-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.classroom-title {
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.remove-classroom-btn {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    min-width: 70px;
+}
+
+.remove-classroom-btn:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+.remove-classroom-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.classroom-fields {
+    margin-top: 12px;
+}
+
+.classroom-fields .form-row {
+    margin-bottom: 12px;
+}
+
+.classroom-fields .form-row:last-child {
+    margin-bottom: 0;
+}
+
+.classroom-fields label {
+    color: #fff !important;
+    font-weight: 500;
+    margin-bottom: 6px;
+    display: block;
+    font-size: 14px;
+}
+
+.classroom-fields input.classroom-name-input {
+    background: #fff !important;
+    color: #022e70 !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 6px;
+    padding: 10px 12px;
+    width: 100%;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.classroom-fields input.classroom-name-input:focus {
+    border-color: #fff !important;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+    outline: none;
+}
+
+.add-classroom-btn {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 200px;
+    width: 100%;
+}
+
+.add-classroom-btn:hover {
+    background: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.add-classroom-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.add-classroom-btn::before {
+    content: "+";
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .classroom-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .remove-classroom-btn {
+        align-self: flex-end;
+    }
+    
+    .add-classroom-btn {
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+}
+
+/* Animation for adding/removing classrooms */
+.classroom-item {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Better form validation styling */
+.classroom-fields input.classroom-name-input:invalid {
+    border-color: #dc3545 !important;
+}
+
+.classroom-fields input.classroom-name-input:valid {
+    border-color: #28a745 !important;
+}
+
+/* Order Summary Styling */
+.woocommerce-checkout-review-order {
+    background: #ffffff !important; /* White background */
+    border-radius: 16px !important; /* Rounded corners */
+    padding: 24px !important; /* Spacing inside the container */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important; /* Subtle shadow for depth */
+    margin-top: 20px !important;
+    font-family: 'Arial', sans-serif !important; /* Clean font */
+}
+
+.woocommerce-checkout-review-order h3 {
+    font-size: 18px !important;
+    font-weight: bold !important;
+    color: #022e70 !important; /* Dark blue for headings */
+    margin-bottom: 16px !important;
+}
+
+.woocommerce-checkout-review-order table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+}
+
+.woocommerce-checkout-review-order table th {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    background: #f8f9fa !important; /* Light gray background for headers */
+    color: #022e70 !important; /* Dark blue text */
+    padding: 12px 16px !important;
+    border-bottom: 2px solid #e0e0e0 !important; /* Separator line */
+}
+
+.woocommerce-checkout-review-order table td {
+    font-size: 14px !important;
+    color: #6c757d !important; /* Neutral gray text */
+    padding: 12px 16px !important;
+    text-align: left !important;
+}
+
+.woocommerce-checkout-review-order table tr:last-child td {
+    font-weight: bold !important;
+    color: #28a745 !important; /* Green for total amount */
+    font-size: 16px !important;
+}
+
+.woocommerce-checkout-review-order .payment-methods {
+    margin-top: 20px !important;
+    background: #f8f9fa !important; /* Light gray background */
+    border-radius: 12px !important;
+    padding: 16px !important;
+}
+
+.woocommerce-checkout-review-order .payment-methods label {
+    font-size: 14px !important;
+    color: #022e70 !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+}
+
+.woocommerce-checkout-review-order .payment-methods input[type="radio"] {
+    margin-right: 10px !important;
+}
+
+.woocommerce-checkout-review-order .privacy-policy {
+    margin-top: 20px !important;
+    font-size: 12px !important;
+    color: #6c757d !important; /* Gray text for privacy policy */
+}
+
+.woocommerce-checkout-review-order .privacy-policy a {
+    color: #007bff !important; /* Blue for links */
+    text-decoration: underline !important;
+}
+
+.woocommerce-checkout-review-order .place-order {
+    margin-top: 20px !important;
+    text-align: center !important;
+}
+
+.woocommerce-checkout-review-order .place-order button {
+    background: #ff9800 !important; /* Orange button */
+    color: #fff !important; /* White text */
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+}
+
+.woocommerce-checkout-review-order .place-order button:hover {
+    background: #e68a00 !important; /* Darker orange on hover */
+}

@@ -1,0 +1,1476 @@
+# Copyright (C) 2022 WisdmLabs
+# This file is distributed under the same license as the LearnDash Ratings, Reviews, and Feedback plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: LearnDash Ratings, Reviews, and Feedback 2.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bzw-course-review\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2022-03-23T16:30:34+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.5.0\n"
+"X-Domain: bzw_ld_course_review\n"
+
+#. Plugin Name of the plugin
+msgid "LearnDash Ratings, Reviews, and Feedback"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://wisdmlabs.com/"
+msgstr ""
+
+#. Description of the plugin
+msgid "This plugin provides a feature to rate, review and feedback on course."
+msgstr ""
+
+#. Author of the plugin
+msgid "WisdmLabs"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://wisdmlabs.com"
+msgstr ""
+
+#: admin/admin.php:30
+msgid "View Ratings, Reviews & Feedback documentation"
+msgstr ""
+
+#: admin/admin.php:30
+msgid "Docs"
+msgstr ""
+
+#: admin/admin.php:31
+msgid "Visit customer support"
+msgstr ""
+
+#: admin/admin.php:31
+msgid "Plugin support"
+msgstr ""
+
+#: admin/admin.php:32
+msgid "Visit Changelog"
+msgstr ""
+
+#: admin/admin.php:32
+msgid "Changelog"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:170
+#: admin/class-course-review-cpt.php:239
+msgid "--- Select %s ---"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:238
+#: admin/class-course-review-cpt.php:363
+msgid "(Course Deleted/Removed)"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:241
+#: admin/class-course-review-cpt.php:370
+msgid "Not Assigned"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:265
+#: admin/class-course-review-cpt.php:415
+msgid "Select"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:285
+#: admin/class-course-review-cpt.php:902
+msgid "General"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:290
+#: admin/class-course-review-cpt.php:907
+msgid "Email template"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:295
+#: admin/class-course-review-cpt.php:922
+msgid "Other Extensions"
+msgstr ""
+
+#. translators: %s: Course Title
+#: admin/class-course-feedback-cpt.php:338
+msgid "User Feedback (%s)"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:341
+msgid "Feedback details"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:350
+msgid "Feedback Message"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:356
+#: admin/class-course-review-cpt.php:496
+msgid "Uploaded Images"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:454
+#: admin/class-course-feedback-cpt.php:479
+msgid " Feedback"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:455
+msgid " Feedback of LD Courses"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:478
+msgid " feedback"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:481
+msgid "All %s Feedback"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:483
+msgid "Add New %s Feedback"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:485
+msgid "Edit %s Feedback"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:487
+msgid "New %s Feedback"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:489
+msgid "View %s Feedback"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:491
+msgid "Search %s Feedback"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:492
+msgid "No Feedback Found"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:493
+msgid "No Feedback Found in Trash"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-feedback-cpt.php:504
+msgid "%s Feedback"
+msgstr ""
+
+#: admin/class-course-feedback-cpt.php:506
+#: admin/class-course-review-cpt.php:732
+msgid "Settings"
+msgstr ""
+
+#: admin/class-course-metabox.php:107
+msgid "Course Feedback"
+msgstr ""
+
+#: admin/class-course-metabox.php:122
+#: admin/class-course-metabox.php:331
+msgid "Use Global Setting"
+msgstr ""
+
+#: admin/class-course-metabox.php:123
+#: admin/templates/feedback-general-setting.php:10
+#: admin/templates/review-general-setting.php:10
+msgid "Yes"
+msgstr ""
+
+#: admin/class-course-metabox.php:124
+#: admin/templates/feedback-general-setting.php:9
+#: admin/templates/review-general-setting.php:9
+msgid "No"
+msgstr ""
+
+#: admin/class-course-metabox.php:128
+msgid "View all feedbacks"
+msgstr ""
+
+#: admin/class-course-metabox.php:132
+msgid "Do you want to use feedback form ?"
+msgstr ""
+
+#: admin/class-course-metabox.php:149
+msgid "Global setting"
+msgstr ""
+
+#: admin/class-course-metabox.php:218
+msgid "Course Rating"
+msgstr ""
+
+#: admin/class-course-metabox.php:243
+msgid "Average rating :-"
+msgstr ""
+
+#: admin/class-course-metabox.php:243
+msgid " out of "
+msgstr ""
+
+#: admin/class-course-metabox.php:253
+msgid "completion"
+msgstr ""
+
+#: admin/class-course-metabox.php:254
+msgid "Enrollment"
+msgstr ""
+
+#: admin/class-course-metabox.php:261
+msgid "Allow rating and review after"
+msgstr ""
+
+#: admin/class-course-metabox.php:291
+msgid "All reviews"
+msgstr ""
+
+#: admin/class-course-metabox.php:305
+msgid "Course Review"
+msgstr ""
+
+#: admin/class-course-metabox.php:329
+msgid "Enable course rating and review"
+msgstr ""
+
+#: admin/class-course-metabox.php:332
+msgid "Enabled"
+msgstr ""
+
+#: admin/class-course-metabox.php:333
+msgid "Disabled"
+msgstr ""
+
+#: admin/class-course-metabox.php:353
+msgid "Show Course Reviews"
+msgstr ""
+
+#: admin/class-course-metabox.php:355
+msgid "After Content"
+msgstr ""
+
+#: admin/class-course-metabox.php:356
+msgid "Before Content"
+msgstr ""
+
+#. translators: %s : Shortcode
+#: admin/class-course-metabox.php:361
+msgid "Custom Location (use shortcode %s)"
+msgstr ""
+
+#: admin/class-course-metabox.php:366
+msgid "Copy Shortcode"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:366
+msgid "(Not Published)"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:404
+#: admin/class-course-review-cpt.php:429
+msgid "Rating"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:405
+msgid "Excerpt"
+msgstr ""
+
+#. translators: %s: Course Title
+#: admin/class-course-review-cpt.php:477
+msgid "User Review (Title: %s)"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:479
+msgid "Review details"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:515
+msgid "Uploaded Videos"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:580
+msgid "Rejection reason"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:660
+msgid "Review"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:661
+msgid " Review of LD "
+msgstr ""
+
+#: admin/class-course-review-cpt.php:683
+msgid " review"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:684
+msgid " Review"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-review-cpt.php:686
+msgid "All %s Reviews"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-review-cpt.php:688
+msgid "Add New %s Review"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-review-cpt.php:690
+msgid "Edit %s Review"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-review-cpt.php:692
+msgid "New %s Review"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-review-cpt.php:694
+msgid "View %s Review"
+msgstr ""
+
+#. translators: %s : Course Label
+#: admin/class-course-review-cpt.php:696
+msgid "Search %s Reviews"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:697
+#: public/templates/all-reviews-section-cum-listing.php:101
+msgid "No Reviews Found"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:698
+msgid "No Reviews Found in Trash"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:705
+msgid "Rejected"
+msgstr ""
+
+#. translators: %s : Reject Review Post Status
+#: admin/class-course-review-cpt.php:707
+msgid "Rejected (%s)"
+msgid_plural "Rejected (%s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s : Course Label
+#: admin/class-course-review-cpt.php:721
+msgid "%s Reviews"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:754
+#: public/class-feedback-handler.php:99
+msgid "Please wait"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:755
+#: public/class-feedback-handler.php:100
+msgid "Failed from timeout"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:816
+msgid "Minimum number of reviews setting must be positive or zero"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:835
+#: admin/class-course-review-cpt.php:846
+#: admin/class-course-review-cpt.php:870
+msgid "Template updated"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:912
+msgid "Review Prompt Email Settings"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:917
+msgid "Review Reminder Email Settings"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:927
+msgid "Export Reviews"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:958
+msgid "Approve"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:959
+msgid "Reject"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:1053
+msgid "Reason for rejection"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:1058
+msgid "Provide your reason for rejection here"
+msgstr ""
+
+#: admin/class-course-review-cpt.php:1060
+#: public/class-survey-shortcode.php:149
+msgid "Submit"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:82
+msgid "Add New Question"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:83
+msgid "Edit Question"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:84
+msgid "New Question"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:85
+msgid "All Questions"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:86
+msgid "View Question"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:87
+#: admin/class-rrf-survey-cpt.php:430
+#: admin/class-rrf-survey-cpt.php:431
+msgid "Search Questions"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:88
+msgid "No questions found"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:89
+msgid "No questions found in the Trash"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:90
+#: admin/class-rrf-question-cpt.php:95
+#: admin/class-rrf-question-cpt.php:96
+#: admin/class-rrf-survey-cpt.php:84
+#: admin/class-rrf-survey-cpt.php:85
+msgid "Survey Questions"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:114
+msgid "Question Options"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:147
+msgid "Add Your Option"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:150
+msgid "Delete Option"
+msgstr ""
+
+#: admin/class-rrf-question-cpt.php:159
+msgid "Add New Option"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:91
+#: admin/class-rrf-survey-cpt.php:92
+msgid "User Responses"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:111
+msgid "Number of Users"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:112
+msgid "User Name"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:113
+msgid "Date"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:114
+msgid "Question"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:115
+msgid "User Response"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:116
+msgid "Options"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:117
+msgid "Total Users"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:118
+msgid "Please select a course"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:138
+msgid "Survey Results"
+msgstr ""
+
+#. translators: %s: Course Label
+#: admin/class-rrf-survey-cpt.php:150
+msgid "Select %s"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:161
+msgid "From"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:165
+msgid "To"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:169
+msgid "Get Report"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:183
+msgid "Survey : "
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:189
+#: admin/class-rrf-survey-cpt.php:480
+msgid "Previous"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:191
+#: admin/class-rrf-survey-cpt.php:484
+#: public/class-survey-shortcode.php:152
+msgid "Next"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:196
+msgid "Summarized Report"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:199
+msgid "Detailed Report"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:276
+msgid "Add New Survey"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:277
+msgid "Edit Survey"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:278
+msgid "New Survey"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:279
+msgid "All Surveys"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:280
+msgid "View Survey"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:281
+msgid "Search Surveys"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:282
+msgid "No surveys found"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:283
+msgid "No surveys found in the Trash"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:289
+msgid "Course Survey"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:290
+msgid "Course Surveys"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:309
+msgid "Add Question"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:310
+msgid "Survey Courses"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:335
+#: admin/templates/import-export.php:14
+msgid "Select Courses"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:436
+msgid "Unassigned Questions"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:459
+msgid "Assigned Questions"
+msgstr ""
+
+#: admin/class-rrf-survey-cpt.php:487
+msgid "Create New Question"
+msgstr ""
+
+#: admin/dual-list-selector/dual-list/dual-list-template.php:46
+msgid "Course Reviews Enabled"
+msgstr ""
+
+#: admin/dual-list-selector/dual-list/dual-list-template.php:58
+msgid "Course Reviews Disabled"
+msgstr ""
+
+#: admin/dual-list-selector/dual-list/dual-list.php:34
+msgid "Recently Enabled"
+msgstr ""
+
+#: admin/dual-list-selector/dual-list/dual-list.php:35
+msgid "Recently Disabled"
+msgstr ""
+
+#: admin/dual-list-selector/dual-list/dual-list.php:44
+msgid "Loading..."
+msgstr ""
+
+#: admin/dual-list-selector/dual-list/dual-list.php:45
+msgid "Course not found"
+msgstr ""
+
+#: admin/dual-list-selector/dual-list/dual-list.php:46
+msgid "Error in loading courses."
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:26
+#: admin/templates/review-email-setting.php:26
+#: admin/templates/review-prompt-email-setting.php:40
+#: admin/templates/review-reminder-email-setting.php:177
+msgid "Subject"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:29
+msgid "This subject will be used while sending email to author."
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:35
+#: admin/templates/review-email-setting.php:35
+#: admin/templates/review-prompt-email-setting.php:48
+#: admin/templates/review-reminder-email-setting.php:185
+msgid "Body"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:53
+#: admin/templates/review-email-setting.php:53
+#: admin/templates/review-prompt-email-setting.php:66
+#: admin/templates/review-reminder-email-setting.php:203
+msgid "Available shortcodes"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:58
+#: admin/templates/review-email-setting.php:58
+#: admin/templates/review-prompt-email-setting.php:71
+#: admin/templates/review-reminder-email-setting.php:208
+msgid "User shortcodes"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:62
+#: admin/templates/review-email-setting.php:62
+#: admin/templates/review-prompt-email-setting.php:75
+#: admin/templates/review-reminder-email-setting.php:212
+msgid "User first name"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:63
+#: admin/templates/review-email-setting.php:63
+#: admin/templates/review-prompt-email-setting.php:76
+#: admin/templates/review-reminder-email-setting.php:213
+msgid "User last name"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:64
+#: admin/templates/review-email-setting.php:64
+#: admin/templates/review-prompt-email-setting.php:77
+#: admin/templates/review-reminder-email-setting.php:214
+msgid "User display name"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:65
+#: admin/templates/review-email-setting.php:65
+#: admin/templates/review-prompt-email-setting.php:78
+#: admin/templates/review-reminder-email-setting.php:215
+msgid "User email ID"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:66
+#: admin/templates/review-email-setting.php:66
+#: admin/templates/review-prompt-email-setting.php:79
+#: admin/templates/review-reminder-email-setting.php:216
+msgid "User ID"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:72
+#: admin/templates/review-email-setting.php:72
+#: admin/templates/review-prompt-email-setting.php:85
+#: admin/templates/review-reminder-email-setting.php:222
+msgid "Author shortcodes"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:76
+#: admin/templates/review-email-setting.php:76
+#: admin/templates/review-prompt-email-setting.php:89
+#: admin/templates/review-reminder-email-setting.php:226
+msgid "Author first name"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:77
+#: admin/templates/review-email-setting.php:77
+#: admin/templates/review-prompt-email-setting.php:90
+#: admin/templates/review-reminder-email-setting.php:227
+msgid "Author last name"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:78
+#: admin/templates/review-email-setting.php:78
+#: admin/templates/review-prompt-email-setting.php:91
+#: admin/templates/review-reminder-email-setting.php:228
+msgid "Author display name"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:79
+#: admin/templates/review-email-setting.php:79
+#: admin/templates/review-prompt-email-setting.php:92
+#: admin/templates/review-reminder-email-setting.php:229
+msgid "Author email ID"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:80
+#: admin/templates/review-email-setting.php:80
+#: admin/templates/review-prompt-email-setting.php:93
+#: admin/templates/review-reminder-email-setting.php:230
+msgid "Author ID"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:89
+#: admin/templates/review-email-setting.php:89
+#: admin/templates/review-prompt-email-setting.php:102
+#: admin/templates/review-reminder-email-setting.php:239
+msgid "Course shortcodes"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:93
+#: admin/templates/review-email-setting.php:93
+#: admin/templates/review-prompt-email-setting.php:106
+#: admin/templates/review-reminder-email-setting.php:243
+msgid "Course title"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:94
+#: admin/templates/review-email-setting.php:94
+msgid "Course link"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:95
+#: admin/templates/review-email-setting.php:95
+#: admin/templates/review-prompt-email-setting.php:108
+#: admin/templates/review-reminder-email-setting.php:245
+msgid "Course ID"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:101
+msgid "Feedback shortcodes"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:105
+msgid "Feedback of the user"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:106
+msgid "Feedback link"
+msgstr ""
+
+#: admin/templates/feedback-email-setting.php:107
+msgid "Feedback ID"
+msgstr ""
+
+#: admin/templates/feedback-general-setting.php:14
+#: public/class-feedback-handler.php:72
+#: public/class-feedback-handler.php:74
+#: public/templates/popup-feedback-form.php:25
+msgid "Provide your feedback"
+msgstr ""
+
+#: admin/templates/feedback-general-setting.php:30
+msgid "Feedback on all courses"
+msgstr ""
+
+#: admin/templates/feedback-general-setting.php:37
+msgid "Allow users to give feedback after course completion."
+msgstr ""
+
+#: admin/templates/feedback-general-setting.php:42
+msgid "Feedback notification"
+msgstr ""
+
+#: admin/templates/feedback-general-setting.php:49
+msgid "To send email notification to the author after feedback submission."
+msgstr ""
+
+#: admin/templates/feedback-general-setting.php:55
+msgid "Feedback button text"
+msgstr ""
+
+#: admin/templates/feedback-general-setting.php:58
+msgid "This text will be used on feedback button."
+msgstr ""
+
+#: admin/templates/import-export.php:31
+msgid "Select courses for course specific reviews."
+msgstr ""
+
+#: admin/templates/review-email-setting.php:29
+#: admin/templates/review-prompt-email-setting.php:43
+#: admin/templates/review-reminder-email-setting.php:180
+msgid "This subject will be used while sending email to the author."
+msgstr ""
+
+#: admin/templates/review-email-setting.php:101
+msgid "Review shortcodes"
+msgstr ""
+
+#: admin/templates/review-email-setting.php:105
+msgid "Headline of the Review"
+msgstr ""
+
+#: admin/templates/review-email-setting.php:106
+msgid "Review of the user"
+msgstr ""
+
+#: admin/templates/review-email-setting.php:107
+msgid "Review link"
+msgstr ""
+
+#: admin/templates/review-email-setting.php:108
+msgid "Review ID"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:35
+msgid "Allow comment on reviews"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:42
+msgid "Allow users to give comments on the reviews."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:46
+msgid "Global Course Review Switch"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:49
+msgid "Globally toggle the course review setting using the above control."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:54
+msgid "Admin approval required on reviews"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:61
+msgid "Is admin approval required on reviews to be published."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:65
+msgid "Allow media upload on reviews"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:72
+msgid "Can users attach media files to their reviews?."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:76
+msgid "Color for filled stars"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:79
+msgid "Color of the filled stars."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:83
+msgid "Minimum number of reviews"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:86
+msgid "Minimum number of reviews before showing star rating on a course."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:90
+msgid "Review notification"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:97
+msgid "To send email notification to the author after review submission."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:102
+msgid "Review default reject subject"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:105
+msgid "The default subject set here will be sent to the author when a course review is rejected."
+msgstr ""
+
+#: admin/templates/review-general-setting.php:110
+msgid "Review default reject message"
+msgstr ""
+
+#: admin/templates/review-general-setting.php:113
+msgid "The default message set here will be displayed when a course review is rejected."
+msgstr ""
+
+#: admin/templates/review-prompt-email-setting.php:28
+msgid "Enable Review Prompt emails"
+msgstr ""
+
+#: admin/templates/review-prompt-email-setting.php:35
+msgid "Send Review Prompt email to students when they are eligible to submit the review"
+msgstr ""
+
+#: admin/templates/review-prompt-email-setting.php:107
+#: admin/templates/review-reminder-email-setting.php:244
+msgid "Course URL"
+msgstr ""
+
+#: admin/templates/review-prompt-email-setting.php:109
+#: admin/templates/review-reminder-email-setting.php:246
+msgid "Course Page Link"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:102
+msgid "Enable Review Reminder emails"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:109
+msgid "Send Review Reminder email to students when they are eligible to submit the review"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:114
+msgid "Review Reminder email type"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:117
+msgid "Select Reminder Type"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:125
+msgid "How many days post course completion"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:128
+msgid "Email will be sent x days after course completion."
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:133
+msgid "Periodic Frequency"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:136
+msgid "Select Email Frequency"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:145
+msgid "Day of week"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:148
+msgid "Select Day of week"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:161
+msgid "Select date of month."
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:164
+msgid "Email will be sent on which date of the month."
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:169
+msgid "Number of reminder emails to be sent"
+msgstr ""
+
+#: admin/templates/review-reminder-email-setting.php:172
+msgid "x reminder emails will be sent. 0 for no limit."
+msgstr ""
+
+#: includes/constants.php:116
+msgid "plugin is not active. In order to make"
+msgstr ""
+
+#: includes/constants.php:116
+msgid "'LearnDash Ratings, Reviews, and Feedback'"
+msgstr ""
+
+#: includes/constants.php:116
+msgid "plugin work, you need to install and activate"
+msgstr ""
+
+#: includes/constants.php:116
+msgid "first"
+msgstr ""
+
+#: includes/functions.php:282
+msgid "One person found this helpful. "
+msgstr ""
+
+#. translators: %d: Number of People.
+#: includes/functions.php:285
+msgid "%d people found this helpful."
+msgstr ""
+
+#: includes/functions.php:504
+msgid "Course"
+msgstr ""
+
+#: includes/functions.php:509
+msgid "Courses"
+msgstr ""
+
+#. translators: %s : human-readable time difference
+#: includes/functions.php:751
+#: public/templates/single-review.php:37
+msgctxt "%s = human-readable time difference"
+msgid "Posted %s ago"
+msgstr ""
+
+#: public/class-feedback-handler.php:102
+msgid "Should not exceed "
+msgstr ""
+
+#: public/class-feedback-handler.php:102
+msgid " characters."
+msgstr ""
+
+#. translators: %s : Name of the template file.
+#: public/class-feedback-handler.php:132
+#: public/class-review-submission.php:170
+msgid "Template file %s doesn't exist in any of the given locations."
+msgstr ""
+
+#: public/class-feedback-handler.php:152
+#: public/class-feedback-handler.php:162
+#: public/class-feedback-handler.php:251
+msgid "Something went wrong!"
+msgstr ""
+
+#: public/class-feedback-handler.php:168
+msgid "Please provide feedback"
+msgstr ""
+
+#: public/class-feedback-handler.php:177
+msgid "Sorry! You have already submitted the feedback form for this course."
+msgstr ""
+
+#: public/class-feedback-handler.php:216
+#: public/class-review-submission.php:241
+msgid "Upload Failed. Please try again later."
+msgstr ""
+
+#: public/class-feedback-handler.php:225
+msgid "Invalid File type. Please upload jpeg/png images only."
+msgstr ""
+
+#: public/class-feedback-handler.php:245
+msgid "Thank you for your feedback!"
+msgstr ""
+
+#: public/class-feedback-handler.php:295
+msgid "feedback"
+msgstr ""
+
+#: public/class-ratings-star-display.php:54
+msgid "Invalid attributes"
+msgstr ""
+
+#: public/class-review-submission.php:124
+#: public/class-reviews-section.php:189
+#: public/templates/reviews-section.php:43
+msgid "Your Rating"
+msgstr ""
+
+#: public/class-review-submission.php:125
+#: public/class-reviews-section.php:190
+msgid "Edit rating"
+msgstr ""
+
+#. translators: %s : Max Upload File size
+#: public/class-review-submission.php:129
+msgid "This file exceeds the maximum upload size (%s) for this site"
+msgstr ""
+
+#: public/class-review-submission.php:217
+#: public/class-review-submission.php:320
+#: public/class-review-submission.php:355
+#: public/class-review-submission.php:423
+msgid "Unauthorized request. Failed to verify nonce."
+msgstr ""
+
+#: public/class-review-submission.php:247
+msgid "Invalid File type. Allowed file extensions for images/videos are .jpg, .jpeg, .png, .gif, .ico, .mp4, .m4v, .mov, .wmv, .avi, .mpg, .ogv, .3gp & .3gp2"
+msgstr ""
+
+#: public/class-review-submission.php:323
+#: public/class-review-submission.php:358
+msgid "Something went wrong. Could not find the target course for this review."
+msgstr ""
+
+#: public/class-review-submission.php:326
+msgid "You have not met the qualification criteria for rating this course."
+msgstr ""
+
+#: public/class-review-submission.php:329
+msgid "Review Headline is a required field. Please go back to the previous step and add a headline for this review."
+msgstr ""
+
+#: public/class-review-submission.php:332
+msgid "Review Description is a required field. Please go back to the previous step and add a description for this review."
+msgstr ""
+
+#. translators: %d : Review Headline max length.
+#: public/class-review-submission.php:336
+msgid "Review Headline cannot be greater than %d."
+msgstr ""
+
+#. translators: %d : Review description max length.
+#: public/class-review-submission.php:340
+msgid "Review Details cannot be greater than %d."
+msgstr ""
+
+#: public/class-review-submission.php:343
+msgid "You cannot rate 0 stars. Please go back to the previous step and select a minimum of 1 star rating."
+msgstr ""
+
+#: public/class-review-submission.php:361
+msgid "You do not have qualification criteria for deleting this review."
+msgstr ""
+
+#: public/class-review-submission.php:365
+msgid "No Review Found."
+msgstr ""
+
+#: public/class-review-submission.php:385
+msgid "Failed to delete this review. Please try again later."
+msgstr ""
+
+#: public/class-review-submission.php:411
+msgid "Failed to delete some/all attachments related to this review. Please try again later."
+msgstr ""
+
+#: public/class-review-submission.php:427
+msgid "Failed to delete media. Please try again later."
+msgstr ""
+
+#: public/class-review-submission.php:483
+msgid "review"
+msgstr ""
+
+#: public/class-reviews-section.php:383
+#: public/class-reviews-section.php:440
+msgid "Thank you for your feedback"
+msgstr ""
+
+#: public/class-reviews-section.php:458
+msgid "Invalid invocation(data missing)"
+msgstr ""
+
+#: public/class-reviews-section.php:462
+msgid "Invalid Nonce"
+msgstr ""
+
+#: public/class-reviews-section.php:500
+#: public/templates/reviews-listing.php:55
+msgid "No Reviews Found!"
+msgstr ""
+
+#: public/class-survey-shortcode.php:146
+msgid "Prev"
+msgstr ""
+
+#: public/class-survey-shortcode.php:164
+msgid "Thank you for taking the time to complete this survey"
+msgstr ""
+
+#: public/class-survey-shortcode.php:268
+msgid "Submit Survey"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:62
+msgid "All Courses"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:69
+msgid "Filter by Course"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:73
+#: public/templates/reviews-section.php:127
+msgid "Most Recent"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:74
+#: public/templates/reviews-section.php:128
+msgid "Top Ratings"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:78
+#: public/templates/reviews-section.php:132
+msgid "Sort by"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:82
+#: public/templates/reviews-section.php:136
+msgid "All Stars"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:83
+#: public/templates/reviews-section.php:137
+msgid "5 star only"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:84
+#: public/templates/reviews-section.php:138
+msgid "4 star only"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:85
+#: public/templates/reviews-section.php:139
+msgid "3 star only"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:86
+#: public/templates/reviews-section.php:140
+msgid "2 star only"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:87
+#: public/templates/reviews-section.php:141
+msgid "1 star only"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:91
+#: public/templates/reviews-section.php:145
+msgid "Filter by"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:144
+msgid "<< Previous Page"
+msgstr ""
+
+#: public/templates/all-reviews-section-cum-listing.php:145
+msgid "Next Page >>"
+msgstr ""
+
+#: public/templates/delete-confirmation.php:19
+msgid "Delete Your Review?"
+msgstr ""
+
+#: public/templates/delete-confirmation.php:22
+msgid "Are you sure you want to delete your review?"
+msgstr ""
+
+#: public/templates/delete-confirmation.php:25
+msgid "Cancel"
+msgstr ""
+
+#: public/templates/delete-confirmation.php:26
+msgid "Yes, Delete My Review"
+msgstr ""
+
+#: public/templates/invalid-template.php:10
+msgid "Something seems to be wrong!!! Please try again later."
+msgstr ""
+
+#. translators: %s : Course Title.
+#: public/templates/popup-feedback-form.php:19
+msgid "Your feedback on %s"
+msgstr ""
+
+#: public/templates/popup-feedback-form.php:28
+#: public/templates/review-details.php:54
+msgid "remaining character(s)"
+msgstr ""
+
+#: public/templates/popup-feedback-form.php:35
+msgid "Send Feedback"
+msgstr ""
+
+#: public/templates/popup-feedback-form.php:38
+msgid "*This feedback will be privately emailed to the author."
+msgstr ""
+
+#: public/templates/popup-feedback-form.php:43
+msgid "click here"
+msgstr ""
+
+#. translators: %1$s : Course Label Title %2$s: Review Link
+#: public/templates/popup-feedback-form.php:45
+msgid "If you want to review/rate the %1$s please %2$s"
+msgstr ""
+
+#: public/templates/rating-preview.php:34
+msgid "Your Review"
+msgstr ""
+
+#: public/templates/rating-preview.php:43
+msgid "Delete"
+msgstr ""
+
+#: public/templates/rating-preview.php:44
+msgid "Edit Review"
+msgstr ""
+
+#: public/templates/rating-submission.php:21
+#: public/templates/review-details.php:21
+msgid "Awful, not what I expected at all"
+msgstr ""
+
+#: public/templates/rating-submission.php:22
+#: public/templates/review-details.php:22
+msgid "Poor, pretty disappointed"
+msgstr ""
+
+#: public/templates/rating-submission.php:23
+#: public/templates/review-details.php:23
+msgid "Average, could be better"
+msgstr ""
+
+#: public/templates/rating-submission.php:24
+#: public/templates/review-details.php:24
+msgid "Good, what I expected"
+msgstr ""
+
+#: public/templates/rating-submission.php:25
+#: public/templates/review-details.php:25
+msgid "Amazing, above expectations!"
+msgstr ""
+
+#: public/templates/rating-submission.php:30
+msgid "How would you rate this course?"
+msgstr ""
+
+#: public/templates/rating-submission.php:35
+#: public/templates/review-details.php:108
+msgid "Save & Continue"
+msgstr ""
+
+#: public/templates/review-completion.php:27
+msgid "Thanks for submitting the review!"
+msgstr ""
+
+#: public/templates/review-completion.php:32
+msgid "We will make it public once it has been approved."
+msgstr ""
+
+#: public/templates/review-completion.php:44
+#: public/templates/review-details.php:107
+msgid "Back"
+msgstr ""
+
+#: public/templates/review-completion.php:45
+msgid "Save & Exit"
+msgstr ""
+
+#: public/templates/review-details.php:42
+msgid "Why did you leave this rating?"
+msgstr ""
+
+#: public/templates/review-details.php:46
+msgid "Add a headline*"
+msgstr ""
+
+#: public/templates/review-details.php:47
+msgid "What's most important to know?"
+msgstr ""
+
+#: public/templates/review-details.php:50
+msgid "Write your review*"
+msgstr ""
+
+#: public/templates/review-details.php:51
+msgid "What did you like or dislike? What were your expectations?"
+msgstr ""
+
+#: public/templates/review-details.php:59
+msgid "Add a photo or video"
+msgstr ""
+
+#: public/templates/review-details.php:60
+msgid "People find images and videos more helpful than text alone."
+msgstr ""
+
+#: public/templates/reviews-listing.php:61
+msgid "Show more reviews"
+msgstr ""
+
+#: public/templates/reviews-section.php:22
+msgid "What's your experience? We'd love to know!"
+msgstr ""
+
+#: public/templates/reviews-section.php:33
+msgid "Write a Review"
+msgstr ""
+
+#: public/templates/reviews-section.php:37
+msgid "Edit your Review"
+msgstr ""
+
+#: public/templates/reviews-section.php:41
+msgid "Currently we are processing your review."
+msgstr ""
+
+#: public/templates/reviews-section.php:51
+msgid "Ratings and Reviews"
+msgstr ""
+
+#: public/templates/reviews-section.php:64
+msgid "Avg. Rating"
+msgstr ""
+
+#. translators: %d : Total Number of Reviews.
+#: public/templates/reviews-section.php:70
+msgid "<span class=\"reviews-total\">%d</span> Ratings"
+msgstr ""
+
+#: public/templates/reviews-section.php:102
+#: public/templates/reviews-section.php:168
+msgid "Login to Review"
+msgstr ""
+
+#: public/templates/single-review.php:75
+msgid "Preview Image"
+msgstr ""
+
+#: public/templates/single-review.php:85
+msgid "Helpful?"
+msgstr ""
+
+#. translators: %d : Comment replies count.
+#: public/templates/single-review.php:158
+msgid "View %d more replies"
+msgstr ""
+
+#: public/templates/single-review.php:159
+msgid "Show less replies"
+msgstr ""

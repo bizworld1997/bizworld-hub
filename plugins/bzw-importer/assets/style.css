@@ -1,0 +1,100 @@
+.bzw_importer .main_bar {
+    float: left;
+    width: 80%;
+}
+
+/* settings */
+#bzw_importer_roles_wrapper label.roles {
+    margin-right: 5px;
+}
+
+input[type=checkbox].bzw_importer-checkbox {
+    margin-left: 2px;
+}
+
+/* dataTables */
+.dataTables_wrapper .dataTables_length select {
+    font-size: 13px;
+    background: none;
+    line-height: 1;
+    min-height: 13px;
+}
+
+/* exporter */
+#bzw_importer_export_results {
+    display: none;
+    background-color: #dcdcde;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+#bzw_importer_export_results ul {
+    list-style: disc;
+}
+
+#bzw_importer_exporter .user-exporter-progress-wrapper {
+    padding: 5px;
+    background-color: white;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#bzw_importer_exporter .user-exporter-progress {
+    width: 100%;
+    height: 42px;
+    border: 0;
+    border-radius: 9px;
+}
+
+.user-exporter-progress::-webkit-progress-bar {
+    background-color: #f3f3f3;
+    border-radius: 9px;
+}
+
+.user-exporter-progress::-webkit-progress-value {
+    background: #2271b1;
+    border-radius: 9px;
+}
+
+.user-exporter-progress::-moz-progress-bar {
+    background: #2271b1;
+    border-radius: 9px;
+}
+
+.user-exporter-progress .progress-value {
+    padding: 0px 5px;
+    line-height: 20px;
+    margin-left: 5px;
+    font-size: .8em;
+    color: #555;
+    height: 18px;
+    float: right;
+}
+
+#bzw_importer_exporter.user-exporter__exporting table,
+#bzw_importer_exporter .user-exporter-progress-wrapper {
+    display: none;
+}
+
+#bzw_importer_exporter.user-exporter__exporting .user-exporter-progress-wrapper {
+    display: block;
+}
+
+table.csv-sample {
+    width: 70%;
+}
+
+table.form-table.csv-sample td,
+tr#bzw-csv-example td {
+    padding: 0;
+}
+
+table.csv-result td {
+    text-align: center;
+    padding: 3px 10px !important;
+}
+
+.classes-results {
+    padding-bottom: 15px !important;
+}

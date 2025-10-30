@@ -1,0 +1,1679 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: LearnDash Course Management System\n"
+"POT-Creation-Date: 2022-12-02 15:11+0500\n"
+"PO-Revision-Date: 2023-10-16 19:17+0000\n"
+"Last-Translator: beheer\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: ;__;_e;_x;esc_html_x;_n;_x;esc_html_e;esc_html__;"
+"esc_attr_x;esc_attr_e;esc_attr__;_ex;_nx\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: ..\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Loco-Version: 2.6.4; wp-6.2"
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1286
+#, php-format
+msgctxt " number of essays, possible points "
+msgid "%s Audio(s)/Essay(s) Pending (Possible Point(s): %s)"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1270
+#, php-format
+msgctxt " points earned, points total, points percentage"
+msgid "Earned Point(s): %s of %s, (%s)"
+msgstr ""
+
+#: learndash-advanced-quiz.php:326
+msgid ""
+"\"Different points for every answer\" is not possible at \"Free\" choice"
+msgstr ""
+
+#: includes/settings/templates/general.php:152
+msgid "\"Resume\" button on unfinished quizzes only"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1757
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1765
+#, php-format
+msgid "%s point(s)"
+msgstr ""
+
+#: learndash-advanced-quiz.php:333
+msgid "(optional)"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:282
+msgid "(view)"
+msgstr ""
+
+#. placeholder points.
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1152
+#, fuzzy
+msgid "- %dpt"
+msgid_plural "- %dpts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2275
+msgid "00:00:00"
+msgstr ""
+
+#: learndash-advanced-quiz.php:410
+msgid "<b>Note:</b> Ideal Image dimensions are 510px × 300 for swipe images"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1227
+#, php-format
+msgid ""
+"<span class='wpProQuiz_correct_answer'>0</span> of <span>%s</span> Questions "
+"answered correctly"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:958
+msgid "<span>0</span> of %d questions completed"
+msgstr ""
+
+#: learndash-advanced-quiz.php:569
+msgid ""
+"<strong>LearnDash Advanced Quiz</strong> requires <a href=\"https://www."
+"learndash.com/\" target=\"_blank\">LearnDash LMS</a> to be activate."
+msgstr ""
+
+#: includes/settings/templates/license.php:34
+msgid "Activate"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Add advanced features to your LearnDash quizzes such as new question types "
+"Jumble/Swipe/Formula, question negative marking and timer, save/resume quiz "
+"and much more."
+msgstr ""
+
+#: learndash-advanced-quiz.php:402
+msgid "Add Media"
+msgstr ""
+
+#: includes/audio-functions.php:33
+msgid "Add New"
+msgstr ""
+
+#: learndash-advanced-quiz.php:403
+msgid "Add new answer"
+msgstr ""
+
+#: includes/audio-functions.php:32
+msgid "Add New Submitted Audio"
+msgstr ""
+
+#: learndash-advanced-quiz.php:406
+msgid "Add New Variable"
+msgstr ""
+
+#: learndash-advanced-quiz.php:394
+msgid "Add Variable"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:150
+#: includes/ld_advanced_meta_boxes.php:156
+msgid "Advance Quiz"
+msgstr ""
+
+#: includes/settings/options.php:190 includes/settings/options.php:191
+msgid "Advanced Quiz"
+msgstr ""
+
+#: includes/audio-functions.php:31
+msgid "All Submitted Audios"
+msgstr ""
+
+#: includes/settings/templates/general.php:44
+msgid "Allow negative marking for unanswered questions?"
+msgstr ""
+
+#: includes/settings/templates/general.php:27
+msgid "Allow negative marking?"
+msgstr ""
+
+#: includes/settings/templates/general.php:74
+msgid "Allow positive marking for unanswered questions?"
+msgstr ""
+
+#: includes/settings/templates/general.php:59
+msgid "Allow positive marking?"
+msgstr ""
+
+#: includes/settings/templates/general.php:102
+msgid "Allow Save/Resume Quiz?"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_Controller_Statistics.php:159
+#: includes/LD_AQ_WpProQuiz_Controller_Statistics.php:229
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1291
+#: includes/ld_quiz_retake_statistics.php:613
+#: includes/ld_quiz_retake_statistics.php:678
+#: includes/ld_quiz_retake_statistics.php:888
+msgid "Anonymous"
+msgstr ""
+
+#: learndash-advanced-quiz.php:400
+msgid "Answer"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2169
+msgid "Answer:"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:411
+msgid "Approve"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:731
+msgid "approve"
+msgstr ""
+
+#. Assigned Course Label.
+#: includes/class-ldaqz-admin-audios-listing.php:99
+#, php-format
+msgctxt "Assigned Course Label"
+msgid "Assigned %s"
+msgstr ""
+
+#. Assigned Question Label.
+#: includes/class-ldaqz-admin-audios-listing.php:90
+#, php-format
+msgctxt "Assigned Question Label"
+msgid "Assigned %s"
+msgstr ""
+
+#. Assigned Quiz Label.
+#: includes/class-ldaqz-admin-audios-listing.php:81
+#, php-format
+msgctxt "Assigned Quiz Label"
+msgid "Assigned %s"
+msgstr ""
+
+#: includes/audio-functions.php:77
+msgid "Audio"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:50
+msgid "Audio Grading Status"
+msgstr ""
+
+#: includes/question_types.php:336
+msgid "Audio Questions"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:59
+msgid "Audio Upload"
+msgstr ""
+
+#: includes/audio-functions.php:523
+msgid "Audio upload success."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1313
+msgid "Average score"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2736
+msgid "Back"
+msgstr ""
+
+#: learndash-advanced-quiz.php:408 learndash-advanced-quiz.php:523
+msgid "Blank Option on jumbled dropdowns?"
+msgstr ""
+
+#: includes/settings/templates/general.php:162
+#, php-format
+msgid ""
+"By default \"Resume\" button is displayed even after user has finished a %s "
+"and restart it, enable this option to display \"Resume\" button on "
+"unfinished/partially completed %s only."
+msgstr ""
+
+#: includes/settings/templates/general.php:52
+msgid ""
+"By default, negative marking works only for incorrectly answered questions, "
+"check this option to allow negative marking for unanswered questions as well."
+msgstr ""
+
+#: includes/settings/templates/general.php:81
+msgid ""
+"By default, positive marking works only for correctly answered questions, "
+"check this option to allow positive marking for unanswered questions as well."
+msgstr ""
+
+#: includes/question_types.php:335
+msgid "Calculated Formula"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:56
+msgid "Calculated Question"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2182
+msgid "Calculation Work:"
+msgstr ""
+
+#: learndash-advanced-quiz.php:331
+msgid "Cannot delete only answer"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:598
+msgid "Captcha"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1351
+msgid "Categories"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:187
+msgid "Category"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2762
+msgid "Check"
+msgstr ""
+
+#: includes/settings/templates/general.php:112
+#, php-format
+msgid "Check this to enable Save/Resume %s."
+msgstr ""
+
+#: learndash-advanced-quiz.php:335 includes/ld_quiz_pro_extension.php:2681
+msgid "Close"
+msgstr ""
+
+#: learndash-advanced-quiz.php:401
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:35
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:151
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:898
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1271
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2573
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2619
+msgid "Correct"
+msgstr "Goed"
+
+#: learndash-advanced-quiz.php:314
+msgid "Correct answer was not selected!"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:768
+msgid "Correct Answer:"
+msgstr ""
+
+#: includes/settings/options.php:148
+msgid "curl Version"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1204
+msgid "Custom fields"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:34
+msgid "Date"
+msgstr ""
+
+#: includes/settings/templates/license.php:39
+msgid "Deactivate"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:228
+msgid "Decimal Points"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:56
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1324
+msgid "Delete"
+msgstr ""
+
+#: learndash-advanced-quiz.php:395
+msgid "Delete answer"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:311
+msgid "Delete Permanently"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_Controller_Statistics.php:167
+#: includes/LD_AQ_WpProQuiz_Controller_Statistics.php:231
+#: includes/ld_quiz_retake_statistics.php:680
+#: includes/ld_quiz_retake_statistics.php:896
+msgid "Deleted user"
+msgstr ""
+
+#: includes/settings/templates/general.php:88
+msgid "Different time limits for each question?"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:313
+msgid "Disable different time limit for each question for this quiz"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:307
+msgid "Disable Question Time Limit"
+msgstr ""
+
+#: learndash-advanced-quiz.php:396
+msgid "Disable the identical numbers in the variables?"
+msgstr ""
+
+#: includes/settings/options.php:159
+msgid "DISABLE_WP_CRON"
+msgstr ""
+
+#: learndash-advanced-quiz.php:411
+msgid "Do not Award Points for each usage"
+msgstr ""
+
+#: learndash-advanced-quiz.php:323
+msgid "Do you really want to reset the statistic?"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:446
+#: includes/class-ldaqz-admin-audios-listing.php:501
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2258
+msgid "Download"
+msgstr ""
+
+#: includes/question_types.php:333
+msgid "Drag & Fill"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2272
+msgid "Duration"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:590
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:591
+msgid "E-Mail"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:110
+#: includes/ld_quiz_pro_extension.php:120
+msgid "e.g. 0"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:161
+msgid "Edit"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:238
+#: includes/class-ldaqz-admin-audios-edit.php:253
+#: includes/class-ldaqz-admin-audios-edit.php:268
+#: includes/class-ldaqz-admin-audios-listing.php:756
+#: includes/class-ldaqz-admin-audios-listing.php:791
+#: includes/class-ldaqz-admin-audios-listing.php:845
+#: includes/class-ldaqz-admin-audios-listing.php:905
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1052
+msgid "edit"
+msgstr ""
+
+#: includes/audio-functions.php:35
+msgid "Edit Submitted Audio"
+msgstr ""
+
+#: includes/settings/templates/general.php:136
+msgid "Enable controls in swipe questions?"
+msgstr ""
+
+#: includes/settings/templates/general.php:168
+msgid "Enable Debug Logs"
+msgstr ""
+
+#: includes/settings/templates/license.php:24
+msgid "Enter license key provided with plugin"
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_Plugin_Updater.php:399
+msgid "Error"
+msgstr ""
+
+#. placeholder: temporary file, file destination.
+#: includes/audio-functions.php:663
+#, php-format
+msgid "Error, the file %1$s could not be moved to: %2$s"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1064
+msgid "Essay not submitted"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2511
+msgid "Essay type not found"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:753
+#: includes/class-ldaqz-admin-audios-listing.php:782
+#: includes/class-ldaqz-admin-audios-listing.php:835
+#: includes/class-ldaqz-admin-audios-listing.php:895
+msgid "filter"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:317
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:465
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:989
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1024
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2844
+msgid "Finish Quiz"
+msgstr ""
+
+#: learndash-advanced-quiz.php:390
+msgid "Formula"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:107
+msgid "From"
+msgstr ""
+
+#: includes/settings/options.php:243 includes/settings/templates/general.php:22
+msgid "General Settings"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:769
+msgid "Given Answer:"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:179
+msgid "Global Negative Points"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:205
+msgid "Global positive Points"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:128
+#: includes/LD_AQ_WpProQuiz_Controller_Statistics.php:135
+#: includes/ld_quiz_retake_statistics.php:858
+msgid "Graded"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2597
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2608
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2663
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2674
+msgid "Grading can be reviewed and adjusted."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2707
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2749
+msgid "Hint"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:153
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1273
+msgid "Hints used"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://wooninjas.com/"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://wooninjas.com/wn-products/learndash-advanced-quizzes/"
+msgstr ""
+
+#: includes/settings/templates/general.php:37
+msgid ""
+"If this option is selected then a negative points field will be displayed "
+"against each question. User will get the negative points if they attempt a "
+"question incorrectly."
+msgstr ""
+
+#: includes/settings/templates/general.php:67
+msgid ""
+"If this option is selected then a positive points field will be displayed "
+"against each question. User will get the positive points if they attempt a "
+"question correctly."
+msgstr ""
+
+#: includes/settings/templates/general.php:96
+msgid ""
+"If this option is selected then a question timer field will be displayed "
+"against each question. This option will allow you to set different time (in "
+"seconds) for each question."
+msgstr ""
+
+#: includes/settings/templates/general.php:146
+#, php-format
+msgid ""
+"If this option is selected, it will show the control buttons in swipe %s."
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:36
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:152
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1272
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2637
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2686
+msgid "Incorrect"
+msgstr "Onjuist"
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:970
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1001
+msgid "Information"
+msgstr ""
+
+#: includes/settings/options.php:156
+msgid "Is Multisite"
+msgstr ""
+
+#: includes/question_types.php:332
+msgid "Jumbled Sentence"
+msgstr ""
+
+#: includes/settings/options.php:206
+msgid "Learndash Advanced Quiz Settings"
+msgstr ""
+
+#. Name of the plugin
+msgid "LearnDash Advanced Quizzes"
+msgstr ""
+
+#: includes/settings/options.php:150
+msgid "Libz Version"
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_License.php:58
+msgid "License Activated!"
+msgstr ""
+
+#: includes/settings/templates/license.php:14
+msgid "License Configuration"
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_License.php:64
+msgid "License Deactivated!"
+msgstr ""
+
+#: includes/settings/templates/license.php:20
+msgid "License Key"
+msgstr ""
+
+#: includes/settings/options.php:248
+msgid "License Option"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:2687
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:580
+msgid "Loading"
+msgstr ""
+
+#: logs/learndash-advanced-quiz-wp-logger.php:147
+msgid "Logs"
+msgstr ""
+
+#. Publish box date format, see https://secure.php.net/date.
+#: includes/class-ldaqz-admin-audios-edit.php:279
+msgid "M j, Y @ H:i"
+msgstr ""
+
+#: learndash-advanced-quiz.php:393
+msgid "Max"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2167
+msgid "Max %d Decimal Places"
+msgstr ""
+
+#: includes/settings/options.php:142
+msgid "max_execution_time"
+msgstr ""
+
+#: includes/settings/options.php:143
+msgid "max_file_uploads"
+msgstr ""
+
+#: includes/settings/options.php:144
+msgid "max_input_time"
+msgstr ""
+
+#: includes/settings/options.php:145
+msgid "max_input_vars"
+msgstr ""
+
+#: includes/settings/options.php:152
+msgid "mbstring"
+msgstr ""
+
+#: learndash-advanced-quiz.php:334
+msgid "Message after Essay is submitted - optional"
+msgstr ""
+
+#: learndash-advanced-quiz.php:333
+msgid "Message with the correct answer"
+msgstr ""
+
+#: learndash-advanced-quiz.php:392
+msgid "Min"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:313
+msgid "Move to Trash"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:585
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:586
+msgid "Name"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:40
+msgid "Negative Markings"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:342
+msgid "Negative Points"
+msgstr ""
+
+#: includes/audio-functions.php:34
+msgid "New Submitted Audio"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2769
+msgid "Next"
+msgstr ""
+
+#: includes/settings/templates/general.php:119
+msgid "Next Button as Save Button?"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1233
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:828
+msgid "No"
+msgstr ""
+
+#: learndash-advanced-quiz.php:315
+msgid "No answer deposited!"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_Controller_Statistics.php:51
+#: includes/ld_quiz_retake_statistics.php:62
+#: includes/ld_quiz_retake_statistics.php:770
+msgid "No category"
+msgstr ""
+
+#: learndash-advanced-quiz.php:324
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:44
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1281
+msgid "No data available"
+msgstr ""
+
+#: learndash-advanced-quiz.php:320
+msgid "No number in the field \"Points\" or less than 0"
+msgstr ""
+
+#: learndash-advanced-quiz.php:319
+msgid "No number in the field \"Points\" or less than 1"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:424
+msgid "No saved data available."
+msgstr ""
+
+#: learndash-advanced-quiz.php:325
+msgid "No sort element in the criterion"
+msgstr ""
+
+#: learndash-advanced-quiz.php:329
+msgid "Not all fields completed."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1366
+msgid "Not categorized"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:127
+msgid "Not Graded"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1230
+msgid "not ticked"
+msgstr ""
+
+#: includes/swipe_question_template.php:42
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2045
+msgid "Note:"
+msgstr ""
+
+#: includes/settings/options.php:158
+msgid "Object Cache"
+msgstr ""
+
+#: learndash-advanced-quiz.php:399
+msgid "Options"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2807
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2810
+msgid "Page %d"
+msgstr ""
+
+#: includes/audio-functions.php:30
+msgid "Parent Submitted Audio:"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2236
+msgid "Pause Recording"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:432
+msgid "Permission Denied."
+msgstr ""
+
+#: includes/settings/options.php:140
+msgid "PHP OS"
+msgstr ""
+
+#: includes/settings/options.php:141
+msgid "PHP OS Family"
+msgstr ""
+
+#: includes/settings/options.php:139
+msgid "PHP Version"
+msgstr ""
+
+#. placeholder: Audio Question Title.
+#: includes/class-ldaqz-admin-audios-listing.php:66
+#, php-format
+msgctxt "placeholder: Audio Question Title"
+msgid "Audio %s Title"
+msgstr ""
+
+#. placeholder: Quizzes.
+#: includes/class-ldaqz-admin-audios-listing.php:52
+#, php-format
+msgctxt "placeholder: Audios"
+msgid "All %s"
+msgstr ""
+
+#. placeholder: Course.
+#: includes/class-ldaqz-admin-audios-edit.php:249
+#, php-format
+msgctxt "placeholder: Course"
+msgid "Audio %s"
+msgstr ""
+
+#. placeholder: Lesson.
+#: includes/class-ldaqz-admin-audios-edit.php:264
+#, php-format
+msgctxt "placeholder: Lesson"
+msgid "Audio %s"
+msgstr ""
+
+#. placeholder: Question.
+#: includes/WpProQuiz_Controller_Question.php:81
+#, php-format
+msgctxt "placeholder: Question"
+msgid "%s not found"
+msgstr ""
+
+#. placeholder: question.
+#: includes/class-ldaqz-admin-audios-edit.php:137
+#, php-format
+msgctxt "placeholder: question"
+msgid "Audio %s"
+msgstr ""
+
+#. placeholder: question.
+#: includes/WpProQuiz_Controller_Question.php:109
+#, php-format
+msgctxt "placeholder: question"
+msgid "Click here to add another %s."
+msgstr ""
+
+#. placeholder: question
+#: includes/WpProQuiz_Controller_Question.php:128
+#: includes/WpProQuiz_Controller_Question.php:320
+#, php-format
+msgctxt "placeholder: question"
+msgid "Edit %s"
+msgstr ""
+
+#. placeholder: question
+#: includes/WpProQuiz_Controller_Question.php:128
+#: includes/WpProQuiz_Controller_Question.php:399
+#, php-format
+msgctxt "placeholder: question"
+msgid "New %s"
+msgstr ""
+
+#. placeholder: question.
+#: learndash-advanced-quiz.php:313
+#, php-format
+msgctxt "placeholder: question"
+msgid "No %s deposited!"
+msgstr ""
+
+#. placeholder: question.
+#: includes/audio-functions.php:749
+#: includes/class-ldaqz-admin-audios-edit.php:90
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:641
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:657
+#, php-format
+msgctxt "placeholder: question"
+msgid "Upload was not provided for this %s"
+msgstr ""
+
+#. placeholder: question.
+#: includes/class-ldaqz-admin-audios-edit.php:174
+#, php-format
+msgctxt "placeholder: question"
+msgid "We could not find the audio %s for this response"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1731
+#, php-format
+msgctxt "placeholder: question number, questions total"
+msgid "Question %1$s of %2$s"
+msgstr ""
+
+#. placeholder: Question, question count.
+#: includes/WpProQuiz_Controller_Question.php:177
+#, php-format
+msgctxt "placeholder: Question, question count"
+msgid "%s: %d"
+msgstr ""
+
+#. questions
+#: includes/ld_quiz_pro_extension.php:2369
+#, php-format
+msgctxt "placeholder: questions"
+msgid ""
+"Certificate Pending - %s still need to be graded, please check your profile "
+"for the status"
+msgstr ""
+
+#. placeholder: Quiz.
+#: includes/WpProQuiz_Controller_Question.php:20
+#: includes/WpProQuiz_Controller_Question.php:32
+#, php-format
+msgctxt "placeholder: Quiz"
+msgid "%s not found"
+msgstr ""
+
+#. placeholder: Quiz.
+#: includes/class-ldaqz-admin-audios-edit.php:234
+#, php-format
+msgctxt "placeholder: Quiz"
+msgid "Audio %s"
+msgstr ""
+
+#. placeholder: Quiz.
+#: includes/class-ldaqz-admin-audios-edit.php:209
+#, php-format
+msgctxt "placeholder: Quiz"
+msgid "No %s"
+msgstr ""
+
+#. placeholder: quiz.
+#: learndash-advanced-quiz.php:317
+#, php-format
+msgctxt "placeholder: quiz"
+msgid "No %s description filled!"
+msgstr ""
+
+#. placeholder: quiz.
+#: learndash-advanced-quiz.php:322
+#, php-format
+msgctxt "placeholder: quiz"
+msgid "No %s selected"
+msgstr ""
+
+#. placeholder: Quiz sequence.
+#: includes/WpProQuiz_Controller_Question.php:349
+msgctxt "placeholder: Quiz sequence"
+msgid "Question: %d"
+msgstr ""
+
+#. quiz, question.
+#: includes/audio-functions.php:79
+#, php-format
+msgctxt "placeholder: quiz, question"
+msgid "Submitted Audios via a %1$s %2$s."
+msgstr ""
+
+#. placeholder: quiz, quiz.
+#: includes/ld_quiz_pro_extension.php:95
+#, php-format
+msgctxt "placeholder: quiz, quiz"
+msgid ""
+"Set when this %1$s will be available. If %3$s is unavailable, a message will "
+"be displayed to any user having access to this %3$s."
+msgstr ""
+
+#. placeholder: Quiz.
+#: includes/class-ldaqz-admin-audios-edit.php:203
+#, php-format
+msgctxt "placeholder: Quiz."
+msgid "Audio %s"
+msgstr ""
+
+#. placeholder: quiz.
+#: learndash-advanced-quiz.php:310
+#, php-format
+msgctxt "placeholder: quiz."
+msgid "Do you really want to delete the %s/question?"
+msgstr ""
+
+#. placeholder: Status.
+#: includes/class-ldaqz-admin-audios-listing.php:670
+#, php-format
+msgctxt "placeholder: Status"
+msgid "Status: %s"
+msgstr ""
+
+#. placeholder: user name.
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:111
+#, php-format
+msgctxt "placeholder: user name"
+msgid "User statistics: %s"
+msgstr ""
+
+#. Placeholders: Lesson, Topic.
+#: includes/class-ldaqz-admin-audios-listing.php:109
+#, php-format
+msgctxt "Placeholders: Lesson, Topic"
+msgid "Assigned %1$s / %2$s"
+msgstr ""
+
+#. placeholders: Points label, current points, maximum points.
+#: includes/class-ldaqz-admin-audios-listing.php:718
+#, php-format
+msgctxt "placeholders: Points label, points input, maximum points"
+msgid "%1$s: %2$d / %3$d"
+msgstr ""
+
+#. placeholders: Points label, points input, maximum points.
+#: includes/class-ldaqz-admin-audios-listing.php:709
+#, php-format
+msgctxt "placeholders: Points label, points input, maximum points"
+msgid "%1$s: %2$s / %3$d"
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_License.php:53
+#, php-format
+msgid ""
+"Please enter a valid license key for <strong>LearnDash Advance "
+"Quizzes</strong> to receive latest updates. <a href=\"%1$s\">License "
+"Settings</a>"
+msgstr ""
+
+#: includes/settings/templates/license.php:15
+msgid ""
+"Please enter the license key for this product to get automatic updates. You "
+"were emailed the license key when you purchased this item"
+msgstr ""
+
+#: learndash-advanced-quiz.php:388
+#: includes/class-ldaqz-admin-audios-listing.php:703
+#: includes/class-ldaqz-admin-audios-listing.php:715
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:37
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:150
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1270
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2584
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2649
+msgid "Points"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:163
+msgid "Points available"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:165
+msgid "Points awarded"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:155
+msgid "Points scored"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:48
+msgid "Positive Markings"
+msgstr ""
+
+#: includes/audio-functions.php:26
+msgctxt "Post Type General Name"
+msgid "Submitted Audios"
+msgstr ""
+
+#: includes/audio-functions.php:27
+msgctxt "Post Type Singular Name"
+msgid "Submitted Audio"
+msgstr ""
+
+#: includes/settings/options.php:146
+msgid "post_max_size"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:2729
+msgctxt "Previous Quiz Button Label"
+msgid "View Previous Answers"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:2453
+msgid "PRINT YOUR CERTIFICATE"
+msgstr ""
+
+#: includes/settings/options.php:151
+msgid "Protocols"
+msgstr ""
+
+#: learndash-advanced-quiz.php:389
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:149
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:767
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1740
+msgid "Question"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:960
+msgid "Questions"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:477
+msgid "Quick View"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:88
+msgid "Quiz Availability"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1209
+msgid "Quiz complete. Results are being recorded."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2872
+msgid "Quiz is loading..."
+msgstr ""
+
+#: includes/audio-tab.php:84
+msgctxt "Quiz Submitted Audios Tab Label"
+msgid "Submitted Audios"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:310
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:458
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:948
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2827
+msgid "Quiz Summary"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2223
+msgid "Record an Audio"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:475
+msgid "Refresh"
+msgstr ""
+
+#: includes/swipe_question_template.php:9
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2008
+msgid "Remaining Slides"
+msgstr ""
+
+#: includes/settings/templates/general.php:129
+#, php-format
+msgid ""
+"Replace \"Next\" button with \"Save & Next\", this allows users to auto-save "
+"%s before moving to next %s."
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:479
+msgid "Reset statistics"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1425
+msgid "Restart Quiz"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:38
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:156
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1275
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1195
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1223
+msgid "Results"
+msgstr "Resultaten"
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1542
+msgid "Resume"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:268
+msgid "Resume Quiz Limit"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1524
+msgid "Save"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2773
+msgid "Save & Next"
+msgstr ""
+
+#: includes/settings/options.php:162
+msgid "SCRIPT_DEBUG"
+msgstr ""
+
+#: includes/audio-functions.php:39
+msgid "Search Submitted Audios"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:370
+msgid "seconds"
+msgstr ""
+
+#: includes/audio-functions.php:197
+msgid "See Audio below."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:605
+msgid "Send"
+msgstr ""
+
+#: learndash-advanced-quiz.php:536
+msgid "Settings"
+msgstr ""
+
+#: includes/settings/options.php:178
+msgid "Settings Updated."
+msgstr ""
+
+#: learndash-advanced-quiz.php:404
+msgid "Short Code"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1454
+msgid "Show leaderboard"
+msgstr ""
+
+#: includes/settings/options.php:157
+msgid "Site Language"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2724
+msgid "Skip question"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1798
+msgid "Sort elements"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:242
+msgid ""
+"Specify how many decimal points are allowed on the variables, keep it blank "
+"or set to zero to allow whole numbers only"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:232
+msgid ""
+"Specify how many decimal points are allowed, keep it blank or set to zero to "
+"allow whole numbers only"
+msgstr ""
+
+#: includes/settings/options.php:149
+msgid "SSL Version"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1057
+msgid "Start Quiz"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2229
+msgid "Start Recording"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:74
+msgid "Status / Points"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1039
+msgid "Status: Graded"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1041
+msgid "Status: Not Graded"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2243
+msgid "Stop Recording"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:411
+msgid "Sub-Total: "
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2250
+msgid "Submit"
+msgstr ""
+
+#: includes/audio-functions.php:40
+msgid "Submitted Audio Not found"
+msgstr ""
+
+#: includes/audio-functions.php:41
+msgid "Submitted Audio Not found in Trash"
+msgstr ""
+
+#: includes/audio-functions.php:42
+msgid "Submitted Audio Published"
+msgstr ""
+
+#: includes/audio-functions.php:43
+msgid "Submitted Audio Published Privately"
+msgstr ""
+
+#: includes/audio-functions.php:44
+msgid "Submitted Audio Reverted to Draft"
+msgstr ""
+
+#: includes/audio-functions.php:45
+msgid "Submitted Audio Scheduled"
+msgstr ""
+
+#: includes/audio-functions.php:46
+msgid "Submitted Audio Updated"
+msgstr ""
+
+#: includes/audio-functions.php:28 includes/audio-functions.php:29
+#: includes/audio-tab.php:116 includes/audio-tab.php:117
+msgid "Submitted Audios"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:71
+msgid "Submitted By"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:302
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:449
+msgid "Success"
+msgstr ""
+
+#: learndash-advanced-quiz.php:407
+msgid "Swipe Question(Y/N)"
+msgstr ""
+
+#: includes/question_types.php:334
+msgid "Swipe Questions"
+msgstr ""
+
+#: includes/swipe_question_template.php:42
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2046
+msgid "Swipe right for correct slides and swipe left for wrong slides."
+msgstr ""
+
+#: learndash-advanced-quiz.php:635
+msgid "The Answers can be modified from the question edit page"
+msgstr ""
+
+#: learndash-advanced-quiz.php:318
+msgid "The percent values in result text are incorrect."
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_Plugin_Updater.php:201
+#, php-format
+msgid "There is a new version of %s available. %s View version %s details%s."
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_Plugin_Updater.php:209
+#, php-format
+msgid ""
+"There is a new version of %s available. %sView version %s details%s or "
+"%supdate now%s."
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:207
+msgid ""
+"These points will be addition for every quiz question if there is positive "
+"point value set in the question."
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:181
+msgid ""
+"These points will be deducted for every quiz question if there is no "
+"negative point value set in the question."
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:175
+#, php-format
+msgid "This %s will be available from <strong>%s</strong>"
+msgstr ""
+
+#: learndash-advanced-quiz.php:328
+msgid "This entry should really be deleted?"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:275
+msgid "This limit will be applied to users who save/resumes a quiz."
+msgstr ""
+
+#: includes/settings/templates/general.php:178
+msgid "This option enable tab for debug log and system information"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:344
+msgid ""
+"This points will be deducted, only if the user closes the question in-"
+"correctly."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2292
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2522
+msgid ""
+"This response will be awarded full points automatically, but it can be "
+"reviewed and adjusted after submission."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2303
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2533
+msgid ""
+"This response will be awarded full points automatically, but it will be "
+"reviewed and possibly adjusted after submission."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2314
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2544
+msgid "This response will be reviewed and graded after submission."
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:371
+msgid "This time limit will be applied to individual question only."
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1230
+msgid "ticked"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:154
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1274
+msgid "Time"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1246
+msgid "Time has elapsed"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:369
+msgid "Time Limit"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1133
+msgid "Time limit"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:427
+msgid "time(s)."
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:271
+msgid "times"
+msgstr ""
+
+#: learndash-advanced-quiz.php:311
+msgid "Title is not filled!"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:117
+msgid "To"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:178
+#, php-format
+msgid "to <strong>%s</strong>"
+msgstr ""
+
+#: learndash-advanced-quiz.php:336
+msgid "Today"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:458
+msgid "Total"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2485
+msgid "Type your response here"
+msgstr ""
+
+#: includes/audio-functions.php:654
+msgid "Unable to write to directory. Is this directory writable by the server?"
+msgstr ""
+
+#: includes/audio-functions.php:607
+msgid ""
+"Unable to write to UPLOADS directory. Is this directory writable by the "
+"server?"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_Controller_Statistics.php:138
+#: includes/ld_quiz_retake_statistics.php:861
+msgid "Ungraded"
+msgstr ""
+
+#: includes/audio-functions.php:552
+msgid "Unknown error."
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-edit.php:324
+#: includes/class-ldaqz-admin-audios-edit.php:325
+msgid "Update"
+msgstr ""
+
+#: includes/settings/templates/general.php:185
+msgid "Update Settings"
+msgstr ""
+
+#: includes/audio-functions.php:36
+msgid "Update Submitted Audio"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2211
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2504
+msgid "Upload"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:2497
+msgid "Upload your answer to this question."
+msgstr ""
+
+#: includes/settings/options.php:147
+msgid "upload_max_filesize"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:294
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:441
+msgid "Uploading"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1269
+msgid "User"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:33
+msgid "Username"
+msgstr ""
+
+#: learndash-advanced-quiz.php:405
+msgid "Values"
+msgstr ""
+
+#: learndash-advanced-quiz.php:391
+msgid "Variable"
+msgstr ""
+
+#: includes/ld_advanced_meta_boxes.php:237
+msgid "Variable decimal places"
+msgstr ""
+
+#: includes/class-ldaqz-admin-audios-listing.php:759
+#: includes/class-ldaqz-admin-audios-listing.php:800
+#: includes/class-ldaqz-admin-audios-listing.php:855
+#: includes/class-ldaqz-admin-audios-listing.php:912
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1046
+msgid "view"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1442
+msgid "View Questions"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1102
+msgid "View Quiz Statistics"
+msgstr ""
+
+#: includes/audio-functions.php:37
+msgid "View Submitted Audio"
+msgstr ""
+
+#: includes/audio-functions.php:38
+msgid "View Submitted Audios"
+msgstr ""
+
+#. Author of the plugin
+msgid "WooNinjas"
+msgstr ""
+
+#: includes/settings/options.php:154
+msgid "WordPress Home URL"
+msgstr ""
+
+#: includes/settings/options.php:155
+msgid "WordPress Site URL"
+msgstr ""
+
+#: includes/settings/options.php:153
+msgid "WordPress Version"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:770
+msgid "Work:"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:572
+msgid "Would you like to submit your quiz result to the leaderboard?"
+msgstr ""
+
+#: includes/settings/options.php:160
+msgid "WP_DEBUG"
+msgstr ""
+
+#: includes/settings/options.php:161
+msgid "WP_DEBUG_DISPLAY"
+msgstr ""
+
+#: includes/settings/options.php:163
+msgid "WP_DEBUG_LOG"
+msgstr ""
+
+#: includes/settings/options.php:165
+msgid "WP_MAX_MEMORY_LIMIT"
+msgstr ""
+
+#: includes/settings/options.php:166
+msgid "WP_MEMORY_LIMIT"
+msgstr ""
+
+#: includes/settings/options.php:164
+msgid "WP_PLUGIN_DIR"
+msgstr ""
+
+#: includes/LD_AQ_WpProQuiz_View_StatisticsAjax.php:1233
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:823
+#: includes/settings/templates/general.php:34
+#: includes/settings/templates/general.php:49
+#: includes/settings/templates/general.php:64
+#: includes/settings/templates/general.php:78
+#: includes/settings/templates/general.php:93
+#: includes/settings/templates/general.php:109
+#: includes/settings/templates/general.php:126
+#: includes/settings/templates/general.php:143
+#: includes/settings/templates/general.php:159
+#: includes/settings/templates/general.php:175
+msgid "Yes"
+msgstr ""
+
+#: includes/ld_quiz_pro_extension.php:427
+msgid "You can only resume"
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_Plugin_Updater.php:399
+msgid "You do not have permission to install plugin updates"
+msgstr ""
+
+#: includes/ld_quiz_retake_statistics.php:44
+#: includes/WpProQuiz_Controller_Question.php:64
+#: includes/WpProQuiz_Controller_Question.php:68
+#: includes/WpProQuiz_Controller_Question.php:212
+#: includes/WpProQuiz_Controller_Question.php:289
+#: includes/WpProQuiz_Controller_Question.php:306
+#: includes/WpProQuiz_Controller_Question.php:384
+#: includes/WpProQuiz_Controller_Question.php:632
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:871
+msgid ""
+"You have already completed the quiz before. Hence you can not start it again."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1255
+msgid ""
+"You have reached <span>0</span> of <span>0</span> point(s), <span>0</span>"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:738
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:837
+msgid "You must fill out this field."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:924
+msgid "You must first complete the following:"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:900
+msgid "You must sign in or sign up to start the quiz."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:744
+msgid "You must specify a date."
+msgstr ""
+
+#: learndash-advanced-quiz.php:327
+msgid "You must specify a name."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:741
+msgid "You must specify a number."
+msgstr ""
+
+#: learndash-advanced-quiz.php:330
+msgid "You must specify a template name."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:742
+msgid "You must specify a text."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:743
+msgid "You must specify an email address."
+msgstr ""
+
+#: license/Learndash_Advanced_Quiz_License.php:54
+msgid ""
+"Your license for <strong>LearnDash Advance Quizzes</strong> has been expired,"
+" please click <a href=\"https://wooninjas.com/wn-products/learndash-advanced-"
+"quizzes/\">here</a> to renew your license and receive latest updates."
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1330
+msgid "Your score"
+msgstr ""
+
+#: includes/WpProQuiz_View_FrontQuiz_Extension.php:1234
+msgid "Your time: <span></span>"
+msgstr ""

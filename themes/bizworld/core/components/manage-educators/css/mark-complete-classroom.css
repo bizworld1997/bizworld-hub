@@ -1,0 +1,131 @@
+/**
+ * Styles for the Mark Complete for Classroom button
+ */
+.classroom-complete-button-container {
+    margin: 25px 0;
+    text-align: center;
+}
+
+.classroom-complete-button-container .mark-complete-classroom-button {
+    background-color: #23A455;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.classroom-complete-button-container .mark-complete-classroom-button:hover {
+    background-color: #1c8548;
+}
+
+.classroom-complete-button-container .unmark-complete-classroom-button {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.classroom-complete-button-container .unmark-complete-classroom-button:hover {
+    background-color: #c82333;
+}
+
+.classroom-complete-button-container .mark-complete-classroom-button:disabled,
+.classroom-complete-button-container .unmark-complete-classroom-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+/**
+ * Styles for the "MC" indicator in lesson lists
+ */
+.classroom-complete-indicator {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 8px;
+    position: relative;
+    cursor: help;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.classroom-complete-indicator:hover {
+    background-color: #218838;
+}
+
+/* Tooltip on hover using CSS */
+.classroom-complete-indicator:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: normal;
+    white-space: nowrap;
+    z-index: 1000;
+    opacity: 1;
+    pointer-events: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.classroom-complete-indicator:hover::before {
+    content: '';
+    position: absolute;
+    bottom: 117%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: #333;
+    z-index: 1001;
+}
+
+/* Animation for MC indicators */
+@keyframes mcIndicatorFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Enhanced tooltip styling */
+.mc-indicator-tooltip {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.4;
+}
+
+/* Responsive design for MC indicators */
+@media (max-width: 768px) {
+    .classroom-complete-indicator {
+        font-size: 9px;
+        padding: 1px 4px;
+        margin-left: 4px;
+    }
+    
+    .classroom-complete-indicator:hover::after {
+        font-size: 11px;
+        padding: 6px 8px;
+        bottom: 120%;
+    }
+}

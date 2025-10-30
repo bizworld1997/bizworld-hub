@@ -1,0 +1,131 @@
+.custom-collections-tabs.my-collections {
+    display: flex;
+    gap: 12px;
+    padding: 24px 24px 0;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 24px;
+}
+
+.collections-tab-btn {
+    background: #f3f4f6;
+    color: #4b5563;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-weight: 500;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+}
+
+.collections-tab-btn:hover {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.collections-tab-btn.active {
+    background: #1a1a4b;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.collections-grid-wrap.my-collections-wrap {
+    padding: 0 24px 24px;
+}
+
+/* Style the BuddyPress groups grid */
+.my-collections-wrap  .bp-list{
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.my-collections-wrap .bp-list  .item-entry {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.my-collections-wrap .bp-list  .item-entry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.my-collections-wrap .bp-list  .item-avatar {
+    width: 100%;
+    /*height: 160px;*/
+    overflow: hidden;
+}
+
+.my-collections-wrap .bp-list .item-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.my-collections-wrap .bp-list .item {
+    padding: 16px;
+}
+
+.my-collections-wrap .bp-list  .item-title {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.my-collections-wrap .bp-list  .item-meta {
+    color: #6b7280;
+    font-size: 0.9em;
+}
+
+.my-collections-wrap .bp-list .item-meta span {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.my-collections-wrap .bp-list .item-meta .activity {
+    color: #4b5563;
+    font-size: 0.85em;
+}
+
+/* Loading and error states */
+.loading, .error {
+    text-align: center;
+    padding: 40px;
+    color: #6b7280;
+    font-size: 1.1em;
+}
+
+.error {
+    color: #dc2626;
+}
+
+
+#members-list.item-list:not(.grid) .list-wrap .list-wrap-inner .item .item-block {
+ width: 100% !important;
+}
+
+/* This hides the BP nav items inside schools/programs. keep commented for now. */
+
+/*.bp-navs {*/
+/*    display: none !important;*/
+/*}*/
+
+/* Hide create group button */
+/*.bp-create-button {*/
+/*    display: none !important;*/
+/*}*/
+
+/* Hide group type filters */
+/*#group-type-filters {*/
+/*    display: none !important;*/
+/*} */

@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: LearnDash Manage Assignment\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-09-15 09:31+0000\n"
+"PO-Revision-Date: 2023-09-15 09:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.3.1\n"
+"X-Domain: learnDash-manage-assignment"
+
+#: includes/public/learndash-manage-assignment-public.php:136
+msgid " is Rejected "
+msgstr ""
+
+#: includes/admin/settings/templates/manage_assignment.php:131
+msgid " Update "
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:204
+msgid "approve"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:111
+msgid "Approved"
+msgstr ""
+
+#: includes/ldpr-scripts-loader.php:37
+msgid "Assignment already rejected"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:135
+msgctxt "Assignment approval status"
+msgid "Approved"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:141
+#: includes/admin/learndash-manage-assignment-reject-btn.php:149
+msgctxt "Assignment approval status"
+msgid "Not Approved"
+msgstr "Not Approved german"
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:145
+msgctxt "Assignment approval status"
+msgid "Rejected"
+msgstr ""
+
+#: includes/public/learndash-manage-assignment-public.php:64
+msgid "Assignment is Rejected"
+msgstr ""
+
+#: includes/ldpr-scripts-loader.php:36
+msgid "Assignment will be rejected, Are you sure?"
+msgstr ""
+
+#: includes/admin/settings/templates/manage_assignment.php:43
+msgid "Check the box to enable the email notifications."
+msgstr "Check the box to enable the email notifications german."
+
+#: includes/admin/settings/templates/manage_assignment.php:92
+msgid "Dear"
+msgstr ""
+
+#: includes/admin/settings/templates/manage_assignment.php:33
+msgid "Dismiss this notice."
+msgstr ""
+
+#: includes/admin/settings/templates/manage_assignment.php:87
+msgid "Email Body:"
+msgstr "Email Body german:"
+
+#: includes/admin/settings/options.php:99
+msgid "Email Notification Settings"
+msgstr "Email Notification Settings german"
+
+#: includes/admin/settings/templates/manage_assignment.php:42
+msgid "Email Notification:"
+msgstr "Email Notification german:"
+
+#: includes/ldpr-scripts-loader.php:38
+msgid "Form Updated"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://wooninjas.com/"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://wooninjas.com/wn-products/learndash-manage-assignment/"
+msgstr ""
+
+#. Name of the plugin
+#: includes/admin/settings/options.php:62
+msgid "LearnDash Manage Assignment"
+msgstr ""
+
+#: learndash-manage-assignment.php:173
+msgid ""
+"LearnDash Manage Assignment add-on requires <a href=\"https://www.learndash."
+"com\" target=\"_BLANK\">LearnDash</a> plugin to be activated."
+msgstr ""
+
+#: includes/admin/settings/options.php:45
+#: includes/admin/settings/options.php:46
+msgid "Manage Assignment"
+msgstr "Manage Assignment german"
+
+#. placeholder: Points label.
+#: includes/admin/learndash-manage-assignment-reject-btn.php:193
+#, php-format
+msgctxt "placeholder: Points label"
+msgid "%s: Not Enabled"
+msgstr ""
+
+#. placeholder: Status label, Status value.
+#: includes/admin/learndash-manage-assignment-reject-btn.php:155
+#, php-format
+msgctxt "placeholder: Status label, Status value"
+msgid "%1$s: %2$s"
+msgstr ""
+
+#. placeholders: Points label, current points, maximum points.
+#: includes/admin/learndash-manage-assignment-reject-btn.php:183
+#, php-format
+msgctxt "placeholders: Points label, points input, maximum points"
+msgid "%1$s: %2$d / %3$d"
+msgstr ""
+
+#. placeholders: Points label, points input, maximum points.
+#: includes/admin/learndash-manage-assignment-reject-btn.php:172
+#, php-format
+msgctxt "placeholders: Points label, points input, maximum points"
+msgid "%1$s: %2$s / %3$d"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:168
+#: includes/admin/learndash-manage-assignment-reject-btn.php:180
+#: includes/admin/learndash-manage-assignment-reject-btn.php:194
+msgid "Points"
+msgstr ""
+
+#: includes/ldpr-scripts-loader.php:69
+msgid "Previous assignment will be deleted, Are you sure?"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:108
+msgid "Reject"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:63
+msgid "Reject Assignment"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:106
+msgid "Rejected"
+msgstr ""
+
+#: includes/public/learndash-manage-assignment-public.php:106
+msgid "Resubmit Assignment "
+msgstr ""
+
+#: includes/admin/settings/templates/manage_assignment.php:118
+msgid "Shortcodes:"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:156
+msgid "Status"
+msgstr ""
+
+#: includes/admin/learndash-manage-assignment-reject-btn.php:84
+msgid "Status / Points"
+msgstr ""
+
+#: includes/admin/settings/templates/manage_assignment.php:73
+msgid "Subject:"
+msgstr ""
+
+#: includes/admin/settings/templates/manage_assignment.php:93
+msgid ""
+"Thank you for submitting the assignment. your assignment has been rejected"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"This add-on allows site admins to reject the LearnDash assignments and "
+"allows students to resubmit the rejected assignments."
+msgstr ""
+
+#. Author of the plugin
+msgid "WooNinjas"
+msgstr ""
+
+#: includes/public/learndash-manage-assignment-public.php:103
+msgid "Your assignment has been rejected "
+msgstr ""

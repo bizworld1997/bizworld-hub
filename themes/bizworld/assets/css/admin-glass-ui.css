@@ -1,0 +1,1119 @@
+/* Admin Glass Morphism UI Styles */
+
+.admin-glass-container {
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+/* Glass Navigation Tabs */
+.glass-nav-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 40px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    /* border-radius: 0px !important; */
+}
+
+.glass-nav-tab {
+    padding: 10px 12px;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    text-align: center;
+    border-right: 2px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    border-radius: 0px !important;
+}
+
+.glass-nav-tab:last-child {
+    border-right: none;
+}
+
+.glass-nav-tab:hover:not(.disabled) {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.glass-nav-tab.active {
+    background: #ff4444;
+    color: white;
+}
+
+.glass-nav-tab.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.tab-label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.tab-count {
+    font-size: 12px;
+    opacity: 0.8;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 8px;
+    border-radius: 12px;
+    min-width: 20px;
+    text-align: center;
+}
+
+.glass-nav-tab.active .tab-count {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Glass Dropdown Container */
+.glass-dropdown-container {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.glass-dropdown {
+    display: none;
+    position: relative;
+}
+
+.glass-dropdown.active {
+    display: block;
+}
+
+.glass-dropdown-inner {
+    position: relative;
+}
+
+.glass-select {
+    width: 100%;
+    /* padding: 15px 20px; */
+    border-radius: 25px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: transparent !important;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    appearance: none;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    padding-right: 50px; /* Make room for arrow */
+}
+
+.glass-select:hover {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.glass-select:focus {
+    outline: none;
+    /* border-color: #ff4444; */
+}
+
+.glass-select option {
+    background: #2d2d6b;
+    color: white;
+    padding: 10px;
+}
+
+.glass-dropdown-arrow {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: white;
+    font-size: 12px;
+}
+
+.glass-dropdown-arrow::before {
+    content: '▼';
+}
+
+/* User Profile Section */
+.user-profile-section {
+    margin-bottom: 20px;
+    list-style: none;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-avatar {
+    position: relative;
+}
+
+.avatar-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.online-indicator {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 16px;
+    height: 16px;
+    background: #4CAF50;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.greeting {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 2px;
+}
+
+.user-first-name {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.user-last-name {
+    font-size: 16px;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+.wave-emoji {
+    position: absolute;
+    right: 20px;
+    font-size: 24px;
+    animation: wave 2s infinite;
+}
+
+@keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(20deg); }
+    75% { transform: rotate(-10deg); }
+}
+
+/* Admin Components Container */
+.admin-components-container {
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+
+.components-display {
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.components-display .components-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.components-display .component-link {
+    padding: 12px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.components-display .component-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.components-display .components-grouped {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.components-display .category-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.components-display .category-header {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.components-display .category-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.components-display .category-content .component-link {
+    padding: 10px 16px;
+    font-size: 14px;
+}
+
+/* Footer Elements */
+.menu-footer {
+    list-style: none;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status-indicators {
+    display: flex;
+    gap: 8px;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.status-dot.red {
+    background: #ff4444;
+}
+
+.status-dot.yellow {
+    background: #ffaa00;
+}
+
+.status-dot.blue {
+    background: #4488ff;
+}
+
+.logout-section .logout-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.logout-section .logout-link:hover {
+    color: white;
+}
+
+/* ============================================
+   ENHANCED TOGGLE PANEL & SIDEPANEL STYLES
+   ============================================ */
+
+/* Toggle Panel - Attach to sidepanel only */
+.bb-toggle-panel {
+    position: fixed !important;
+    top: 10% !important;
+    transform: translateY(-50%) !important;
+    z-index: 10001 !important;
+    transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    border-radius: 0px !important;
+}
+
+/* When sidepanel is open - position relative to panel */
+.buddypanel-open .bb-toggle-panel {
+    left: 320px !important;
+}
+
+/* When sidepanel is closed - attach to left edge */
+body:not(.buddypanel-open) .bb-toggle-panel {
+    left: 0px !important;
+}
+
+/* Enhanced Sidepanel Styles */
+.buddypanel {
+    position: fixed !important;
+    top: 0 !important;
+    left: -320px !important;
+    width: 320px !important;
+    height: 100vh !important;
+    background: linear-gradient(180deg, #1a1a3e 0%, #2d2d6b 100%) !important;
+    backdrop-filter: blur(20px) !important;
+    border-right: 2px solid rgba(255, 255, 255, 0.2) !important;
+    box-shadow: 4px 0 30px rgba(0, 0, 0, 0.3) !important;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    z-index: 10000 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+}
+
+.buddypanel-open .buddypanel {
+    left: 0px !important;
+    box-shadow: 8px 0 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Sidepanel closed state - show a subtle edge */
+.buddypanel:not(.buddypanel-open) {
+    left: -318px !important; /* Show 2px edge */
+}
+
+.buddypanel:not(.buddypanel-open)::before {
+    content: '';
+    position: absolute;
+    right: -2px;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(180deg, 
+        rgba(255, 68, 68, 0.8) 0%, 
+        rgba(255, 255, 255, 0.3) 50%, 
+        rgba(14, 15, 83, 0.8) 100%
+    );
+    box-shadow: 2px 0 10px rgba(255, 68, 68, 0.3);
+}
+
+/* Custom Sidebar Content Styling */
+.custom-sidebar {
+    background: transparent !important;
+    padding: 20px 15px !important;
+    height: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Smooth scrollbar for sidepanel */
+.buddypanel::-webkit-scrollbar {
+    width: 6px;
+}
+
+.buddypanel::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+
+.buddypanel::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 3px;
+}
+
+.buddypanel::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Animation for toggle icon */
+.bb-toggle-panel .toggle-icon {
+    transition: transform 0.3s ease;
+}
+
+.buddypanel-open .bb-toggle-panel .toggle-icon {
+    transform: rotate(180deg);
+}
+
+/* Add some glow effects */
+.buddypanel-open .buddypanel {
+    box-shadow: 
+        8px 0 40px rgba(0, 0, 0, 0.5),
+        inset -1px 0 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Page content adjustment when panel is open */
+.buddypanel-open #page {
+    margin-left: 320px;
+    transition: margin-left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#page {
+    transition: margin-left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .buddypanel {
+        width: 280px !important;
+    }
+    
+    .buddypanel-open .bb-toggle-panel {
+        left: 280px !important;
+    }
+    
+    .buddypanel-open #page {
+        margin-left: 0 !important;
+    }
+    
+    .bb-toggle-panel {
+        font-size: 16px !important;
+        padding: 12px 10px !important;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .glass-nav-tabs {
+        flex-direction: column;
+    }
+    
+    .glass-nav-tab {
+        border-right: none;
+        border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    .glass-nav-tab:last-child {
+        border-bottom: none;
+    }
+    
+    .user-profile-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .wave-emoji {
+        position: static;
+        margin-top: 10px;
+    }
+}
+
+/* Fix for body class toggle functionality */
+body:not(.buddypanel-open) .bb-toggle-panel {
+    left: 0px !important;
+    background: rgba(14, 15, 83, 0.9) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+body.buddypanel-open .bb-toggle-panel {
+    left: 320px !important;
+    background: rgba(255, 68, 68, 0.9) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+body.buddypanel-open .buddypanel {
+    left: 0px !important;
+    box-shadow: 8px 0 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+body:not(.buddypanel-open) .buddypanel {
+    left: -318px !important; /* Show 2px edge */
+}
+
+/* Ensure smooth page transitions */
+body.buddypanel-open #page,
+body.buddypanel-open .site-content,
+body.buddypanel-open main {
+    /* margin-left: 320px; */
+    transition: margin-left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body:not(.buddypanel-open) #page,
+body:not(.buddypanel-open) .site-content,
+body:not(.buddypanel-open) main {
+    margin-left: 0;
+    transition: margin-left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================
+   COHORT STUDENT GLASS UI STYLES
+   ============================================ */
+
+/* Glass Header for Cohort Students */
+.glass-header-section.cohort-student-header {
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 20px;
+}
+
+.glass-header-section .glass-title.cohort-title {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 20px 0;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Glass Navigation for Cohort Students */
+.cohort-student-navigation.glass-nav-style {
+    display: flex;
+    gap: 0;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 40px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.glass-nav-option {
+    padding: 12px 16px;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    text-align: center;
+    border-right: 2px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    border-radius: 0;
+}
+
+.glass-nav-option:last-child {
+    border-right: none;
+}
+
+.glass-nav-option:hover:not(.active) {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+.glass-nav-option.active {
+    background: #ff4444;
+    color: white;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.glass-nav-option .nav-label {
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+/* Enhanced Components Display for Cohort Students */
+.role-components-container .admin-components-display {
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.admin-components-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-component-link {
+    padding: 15px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-component-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+/* .admin-component-link:before {
+    content: '→';
+    font-size: 16px;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+} */
+
+.admin-component-link:hover:before {
+    opacity: 1;
+    transform: translateX(3px);
+}
+
+/* Unified Admin Style Container */
+.unified-admin-style {
+    /* background: rgba(255, 255, 255, 0.05); */
+    border-radius: 25px;
+    padding: 5px;
+    /* border: 2px solid rgba(255, 255, 255, 0.2); */
+    /* backdrop-filter: blur(15px); */
+    margin-bottom: 20px;
+}
+
+/* Glass Header Section Styles */
+.glass-header-section {
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Organizational Admin Specific Styles */
+.organizational-admin-header .glass-dropdown-section {
+    margin-top: 15px;
+}
+
+.admin-select {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    appearance: none;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    width: 100%;
+    padding-right: 50px;
+}
+
+.admin-select:hover {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.admin-select:focus {
+    outline: none;
+    border-color: #ff4444;
+}
+
+.admin-select option {
+    background: #2d2d6b;
+    color: white;
+    padding: 10px;
+}
+
+/* Standard Role Styles */
+.standard-role-header {
+    text-align: center;
+}
+
+.role-indicator {
+    margin-top: 10px;
+}
+
+.role-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Mobile Responsiveness for Glass UI */
+@media (max-width: 768px) {
+    .cohort-student-navigation.glass-nav-style {
+        flex-direction: column;
+        border-radius: 20px;
+    }
+    
+    .glass-nav-option {
+        border-right: none;
+        border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    .glass-nav-option:last-child {
+        border-bottom: none;
+    }
+    
+    .glass-header-section {
+        padding: 15px;
+    }
+    
+    .glass-title {
+        font-size: 16px;
+    }
+    
+    .admin-component-link {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+}
+
+/* Smooth Animations */
+.glass-nav-option,
+.admin-component-link,
+.glass-select,
+.admin-select {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Focus Styles for Accessibility */
+.glass-nav-option:focus,
+.admin-component-link:focus,
+.glass-select:focus,
+.admin-select:focus {
+    outline: 2px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 2px;
+}
+
+/* Hover Effects Enhancement */
+.unified-admin-style:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.glass-header-section:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Animation for active state changes */
+@keyframes glassActivate {
+    0% { 
+        background: rgba(255, 255, 255, 0.1);
+        transform: scale(1);
+    }
+    50% { 
+        background: rgba(255, 68, 68, 0.8);
+        transform: scale(1.02);
+    }
+    100% { 
+        background: #ff4444;
+        transform: scale(1);
+    }
+}
+
+.glass-nav-option.active {
+    animation: glassActivate 0.5s ease-in-out;
+}
+
+/* Enhanced Glass UI Animations and Effects */
+.glass-components-enhanced .admin-component-link {
+    position: relative;
+    overflow: hidden;
+}
+
+.glass-components-enhanced .admin-component-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.glass-components-enhanced .admin-component-link:hover::before {
+    left: 100%;
+}
+
+.glass-component-enhanced {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.glass-component-enhanced .component-icon {
+    font-size: 16px;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.glass-component-enhanced .component-text {
+    flex: 1;
+    font-weight: 500;
+}
+
+.glass-component-enhanced .component-arrow {
+    font-size: 18px;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+}
+
+.glass-component-enhanced:hover .component-arrow {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.glass-component-enhanced:hover .component-icon {
+    opacity: 1;
+    transform: translateX(3px);
+}
+
+/* Glass Loading States */
+.glass-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    text-align: center;
+}
+
+.glass-empty-state .empty-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+.glass-empty-state p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Enhanced Glass Components Grouping */
+.glass-components-grouped {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.glass-category-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+.glass-category-header {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+
+.glass-category-header::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 30%;
+    height: 2px;
+    background: #ff4444;
+    border-radius: 1px;
+}
+
+.glass-category-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.glass-component-grouped {
+    padding: 12px 16px;
+    font-size: 14px;
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: slideInRight 0.4s ease forwards;
+}
+
+/* No Components Message Styling */
+.no-components-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    text-align: center;
+}
+
+.no-components-message .icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+    opacity: 0.6;
+}
+
+.no-components-message p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+    font-weight: 500;
+}
+
+/* Enhanced Entrance Animations */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInRight {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes glassSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.glass-component-link {
+    animation: glassSlideIn 0.3s ease forwards;
+    opacity: 0;
+}
+
+/* Interactive States Enhancement */
+.glass-nav-option:active {
+    transform: scale(0.98);
+}
+
+.admin-component-link:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+/* Cohort Student Specific Enhancements */
+.cohort-student-header .glass-title {
+    position: relative;
+}
+
+.cohort-student-header .glass-title::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #ff4444, transparent);
+    border-radius: 1px;
+}
+
+/* Business/Cohort Toggle Enhancement */
+.cohort-student-navigation.glass-nav-style {
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cohort-student-navigation.glass-nav-style::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    background: linear-gradient(45deg, 
+        rgba(255, 68, 68, 0.3), 
+        rgba(255, 255, 255, 0.1), 
+        rgba(255, 68, 68, 0.3)
+    );
+    border-radius: 40px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.cohort-student-navigation.glass-nav-style:hover::after {
+    opacity: 1;
+}
+
+/* Responsive Enhancements */
+@media (max-width: 768px) {
+    .glass-component-enhanced {
+        padding: 12px 16px;
+    }
+    
+    .glass-component-enhanced .component-text {
+        font-size: 14px;
+    }
+    
+    .glass-category-section {
+        padding: 15px;
+    }
+    
+    .glass-category-header {
+        font-size: 14px;
+    }
+    
+    .no-components-message {
+        padding: 30px 15px;
+    }
+    
+    .no-components-message .icon {
+        font-size: 24px;
+    }
+}
+
+/* Dark Mode and Accessibility Enhancements */
+@media (prefers-reduced-motion: reduce) {
+    .glass-component-link,
+    .glass-category-section,
+    .glass-component-grouped,
+    .glass-nav-option,
+    .admin-component-link {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    .glass-nav-option,
+    .admin-component-link {
+        border-width: 2px;
+        border-color: rgba(255, 255, 255, 0.8);
+    }
+    
+    .glass-nav-option.active {
+        border-color: white;
+        color: black;
+    }
+}

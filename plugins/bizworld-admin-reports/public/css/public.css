@@ -1,0 +1,94 @@
+/**
+ * Public CSS
+ *
+ * @package    BizWorld_Admin_Reports
+ * @subpackage BizWorld_Admin_Reports/public/css
+ */
+
+/* Simply import the admin styles to keep consistency */
+@import url('../../admin/css/admin.css');
+/* Import performance indicators styles */
+@import url('performance-indicators.css');
+
+/* Classrooms Assessment Report Styles */
+.bizworld-classrooms-report .bizworld-reports-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.bizworld-export-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.bizworld-export-btn {
+    display: inline-flex;
+    align-items: center;
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.bizworld-export-btn:hover {
+    background: #005f8b;
+    color: white;
+}
+
+.bizworld-export-btn .dashicons {
+    margin-right: 5px;
+}
+
+.bizworld-classroom-loading td {
+    text-align: center;
+    padding: 20px;
+}
+
+.bizworld-spinner {
+    animation: bizworld-spin 2s linear infinite;
+    margin-right: 10px;
+}
+
+@keyframes bizworld-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.bizworld-empty-message, 
+.bizworld-error-message {
+    text-align: center;
+    padding: 20px;
+}
+
+.bizworld-error-message {
+    color: #d63638;
+}
+
+/* Modal styles for classroom details */
+.bizworld-classroom-details-container {
+    margin-top: 15px;
+}
+
+.bizworld-classroom-details-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.bizworld-classroom-details-table th,
+.bizworld-classroom-details-table td {
+    padding: 8px 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.bizworld-classroom-details-table th {
+    background-color: #f6f7f7;
+    font-weight: 600;
+}

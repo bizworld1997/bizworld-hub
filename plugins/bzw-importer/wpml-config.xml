@@ -1,0 +1,9 @@
+<wpml-config>
+  <admin-texts>
+    <key name="bzw_importer_mail_subject"/>
+    <key name="bzw_importer_mail_body"/>
+  </admin-texts>
+  <custom-types>
+	<custom-type translate="1">bzw_importer_email_template</custom-type>
+</custom-types>
+</wpml-config>
